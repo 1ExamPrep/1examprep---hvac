@@ -3,18 +3,18 @@ title: Florida Air A, Air B Flash Cards
 url: https://passyourhvacexam.com/florida-air-a-air-b-contractor/flash-cards-2/
 updated: 2026-11-30
 site: Pass Your HVAC Exam
-description: Flash Cards for the Florida Class A and Class B Air Conditioning Contractor (Air A, Air B) exam: study flash cards for quick review. $99. One-click checkout.
+description: Flash Cards for the Florida Class A and Class B Air Conditioning Contractor (Air A, Air B) exam: study flash cards for quick review. $95. One-click checkout.
 ---
 
 [All licenses](https://passyourhvacexam.com/) /[Florida](https://passyourhvacexam.com/#fl) /[Class A and Class B Air Conditioning Contractor (Air A, Air B)](https://passyourhvacexam.com/florida-air-a-air-b-contractor/) /Flash Cards
 
 Class A and Class B Air Conditioning Contractor (Air A, Air B) · Flash Cards
 
-# Florida Air A/B Contractor + Business & Finance Flash Card Combo
+# Florida Air A or B Contractor Exam Study Flash Cards + Cram Sheet Combo
 
-The Florida Air A/B Contractor + Business & Finance Flash Card Combo is study flash cards for quick review for the Class A and Class B Air Conditioning Contractor (Air A, Air B) exam (Florida), at $99, 34% off the $150 list price. Books ship from our fulfillment center, 1 Exam Prep.
+The Florida Air A or B Contractor Exam Study Flash Cards + Cram Sheet Combo is study flash cards for quick review for the Class A and Class B Air Conditioning Contractor (Air A, Air B) exam (Florida), at $95. Books ship from our fulfillment center, 1 Exam Prep. Call (877) 775-9400 with questions first.
 
-$99 (was $150) Save 34% [Buy now, go to checkout](https://1examprep.com/cart/51084521046073:1?attributes%5BSite%5D=passyourhvacexam.com&ref=passyourhvacexam.com)
+$95 [Buy now, go to checkout](https://1examprep.com/cart/51346302599225:1?attributes%5BSite%5D=passyourhvacexam.com&ref=passyourhvacexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center, 1 Exam Prep
@@ -22,7 +22,7 @@ $99 (was $150) Save 34% [Buy now, go to checkout](https://1examprep.com/cart/510
 
 ## Key takeaways
 
-- Flash Cards: $99, down from $150.
+- Flash Cards: $95.
 - For the Class A and Class B Air Conditioning Contractor (Air A, Air B) exam; study flash cards for quick review.
 - The Florida Construction Industry Licensing Board certifies Class A and Class B air conditioning contractors statewide.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
@@ -34,264 +34,268 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 - Flash Cards: study flash cards for quick review
 - Written for the Class A and Class B Air Conditioning Contractor (Air A, Air B) exam
 - Books ship from our fulfillment center, 1 Exam Prep
+- Options from $95 to $490, chosen above before checkout
 
-The Flash Cards costs $99 and is written for the Class A and Class B Air Conditioning Contractor (Air A, Air B) exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Flash Cards costs $95 to $490 with the options above and is written for the Class A and Class B Air Conditioning Contractor (Air A, Air B) exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+
+**Options at checkout:** Florida Air A or B Contractor Flash Cards + Cram Combo; Add Online Study Course [+$395]. Pick one above and the price updates.
 
 ## About this Class A and Class B Air Conditioning Contractor (Air A, Air B) package
 
-Florida Air A/B Contractor + Business & Finance Flash Card Combo
-Get ready for your Florida air conditioning contractor licensing exams with the **Florida Air A/B Contractor + Business & Finance Flash Card Combo** from 1 Exam Prep. This convenient study combination is designed to help aspiring Class A and Class B Air Conditioning Contractors strengthen their HVAC trade knowledge while reviewing the business and financial concepts covered in Florida's contractor certification examinations.
+Florida Air A or B Contractor Exam Study Flash Cards + Cram Sheet Combo
+Take the next step toward becoming a licensed Florida HVAC contractor with the Florida Air A or B Contractor Exam Study Flash Cards + Cram Sheet Combo from 1 Exam Prep. This convenient HVAC exam preparation package includes **250 Florida Air Conditioning Contractor exam study flash cards and one cram sheet** designed to help you reinforce technical knowledge, improve information retention, and prepare with greater confidence for your Florida Class A or Class B Air Conditioning Contractor examination.
 
-Preparing for a Florida contractor license requires more than practical experience in the HVAC industry. Candidates must understand technical procedures, equipment installation, system maintenance, safety requirements, and the financial responsibilities associated with operating a contracting business. This flash card combo supports a structured study approach that helps candidates reinforce essential information through repetition and active recall.
+Preparing for a Florida air conditioning contractor exam requires a strong understanding of heating, ventilation, air conditioning, refrigeration, mechanical systems, and applicable construction regulations. Whether you are an experienced HVAC technician, installation specialist, service professional, or aspiring HVAC business owner, developing a structured study routine is an important part of your contractor licensing journey.
 
-Whether you are an experienced HVAC technician pursuing contractor certification or a professional preparing to expand your contracting opportunities, the **Florida Air A/B Contractor Flash Card Combo** provides a convenient supplemental resource for reviewing important examination concepts.
+The Florida Air A or B Contractor Exam Study Flash Cards + Cram Sheet Combo combines two complementary study resources that encourage active recall, repeated review, and focused preparation. Instead of relying exclusively on extensive technical textbooks, incorporate HVAC contractor flash cards and cram sheet review into your daily study routine.
 
-The combination focuses on two important areas of Florida contractor licensing preparation:
+With 250 Florida HVAC contractor exam study flash cards, you can challenge your knowledge, identify technical subjects that require additional attention, and develop greater familiarity with air conditioning and mechanical concepts. The included cram sheet provides another convenient resource for concentrated review throughout your examination preparation.
 
-- **Florida Air Conditioning Class A/B Contractor:** Review technical concepts related to heating, ventilation, air conditioning, refrigeration, equipment installation, maintenance, and trade knowledge.
-- **Florida Business & Finance:** Reinforce your understanding of contracting business operations, financial management, estimating, accounting, contracts, and business responsibilities.
+Whether you are preparing for the Florida Class A Air Conditioning Contractor exam or the Florida Class B Air Conditioning Contractor exam, this study combo offers a practical addition to your existing HVAC exam preparation materials.
 
-Flash cards help turn complicated subjects into manageable study sessions. Instead of relying exclusively on reading lengthy textbooks, you can practice remembering information, identify subjects that need more attention, and revisit difficult concepts throughout your preparation.
+### What You Get
 
-With Pass Your HVAC Exam, you can incorporate focused review into your daily routine and build a stronger foundation for your Florida HVAC contractor examinations.
+- **250 Florida Air A or B Contractor Exam Study Flash Cards:** Reinforce HVAC trade knowledge, practice active recall, identify challenging technical concepts, and support your Florida air conditioning contractor exam preparation.
+- **Florida Air A or B Contractor Exam Cram Sheet:** A convenient supplemental study resource for concentrated HVAC knowledge review and focused examination preparation.
 
-### Exam Details
+**Two complementary HVAC contractor exam preparation resources combined into one convenient package for Florida Class A and Class B Air Conditioning Contractor candidates.**
 
-The Florida Department of Business and Professional Regulation (DBPR), through the Construction Industry Licensing Board (CILB), oversees the certification requirements for Florida air conditioning contractors.
+Use your 250 HVAC contractor flash cards to challenge your technical knowledge and incorporate the cram sheet into shorter review sessions. Together, these resources provide multiple ways to engage with your study materials while maintaining a consistent preparation schedule.
 
-Applicants pursuing Class A or Class B Air Conditioning Contractor certification generally must complete the appropriate General Trade Knowledge examination and the Business & Finance examination, unless they qualify for an applicable exemption.
+### Florida Air A or B Contractor Exam Details
 
-### Florida Class A Air Conditioning Contractor Exam
+The Florida Department of Business and Professional Regulation (DBPR), through the Construction Industry Licensing Board (CILB), regulates certified air conditioning contractor licensing in Florida. Class A and Class B Air Conditioning Contractors are classified as Division II contractors.
 
-- **Exam Name:** Air Conditioning Class A General Trade Knowledge
-- **Number of Scored Questions:** 130
-- **Time Allowed:** 7 hours and 30 minutes
-- **Exam Format:** Computer-based, multiple-choice
-- **Exam Type:** Open book
-- **Testing Provider:** Pearson VUE
+Candidates pursuing initial certification through examination generally must complete the applicable Air Conditioning Trade Knowledge examination and the separate Florida Business and Finance examination.
 
-The Class A examination evaluates knowledge associated with the installation, service, maintenance, and operation of air conditioning, refrigeration, heating, and ventilation systems. Candidates should be familiar with system components, ductwork, installation practices, maintenance procedures, energy management, and workplace safety.
+Both examinations are administered through computer-based testing. Candidates apply for examination eligibility through Professional Testing, Inc., before scheduling their examinations with Pearson VUE.
 
-### Florida Class B Air Conditioning Contractor Exam
+### Florida Air A vs. Air B Contractor License
 
-- **Exam Name:** Air Conditioning Class B General Trade Knowledge
-- **Number of Scored Questions:** 80
-- **Time Allowed:** 5 hours
-- **Exam Format:** Computer-based, multiple-choice
-- **Exam Type:** Open book
-- **Testing Provider:** Pearson VUE
-
-The Class B examination covers technical knowledge applicable to air conditioning contracting within the scope of Florida's Class B license. Important areas include HVAC installation, equipment components, system maintenance, troubleshooting, ductwork, safety, and energy management.
-
-### Florida Business & Finance Exam
-
-- **Exam Name:** Construction Business & Finance
-- **Number of Scored Questions:** 120
-- **Time Allowed:** 6 hours and 30 minutes
-- **Exam Format:** Computer-based, multiple-choice
-- **Exam Type:** Open book
-- **Testing Provider:** Pearson VUE
-
-This examination addresses the business management and financial knowledge necessary for professional contracting. Candidates should understand accounting, financial reporting, business administration, contracts, estimating, employee management, and government regulations.
-
-The Florida Air A/B Contractor + Business & Finance Flash Card Combo supports review across both technical and business-related examination subjects.
-
-### Open Book Test
-
-The Florida Class A Air Conditioning, Class B Air Conditioning, and Construction Business & Finance examinations are **open-book examinations**. Candidates may consult authorized reference books during testing, subject to Florida's examination rules.
-
-Although the examinations are open book, preparation remains essential. Candidates must interpret questions, understand technical terminology, perform calculations when necessary, and locate relevant information within their approved references.
-
-Flash card review can help candidates become more familiar with examination subjects before entering the testing environment.
-
-Benefits of regular flash card study include:
-
-- Reinforcing important HVAC terminology and principles.
-- Practicing active recall of technical information.
-- Reviewing business management and financial concepts.
-- Identifying subjects that require additional practice.
-- Improving familiarity with frequently studied trade topics.
-- Supporting organized preparation for multiple examination components.
-
-Flash cards are study aids and are not substitutes for authorized examination reference books. Candidates should use the current official examination reference lists to determine which materials are permitted inside the testing room.
-
-A productive preparation strategy combines flash card review, practice questions, technical calculations, and efficient navigation of approved reference materials.
-
-### Licensing Steps
-
-Becoming a certified Florida Air Conditioning Contractor involves examination preparation, qualification requirements, and a state licensing application.
-
-1. **Choose Your License Classification:** Determine whether the Florida Class A or Class B Air Conditioning Contractor classification matches your intended scope of work.
-2. **Review State Qualifications:** Understand Florida's experience, education, financial responsibility, insurance, and other applicable licensing requirements.
-3. **Register for the Examinations:** Apply for the required construction licensing examinations through Professional Testing, Inc.
-4. **Prepare for Your Exams:** Study Air Conditioning General Trade Knowledge and Business & Finance subjects using appropriate educational resources.
-5. **Schedule Your Testing Appointments:** Once approved, schedule the applicable computer-based examinations through Pearson VUE.
-6. **Complete the Required Examinations:** Take and pass the examination components required for your certification category.
-7. **Apply for Contractor Certification:** Submit the applicable licensing application and supporting documentation to the Florida Department of Business and Professional Regulation.
-8. **Complete Remaining Licensing Requirements:** Satisfy the applicable state requirements before performing work that requires contractor certification.
-
-Passing the examination is one part of the licensing process. Applicants must also meet the other qualifications established for their contractor classification.
-
-### State Requirements
-
-Florida recognizes different air conditioning contractor classifications based on the scope and capacity of the systems contractors are authorized to work on.
+Understanding the difference between Florida Class A and Class B Air Conditioning Contractor licenses is important when selecting the appropriate licensing classification for your professional goals.
 
 ### Florida Class A Air Conditioning Contractor
 
-A Class A Air Conditioning Contractor is authorized to perform a broad range of central air conditioning, heating, ventilation, and refrigeration contracting activities within the statutory scope of the license.
-
-Unlike Class B, the Class A classification is not restricted by the 25-ton cooling and 500,000-BTU heating limitations.
-
-This classification is relevant to contractors seeking broader authority to install, maintain, repair, alter, and design qualifying HVAC systems.
+The Florida Class A Air Conditioning Contractor classification authorizes work involving central HVAC and refrigeration systems without the cooling and heating capacity restrictions imposed on Class B contractors. This classification is appropriate for professionals pursuing larger residential, commercial, and industrial HVAC contracting projects within the authorized scope of the license.
 
 ### Florida Class B Air Conditioning Contractor
 
-A Class B Air Conditioning Contractor works within a more limited system-capacity classification. Florida defines the Class B scope as systems involving no more than **25 tons of cooling and 500,000 BTU of heating in any one system**.
+The Florida Class B Air Conditioning Contractor classification authorizes applicable HVAC and refrigeration contracting work on individual systems with a maximum cooling capacity of 25 tons and a maximum heating capacity of 500,000 BTU.
 
-Class B contractors may perform qualifying installation, repair, maintenance, alteration, and related HVAC activities within their authorized scope.
+The Florida Air A or B Contractor Exam Study Flash Cards + Cram Sheet Combo supports preparation for either classification, allowing candidates to incorporate focused HVAC trade knowledge review into their individual licensing examination study plans.
 
-Neither classification automatically authorizes work outside its statutory definition, including certain plumbing, fuel-line, and electrical power wiring activities.
+### Open Book Test
 
-### Experience and Education
+The Florida Air A and Air B Contractor trade examinations are **open-book examinations**. Candidates may use reference materials authorized by DBPR for their specific examination and testing date.
 
-Florida certified contractor applicants generally must demonstrate qualifying experience or an accepted combination of education and experience. The applicable licensing application establishes the documentation and qualifications required for the selected classification.
+Although approved reference books are permitted, effective examination preparation involves more than bringing books into the testing room. Candidates should develop familiarity with HVAC terminology, technical principles, mechanical codes, and the organization of their reference materials.
 
-Applicants must also satisfy relevant financial responsibility and other licensing conditions.
+The included 250 Florida HVAC contractor exam flash cards help you practice information recall, while the cram sheet provides an additional resource for concentrated technical review before your scheduled examination.
 
-### Business & Finance Examination Exemptions
+Florida examination reference requirements include the following:
 
-Contractors who already hold a current, active license issued by Florida's Construction Industry Licensing Board may qualify for an exemption from the Business & Finance examination when pursuing another applicable license category.
+- Reference materials must remain securely bound throughout the examination.
+- Highlighting and underlining are permitted in approved references.
+- Handwritten and typed notes are prohibited.
+- Removable adhesive tabs are prohibited.
+- Only one copy of each authorized reference is permitted.
+- Air A and Air B candidates must bring an architect's scale that includes 1/4-inch and 1/8-inch scales.
 
-Applicants pursuing their initial certification should prepare for the examination requirements associated with their selected classification.
+The flash cards and cram sheet included in this combo are intended for studying before your examination and are not authorized examination-room references.
 
-### Test Information and Study Materials
+### Florida Air Conditioning Contractor Licensing Steps
 
-Florida Air Conditioning Contractor examinations assess knowledge related to the practical and technical responsibilities of HVAC contracting. Business & Finance preparation adds the administrative and financial principles involved in managing a contracting operation.
+Becoming a certified Florida Class A or Class B Air Conditioning Contractor involves completing the examination, experience, application, and professional qualification requirements established by the state.
 
-The **Florida HVAC Contractor Flash Card Combo** offers a convenient way to incorporate repeated review into a comprehensive examination preparation schedule.
+1. **Select Your HVAC Contractor Classification:** Determine whether the Class A or Class B Air Conditioning Contractor license corresponds with your intended contracting activities.
+2. **Review Professional Experience Requirements:** Identify the qualifying HVAC experience and education requirements associated with your selected classification.
+3. **Apply for Examination Eligibility:** Submit your examination application through Professional Testing, Inc.
+4. **Prepare for Your Required Examinations:** Develop a structured study routine for the HVAC trade examination and the separate Business and Finance examination.
+5. **Schedule Your Examinations:** Arrange your approved computer-based examinations through Pearson VUE.
+6. **Complete Examination Requirements:** Pass the required state certification examinations.
+7. **Submit Your License Application:** Complete the applicable Florida certified contractor license application.
+8. **Complete Background and Financial Requirements:** Provide fingerprints, financial documentation, and other required supporting information.
+9. **Satisfy Insurance Requirements:** Meet applicable insurance and workers' compensation obligations.
 
-### Air Conditioning Class A/B Trade Study Topics
+The Florida Air A or B Contractor Exam Study Flash Cards + Cram Sheet Combo supports the trade examination preparation stage of your HVAC contractor licensing journey.
 
-Florida's Air Conditioning General Trade Knowledge examination outlines identify several important technical subject areas.
+### Florida Air A and Air B Contractor State Requirements
 
-- **Pre-Installation:** Review planning, equipment considerations, system requirements, and preparation for HVAC installation.
-- **Sheet Metal Ducts:** Understand ductwork principles, fabrication considerations, installation practices, and air distribution concepts.
-- **HVAC System Installation:** Study refrigeration, heating, ventilation, and air conditioning installation principles.
-- **Equipment and Components:** Review the functions and installation considerations of refrigeration and HVAC equipment.
-- **Maintenance Analysis:** Develop familiarity with evaluating system operation and identifying equipment performance issues.
-- **Maintenance Service:** Review service procedures, system maintenance concepts, and practical HVAC troubleshooting principles.
-- **Safety and Equipment:** Reinforce safe work practices and the proper understanding of equipment-related hazards.
-- **Energy Management:** Study energy efficiency, equipment performance, and related operational considerations.
-- **Indoor Air Quality:** Review ventilation and indoor environmental quality principles relevant to HVAC contracting.
+Florida requires certified air conditioning contractor applicants to demonstrate professional qualifications and satisfy licensing requirements before receiving their contractor license.
 
-The Class A and Class B examinations cover similar general subject categories, but their examination content distributions differ. Candidates should prioritize the official content outline for their specific classification.
+General certification requirements include:
 
-### Business & Finance Study Topics
+- Being at least 18 years of age.
+- Meeting the four-year qualifying experience requirement or an accepted combination of college education and professional experience.
+- Passing the required certification examinations.
+- Completing fingerprinting and background screening requirements.
+- Demonstrating financial responsibility through required credit documentation.
+- Meeting public liability and property damage insurance requirements.
+- Obtaining workers' compensation insurance or an applicable exemption within the required period.
+- Completing the appropriate contractor license application and paying applicable state fees.
 
-The Florida Construction Business & Finance examination emphasizes knowledge associated with managing a contracting business.
+Florida certified contractor licensing allows contractors to operate statewide within their authorized license classification. Registered contractor licensing follows a different process associated with local competency requirements.
 
-Important study areas include:
+### Reference Books
 
-- **Business Organization:** Understanding business structures and administrative responsibilities.
-- **Financial Management:** Reviewing accounting principles, financial statements, budgeting, and cash flow.
-- **Contracts and Estimating:** Understanding proposals, contract administration, estimating concepts, and project costs.
-- **Purchasing and Operations:** Reviewing business purchases, materials, equipment, and operational planning.
-- **Employee Management:** Understanding payroll, personnel responsibilities, and related management practices.
-- **Government Regulations:** Reviewing applicable contracting laws and business compliance responsibilities.
+The following reference materials appear on both the Florida Air A and Air B Trade Knowledge examination reference lists effective January through December 2026. These resources can complement your HVAC contractor flash cards and cram sheet by providing detailed technical information, mechanical regulations, construction standards, and HVAC system knowledge.
 
-Studying Business & Finance alongside trade knowledge helps candidates prepare for both the technical and management responsibilities associated with contractor certification.
+- **Air Conditioning and Refrigeration Troubleshooting Handbook, 2nd Edition, 2003**
+Provides diagnostic information, refrigeration system troubleshooting techniques, equipment operation principles, and HVAC service concepts.
+- **Code of Federal Regulations, OSHA 29 CFR Part 1926, July 1, 2025**
+Addresses construction workplace safety, occupational hazards, protective equipment, and employee safety requirements.
+- **Contractors Manual, 2025, Including the 2025 Circular E**
+Covers Florida construction contracting regulations, business responsibilities, and contractor management information.
+- **Pipefitters Handbook, 3rd Edition, 1967**
+Provides technical information concerning piping systems, pipe fittings, measurements, dimensions, and practical piping calculations.
+- **NFPA 90A: Standard for the Installation of Air-Conditioning and Ventilating Systems, 2015**
+Addresses installation and fire protection requirements associated with air conditioning and ventilation systems.
+- **NFPA 90B: Standard for the Installation of Warm Air Heating and Air-Conditioning Systems, 2024**
+Provides installation and safety requirements for applicable warm air heating and air conditioning equipment.
+- **NFPA 96: Standard for Ventilation Control and Fire Protection of Commercial Cooking Operations, 2021**
+Covers commercial kitchen ventilation, exhaust equipment, and associated fire protection requirements.
+- **SMACNA Fibrous Glass Duct Construction Standards, 8th Edition, 2021**
+Provides technical standards for fibrous glass duct fabrication and installation.
+- **SMACNA HVAC Duct Construction Standards – Metal and Flexible, 4th Edition, 2020**
+Addresses metal and flexible duct construction, installation methods, reinforcement, and air distribution system standards.
+- **SMACNA Energy Systems Analysis and Management, 2nd Edition, 2014**
+Covers energy management, system performance evaluation, and building energy efficiency principles.
+- **Refrigeration & Air Conditioning Technology, 9th Edition, 2021**
+A comprehensive HVAC technical reference addressing refrigeration cycles, heating systems, air conditioning equipment, electrical principles, troubleshooting, and system maintenance.
+- **Trane Ductulator, 1976 or Later**
+A practical calculation tool used for determining duct dimensions, airflow relationships, air velocity, and friction rates.
+- **Energy Efficient Building Construction in Florida, 2024**
+Addresses energy-efficient building practices, thermal performance, and construction considerations relevant to Florida's climate.
+- **Florida Building Code – Mechanical, 2023**
+Provides mechanical system requirements involving HVAC equipment, ventilation, ductwork, exhaust systems, and mechanical installations.
+- **Florida Building Code – Energy Conservation, 2023**
+Addresses building energy performance, mechanical system efficiency, insulation, and energy conservation requirements.
 
-### Effective Flash Card Study Strategies
+These reference materials are sold separately and are not included in the Florida Air A or B Contractor Exam Study Flash Cards + Cram Sheet Combo. Use the reference list applicable to your scheduled examination date when selecting your books.
 
-For best results, flash cards should be incorporated into a consistent study schedule. Short, frequent review sessions can help reinforce information and make it easier to identify subjects requiring additional attention.
+### HVAC Trade Knowledge and Study Materials
 
-**Practice Active Recall:** Read each prompt and attempt to remember the answer before checking the information. This encourages deeper engagement than passive reading.
+Preparing for the Florida Air A or Air B Contractor exam involves developing knowledge across multiple HVAC disciplines. Experienced technicians may have extensive practical knowledge in equipment installation or service work while needing additional preparation in mechanical codes, system design, or technical calculations.
 
-**Separate Strong and Weak Areas:** Spend more time reviewing topics that are difficult to remember or apply. Revisit those concepts throughout your study schedule.
+Important subjects to incorporate into your broader HVAC contractor exam preparation include:
 
-**Alternate Between Subjects:** Review HVAC trade principles and Business & Finance concepts during separate sessions to maintain progress across both examinations.
+- Air conditioning and refrigeration principles.
+- Heating and ventilation systems.
+- Refrigeration cycles and refrigerant properties.
+- HVAC equipment selection and installation.
+- Air distribution and duct sizing.
+- Heating and cooling load calculations.
+- Psychrometrics and indoor air conditions.
+- HVAC electrical components and controls.
+- Mechanical system troubleshooting.
+- Equipment maintenance and service procedures.
+- Piping systems and installation principles.
+- Commercial ventilation and exhaust systems.
+- Building energy efficiency.
+- Florida mechanical and energy conservation codes.
+- Construction workplace safety.
 
-**Practice Technical Calculations:** Use worked examples and practice problems to strengthen your ability to apply formulas and technical concepts.
+Combine your Florida HVAC contractor flash cards and cram sheet with technical reading, written calculation exercises, and reference navigation practice to develop a balanced preparation routine.
 
-**Use Approved Reference Books:** Practice locating supporting information in the examination references authorized for your classification.
+### 250 Florida HVAC Contractor Exam Study Flash Cards
 
-**Review Consistently:** Return to previously studied topics to reinforce retention and improve familiarity with important concepts.
+The included 250 Florida Air A or B Contractor exam study flash cards provide a practical way to incorporate active recall into your HVAC licensing examination preparation.
 
-A balanced preparation routine includes active recall, technical reading, application-based exercises, and examination-style practice.
+Instead of repeatedly reading the same technical information, flash card studying encourages you to retrieve knowledge independently and evaluate your understanding.
+
+Benefits of incorporating HVAC contractor exam flash cards into your study routine include:
+
+- Reinforcing HVAC trade knowledge through repetition.
+- Encouraging active recall and independent thinking.
+- Identifying challenging technical concepts.
+- Supporting long-term information retention.
+- Creating manageable daily study sessions.
+- Complementing HVAC textbooks and mechanical reference books.
+- Building familiarity with HVAC terminology.
+- Supporting independent and self-paced preparation.
+
+Consider dividing your 250 HVAC contractor flash cards into ten groups of 25 cards. Complete each group independently and separate difficult cards for additional review. Return to challenging concepts regularly while continuing to reinforce familiar information.
+
+### Florida Air A or B Contractor Exam Cram Sheet
+
+The included Florida HVAC contractor exam cram sheet provides another convenient resource for concentrated review throughout your licensing examination preparation.
+
+Use the cram sheet between longer study sessions, before practice examinations, or when refreshing previously studied HVAC concepts.
+
+Combining the cram sheet with 250 Florida air conditioning contractor flash cards allows you to engage with your study material through complementary methods. The flash cards encourage independent knowledge recall, while the cram sheet provides opportunities for focused technical review.
+
+### How to Study for the Florida Air A or Air B Contractor Exam
+
+Effective HVAC contractor examination preparation involves combining technical knowledge with practical problem-solving and efficient reference navigation.
+
+- **Establish a Daily Study Routine:** Dedicate consistent time to reviewing HVAC principles and mechanical requirements.
+- **Divide Your Flash Cards:** Organize your 250 HVAC contractor exam study flash cards into manageable groups.
+- **Practice Active Recall:** Attempt to remember information before reviewing each answer.
+- **Practice HVAC Calculations:** Work through mathematical problems involving heating, cooling, airflow, and mechanical systems.
+- **Develop Reference Navigation Skills:** Become comfortable locating information in your approved examination books.
+- **Review Florida Mechanical Codes:** Develop familiarity with applicable mechanical and energy conservation requirements.
+- **Use Your Cram Sheet:** Incorporate concentrated review between longer preparation sessions.
+- **Practice Time Management:** Complete timed practice questions and develop efficient reference lookup habits.
 
 ### How Pass Your HVAC Exam Helps You Reach Your Goal
 
-At **Pass Your HVAC Exam**, contractor licensing preparation is built around organized study, practical trade knowledge, and the consistent review habits that help candidates approach challenging examinations with confidence.
+At Pass Your HVAC Exam, we understand that preparing for the Florida Air Conditioning Contractor exam requires commitment, technical knowledge, and effective study resources. Our contractor exam preparation materials are designed to support HVAC professionals pursuing licensing and business advancement opportunities.
 
-The Florida Air A/B Contractor + Business & Finance Flash Card Combo supports candidates who want to strengthen their understanding of the technical and financial subjects associated with Florida air conditioning contractor certification.
+Our approach encourages organized study guidance, trade-focused review, practice-oriented preparation, mechanical reference navigation, and consistent reinforcement of important HVAC concepts.
 
-For working HVAC professionals, balancing examination preparation with daily responsibilities can be challenging. Flash card review provides a flexible way to revisit important information without requiring every study session to involve lengthy textbook reading.
+The Florida Air A or B Contractor Exam Study Flash Cards + Cram Sheet Combo supports this approach by providing two complementary resources for air conditioning contractor examination preparation.
 
-By incorporating flash cards into a structured preparation routine, candidates can:
+Use your 250 HVAC contractor flash cards to challenge your knowledge and identify technical subjects requiring additional attention. Incorporate your cram sheet into focused review sessions and supplement your preparation with applicable HVAC reference materials and practice questions.
 
-- **Stay Organized:** Divide examination preparation into manageable technical and business subjects.
-- **Reinforce Trade Knowledge:** Review concepts connected to HVAC installation, maintenance, system operation, and safety.
-- **Strengthen Business Understanding:** Develop familiarity with accounting, contracts, estimating, and business administration.
-- **Support Reference Navigation:** Connect subject review with practice finding information in approved examination materials.
-- **Build Study Confidence:** Recognize progress through repeated practice and greater familiarity with examination topics.
+Explore additional Florida HVAC contractor exam preparation courses, reference books, and study resources at [Pass Your HVAC Exam](https://1examprep.com/) to develop a comprehensive study plan that supports your professional licensing goals.
 
-Pass Your HVAC Exam emphasizes preparation that supports understanding rather than memorization alone. Reviewing concepts, practicing their application, and identifying knowledge gaps can help students develop a more useful foundation for examination day.
+### Frequently Asked Questions
 
-Whether you are pursuing Class A certification or Class B certification, establishing consistent study habits is an important step in working toward your Florida contractor licensing goals.
+### What is included in the Florida Air A or B Contractor Exam Study Flash Cards + Cram Sheet Combo?
 
-**Choose Pass Your HVAC Exam for focused Florida Air Conditioning Contractor exam preparation and make every study session count.**
+This study package includes 250 Florida HVAC contractor exam study flash cards and one cram sheet designed to supplement your Class A or Class B Air Conditioning Contractor examination preparation.
 
-### FAQ Section
+### Can I use this combo for either the Florida Air A or Air B exam?
 
-### What is the Florida Air A/B Contractor + Business & Finance Flash Card Combo?
+Yes. This study combo is intended to support trade knowledge examination preparation for both Florida Class A and Class B Air Conditioning Contractor candidates.
 
-It is a combination of flash card study materials focused on Florida Air Conditioning Class A/B trade knowledge and Construction Business & Finance examination subjects. The combo is intended to support active recall, concept review, and organized study.
+### Are the Florida Air A and Air B Contractor exams open book?
 
-### Can I use this combo to prepare for the Florida Class A or Class B Air Conditioning Contractor exam?
+Yes. Both trade examinations permit approved reference materials under Florida DBPR examination rules.
 
-Yes. The combination focuses on Air A/B contractor trade knowledge and Business & Finance preparation. Candidates should study the official examination content outline corresponding to their chosen licensing classification.
+### How many questions are on the Florida Air A Contractor exam?
 
-### Are Florida Air A/B Contractor exams open book?
+The Florida Class A Air Conditioning Contractor trade examination contains 130 scored questions with an allotted examination time of 7.5 hours.
 
-Yes. Florida's Class A and Class B Air Conditioning Contractor examinations are open book. Candidates may consult reference materials approved for their specific examination, subject to the testing rules.
+### How many questions are on the Florida Air B Contractor exam?
 
-### Is the Florida Business & Finance exam open book?
+The Florida Class B Air Conditioning Contractor trade examination contains 80 scored questions with an allotted examination time of five hours.
 
-Yes. The Florida Construction Business & Finance examination is open book. Candidates must follow the examination requirements regarding approved reference materials.
+### Can I bring my HVAC flash cards or cram sheet into the examination?
 
-### How many questions are on the Florida Air Conditioning Contractor exams?
+No. The flash cards and cram sheet are supplemental study resources intended for preparation before your examination. Only authorized examination references may be used during testing.
 
-The Class A Air Conditioning General Trade Knowledge examination contains 130 scored questions, while the Class B Air Conditioning examination contains 80 scored questions. The Construction Business & Finance examination contains 120 scored questions.
+### Are the HVAC reference books included in this combo?
 
-### What is the difference between the Florida Air A and Air B contractor licenses?
+No. This package includes 250 Florida HVAC contractor exam study flash cards and one cram sheet. HVAC reference books are sold separately.
 
-The Class A classification provides broader HVAC contracting authority without the Class B equipment-capacity limits. The Class B classification is limited to systems of no more than 25 tons of cooling and 500,000 BTU of heating in any one system.
+### Do I also need to take the Florida Business and Finance exam?
 
-### Do I need to pass the Business & Finance exam to become a Florida HVAC contractor?
+Candidates pursuing initial Florida Air Conditioning Contractor certification through examination generally must complete both the applicable trade knowledge examination and the separate Business and Finance examination.
 
-Applicants generally must pass the applicable trade examination and Business & Finance examination. Certain contractors holding a current, active CILB-issued license may qualify for a Business & Finance examination exemption.
+### Who administers the Florida HVAC Contractor exam?
 
-### Can flash cards replace the official contractor exam reference books?
+Florida contractor licensing is regulated by DBPR and the Construction Industry Licensing Board. Pearson VUE administers the computer-based Air Conditioning Contractor examinations.
 
-No. Flash cards are supplemental preparation resources. Candidates should also study the appropriate examination references, practice applying technical concepts, and develop familiarity with locating information in authorized books.
+### Can I use this combo alongside a Florida HVAC contractor exam preparation course?
 
-### Are flash cards allowed inside the Florida contractor examination room?
+Yes. The 250 Florida HVAC contractor exam study flash cards and cram sheet can complement contractor exam preparation courses, HVAC textbooks, mechanical code references, and practice examinations.
 
-Study flash cards are not standard approved examination-room references. Candidates may bring only the materials permitted under Florida's examination rules for their specific test.
+### Why purchase the Florida Air A or B Contractor Flash Cards + Cram Sheet Combo from Pass Your HVAC Exam?
 
-### Who should use the Florida Air A/B Contractor Flash Card Combo?
+This combo combines 250 HVAC contractor exam study flash cards and a cram sheet, providing complementary resources for active recall, concentrated technical review, information retention, and organized preparation for either Florida Air Conditioning Contractor trade examination.
 
-The combo is suitable for HVAC technicians, contractor licensing applicants, experienced trade professionals, and individuals preparing for Florida Air Conditioning Class A or Class B certification examinations who want a convenient supplemental review resource.
-
-### How can flash cards help with Florida HVAC contractor exam preparation?
-
-Flash cards encourage active recall and repeated review. They help candidates strengthen their familiarity with technical terms, business concepts, and important examination subjects while identifying areas that need further study.
-
-### Why choose Pass Your HVAC Exam for Florida contractor licensing preparation?
-
-Pass Your HVAC Exam supports candidates through trade-focused study guidance, structured review, practice-oriented preparation, and confidence-building study habits. The Florida Air A/B Contractor + Business & Finance Flash Card Combo provides a convenient supplement to a comprehensive Florida HVAC contractor examination study plan.
-
-**Strengthen your HVAC knowledge, improve your Business & Finance preparation, and take the next step toward your Florida Air Conditioning Contractor licensing goals with 1 Exam Prep.**
+**Invest in your HVAC career with the Florida Air A or B Contractor Exam Study Flash Cards + Cram Sheet Combo from 1 Exam Prep. Get 250 HVAC contractor exam study flash cards and a cram sheet to reinforce your technical knowledge, strengthen your study routine, and prepare with greater confidence for your Florida Class A or Class B Air Conditioning Contractor licensing examination.**
 
 ## How does the Class A and Class B Air Conditioning Contractor (Air A, Air B) exam work?
 
@@ -303,16 +307,16 @@ The Class A and Class B Air Conditioning Contractor (Air A, Air B) license comes
 
 ## Other Class A and Class B Air Conditioning Contractor (Air A, Air B) options
 
-[**Pre-Printed Tabs** Florida Air A or Air B Contractor Exam; Pre-Printed Tabs (Ta… $101.99](https://passyourhvacexam.com/florida-air-a-air-b-contractor/tabs/) · [**Pre-Printed Tabs and Highlights** Florida Air A or Air B Contractor Exam; Pre-Printed Tabs and… $150](https://passyourhvacexam.com/florida-air-a-air-b-contractor/tabs-highlights/) · [**Flash Cards** Florida Air A or B Contractor Exam Prep Study Flash Cards $65](https://passyourhvacexam.com/florida-air-a-air-b-contractor/flash-cards/) · [**Online Practice Questions** Florida Air A Contractor Exam - Online Practice Questions $79.99](https://passyourhvacexam.com/florida-air-a-air-b-contractor/online-practice-exams-air-a/) · [**Introduction Course** Introduction to Becoming a Florida Air A Contractor $79.99](https://passyourhvacexam.com/florida-air-a-air-b-contractor/intro-course-air-a/) · [**Online Exam Prep Course** Florida Air A Contractor Trade Exam - Online Exam Prep Cours… $395](https://passyourhvacexam.com/florida-air-a-air-b-contractor/online-course-air-a/) · [**Complete Book Package** Florida Air A and Air B Contractor Exam Complete Book Set - … $1,645](https://passyourhvacexam.com/florida-air-a-air-b-contractor/book-package/) · [**Highlighted and Tabbed Books** Florida Air A or Air B Contractor Exam Complete Book Set - T… $2,195](https://passyourhvacexam.com/florida-air-a-air-b-contractor/highlighted-tabbed/) [Compare every Class A and Class B Air Conditioning Contractor (Air A, Air B) package →](https://passyourhvacexam.com/florida-air-a-air-b-contractor/) [Choose a different license →](https://passyourhvacexam.com/)
+[**Pre-Printed Tabs** Florida Air A or Air B Contractor Exam; Pre-Printed Tabs (Ta… $101.99](https://passyourhvacexam.com/florida-air-a-air-b-contractor/tabs/) · [**Pre-Printed Tabs and Highlights** Florida Air A or Air B Contractor Exam; Pre-Printed Tabs and… $150](https://passyourhvacexam.com/florida-air-a-air-b-contractor/tabs-highlights/) · [**Flash Cards** Florida Air A or B Contractor Exam Prep Study Flash Cards $65](https://passyourhvacexam.com/florida-air-a-air-b-contractor/flash-cards/) · [**Flash Cards** Florida Air A/B Contractor + Business & Finance Flash Card C… $99](https://passyourhvacexam.com/florida-air-a-air-b-contractor/flash-cards-3/) · [**Online Practice Questions** Florida Air A Contractor Exam - Online Practice Questions $79.99](https://passyourhvacexam.com/florida-air-a-air-b-contractor/online-practice-exams-air-a/) · [**Introduction Course** Introduction to Becoming a Florida Air A Contractor $79.99](https://passyourhvacexam.com/florida-air-a-air-b-contractor/intro-course-air-a/) · [**Online Exam Prep Course** Florida Air A Contractor Trade Exam - Online Exam Prep Cours… $395](https://passyourhvacexam.com/florida-air-a-air-b-contractor/online-course-air-a/) · [**Complete Book Package** Florida Air A and Air B Contractor Exam Complete Book Set - … $1,645](https://passyourhvacexam.com/florida-air-a-air-b-contractor/book-package/) [Compare every Class A and Class B Air Conditioning Contractor (Air A, Air B) package →](https://passyourhvacexam.com/florida-air-a-air-b-contractor/) [Choose a different license →](https://passyourhvacexam.com/)
 
 ### More Florida licenses
 [All Florida licenses](https://passyourhvacexam.com/florida/) · [HVAC exam FAQ](https://passyourhvacexam.com/faq/) · [Study tips](https://passyourhvacexam.com/blog/)
 
 ## Questions before you buy
 
-### How much is the Florida Air A/B Contractor + Business & Finance Flash Card Combo?
+### How much is the Florida Air A or B Contractor Exam Study Flash Cards + Cram Sheet Combo?
 
-$99. The price at checkout is the one that applies, and it is shown before you pay.
+$95 to $490 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 

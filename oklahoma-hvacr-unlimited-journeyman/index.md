@@ -88,7 +88,7 @@ $1,195 (was $1,395) Save 14%  to $1,490
 [Buy now](https://1examprep.com/cart/46304190726201:1?attributes%5BSite%5D=passyourhvacexam.com&ref=passyourhvacexam.com) · [Details](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/highlighted-tabbed/)
 
 Books and Courses Rental
-[Oklahoma HVACR Journeyman Unlimited Contractor - Book & Course Rental Package](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/rental-package/)
+[Oklahoma HVACR Journeyman Unlimited Contractor - Book Rental Package](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/rental-package/)
 
 The reference books on rental plus the online course, returned after your exam.
 

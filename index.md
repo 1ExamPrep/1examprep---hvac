@@ -21,7 +21,7 @@ Tap your state. Each state page names the board that issues HVAC licenses, expla
 
 ## Key takeaways
 
-- 266 products across 49 licenses in 18 states and DC, from $29.99 to $4,395.
+- 267 products across 49 licenses in 18 states and DC, from $29.99 to $4,395.
 - Every state runs its own HVAC exam; a few, such as Missouri, Nebraska and Wyoming, leave licensing to cities.
 - EPA Section 608 is a separate federal certification for handling refrigerant; most contractors need both.
 - Highlighted and tabbed books save the most time on open-book exams such as Arizona C-39 and Oklahoma HVACR.
@@ -71,7 +71,7 @@ $495 (was $695) Save 29%
 
 - [**Arkansas** 5 licenses · 40 packages from $79.99](https://passyourhvacexam.com/arkansas/)
 - [**Delaware** 6 licenses · 48 packages from $79.99](https://passyourhvacexam.com/delaware/)
-- [**Florida** 1 license · 12 packages from $65](https://passyourhvacexam.com/florida/)
+- [**Florida** 1 license · 13 packages from $65](https://passyourhvacexam.com/florida/)
 - [**Idaho** 3 licenses · 20 packages from $79.99](https://passyourhvacexam.com/idaho/)
 - [**Iowa** 2 licenses · 2 packages from $745](https://passyourhvacexam.com/iowa/)
 - [**Kentucky** 4 licenses · 21 packages from $79.99](https://passyourhvacexam.com/kentucky/)
@@ -123,7 +123,7 @@ Most licenses offer the same building blocks. Prices vary by license because the
 Package | What you get | Price range | Products
 Pre-Printed Tabs | pre-printed tabs for the reference books | $29.99 to $101.99 | 5
 Pre-Printed Tabs and Highlights | pre-printed tabs plus highlighting guides for the reference books | $150 | 1
-Flash Cards | study flash cards for quick review | $65 to $99 | 3
+Flash Cards | study flash cards for quick review | $65 to $99 | 4
 Online Practice Questions | online practice questions with explanations | $79.99 | 25
 Introduction Course | a short introduction to becoming a licensed contractor in the state | $79.99 | 1
 Online Exam Prep Course | a self-study online course built around the exam | $195 to $395 | 35

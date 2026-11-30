@@ -1,6 +1,6 @@
 # Pass Your HVAC Exam
 
-> Exam prep for 49 HVAC, refrigeration and heating licenses in 35 states and Washington DC, grouped by state, plus HVAC reference books. 266 products: online courses, reference book packages, highlighted books, rentals, combos and The 1 Package. Buy buttons go straight to checkout; orders are fulfilled by 1 Exam Prep. Phone (877) 775-9400, email sales@1examprep.com.
+> Exam prep for 49 HVAC, refrigeration and heating licenses in 35 states and Washington DC, grouped by state, plus HVAC reference books. 267 products: online courses, reference book packages, highlighted books, rentals, combos and The 1 Package. Buy buttons go straight to checkout; orders are fulfilled by 1 Exam Prep. Phone (877) 775-9400, email sales@1examprep.com.
 
 ## How the site is organised
 
@@ -31,7 +31,7 @@
 ## Florida
 
 - [Florida state page](https://passyourhvacexam.com/florida/index.md): the Florida Construction Industry Licensing Board (CILB)
-- [Class A and Class B Air Conditioning Contractor (Air A, Air B)](https://passyourhvacexam.com/florida-air-a-air-b-contractor/index.md): 12 options from $65
+- [Class A and Class B Air Conditioning Contractor (Air A, Air B)](https://passyourhvacexam.com/florida-air-a-air-b-contractor/index.md): 13 options from $65
 
 ## Idaho
 

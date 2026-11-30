@@ -10,9 +10,9 @@ description: Books and Courses Rental for the Oklahoma HVACR Unlimited Journeyma
 
 HVACR Unlimited Journeyman · Books and Courses Rental
 
-# Oklahoma HVACR Journeyman Unlimited Contractor - Book & Course Rental Package
+# Oklahoma HVACR Journeyman Unlimited Contractor - Book Rental Package
 
-The Oklahoma HVACR Journeyman Unlimited Contractor - Book & Course Rental Package is the reference books on rental plus the online course, returned after your exam for the HVACR Unlimited Journeyman exam (Oklahoma), at $1,420, 17% off the $1,720 list price. Books ship from our fulfillment center; online parts arrive by email.
+The Oklahoma HVACR Journeyman Unlimited Contractor - Book Rental Package is the reference books on rental plus the online course, returned after your exam for the HVACR Unlimited Journeyman exam (Oklahoma), at $1,420, 17% off the $1,720 list price. Books ship from our fulfillment center; online parts arrive by email. Call (877) 775-9400 with questions first.
 
 $1,420 (was $1,720) Save 17% [Buy now, go to checkout](https://1examprep.com/cart/45605517885497:1?attributes%5BSite%5D=passyourhvacexam.com&ref=passyourhvacexam.com)
 
@@ -325,7 +325,7 @@ The HVACR Unlimited Journeyman license comes from the Oklahoma Construction Indu
 
 ## Questions before you buy
 
-### How much is the Oklahoma HVACR Journeyman Unlimited Contractor - Book & Course Rental Package?
+### How much is the Oklahoma HVACR Journeyman Unlimited Contractor - Book Rental Package?
 
 $1,420 to $2,070 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 

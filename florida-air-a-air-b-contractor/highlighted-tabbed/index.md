@@ -34,11 +34,11 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 - Highlighted and Tabbed Books: the reference books already highlighted and tabbed
 - Written for the Class A and Class B Air Conditioning Contractor (Air A, Air B) exam
 - Books ship from our fulfillment center, 1 Exam Prep
-- Options from $2,195 to $2,640, chosen above before checkout
+- Options from $2,195 to $2,650, chosen above before checkout
 
-The Highlighted and Tabbed Books costs $2,195 to $2,640 with the options above and is written for the Class A and Class B Air Conditioning Contractor (Air A, Air B) exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Highlighted and Tabbed Books costs $2,195 to $2,650 with the options above and is written for the Class A and Class B Air Conditioning Contractor (Air A, Air B) exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
 
-**Options at checkout:** Highlighted & Tabbed Book Set; Highlighted & Tabbed Books + Online Self Study Course [+$395]; Highlighted & Tabbed Books + Online Course + Flash Cards [+$445]. Pick one above and the price updates.
+**Options at checkout:** Highlighted & Tabbed Book Set; Highlighted & Tabbed Books + Online Self Study Course [+$395]; Highlighted & Tabbed Books + Online Course + Flash Cards + Cram Sheet [+$455]. Pick one above and the price updates.
 
 ## About this Class A and Class B Air Conditioning Contractor (Air A, Air B) package
 
@@ -297,7 +297,7 @@ The Class A and Class B Air Conditioning Contractor (Air A, Air B) license comes
 
 ## Other Class A and Class B Air Conditioning Contractor (Air A, Air B) options
 
-[**Pre-Printed Tabs** Florida Air A or Air B Contractor Exam; Pre-Printed Tabs (Ta… $101.99](https://passyourhvacexam.com/florida-air-a-air-b-contractor/tabs/) · [**Pre-Printed Tabs and Highlights** Florida Air A or Air B Contractor Exam; Pre-Printed Tabs and… $150](https://passyourhvacexam.com/florida-air-a-air-b-contractor/tabs-highlights/) · [**Flash Cards** Florida Air A or B Contractor Exam Prep Study Flash Cards $65](https://passyourhvacexam.com/florida-air-a-air-b-contractor/flash-cards/) · [**Flash Cards** Florida Air A/B Contractor + Business & Finance Flash Card C… $99](https://passyourhvacexam.com/florida-air-a-air-b-contractor/flash-cards-2/) · [**Online Practice Questions** Florida Air A Contractor Exam - Online Practice Questions $79.99](https://passyourhvacexam.com/florida-air-a-air-b-contractor/online-practice-exams-air-a/) · [**Introduction Course** Introduction to Becoming a Florida Air A Contractor $79.99](https://passyourhvacexam.com/florida-air-a-air-b-contractor/intro-course-air-a/) · [**Online Exam Prep Course** Florida Air A Contractor Trade Exam - Online Exam Prep Cours… $395](https://passyourhvacexam.com/florida-air-a-air-b-contractor/online-course-air-a/) · [**Complete Book Package** Florida Air A and Air B Contractor Exam Complete Book Set - … $1,645](https://passyourhvacexam.com/florida-air-a-air-b-contractor/book-package/) [Compare every Class A and Class B Air Conditioning Contractor (Air A, Air B) package →](https://passyourhvacexam.com/florida-air-a-air-b-contractor/) [Choose a different license →](https://passyourhvacexam.com/)
+[**Pre-Printed Tabs** Florida Air A or Air B Contractor Exam; Pre-Printed Tabs (Ta… $101.99](https://passyourhvacexam.com/florida-air-a-air-b-contractor/tabs/) · [**Pre-Printed Tabs and Highlights** Florida Air A or Air B Contractor Exam; Pre-Printed Tabs and… $150](https://passyourhvacexam.com/florida-air-a-air-b-contractor/tabs-highlights/) · [**Flash Cards** Florida Air A or B Contractor Exam Prep Study Flash Cards $65](https://passyourhvacexam.com/florida-air-a-air-b-contractor/flash-cards/) · [**Flash Cards** Florida Air A or B Contractor Exam Study Flash Cards + Cram … $95](https://passyourhvacexam.com/florida-air-a-air-b-contractor/flash-cards-2/) · [**Flash Cards** Florida Air A/B Contractor + Business & Finance Flash Card C… $99](https://passyourhvacexam.com/florida-air-a-air-b-contractor/flash-cards-3/) · [**Online Practice Questions** Florida Air A Contractor Exam - Online Practice Questions $79.99](https://passyourhvacexam.com/florida-air-a-air-b-contractor/online-practice-exams-air-a/) · [**Introduction Course** Introduction to Becoming a Florida Air A Contractor $79.99](https://passyourhvacexam.com/florida-air-a-air-b-contractor/intro-course-air-a/) · [**Online Exam Prep Course** Florida Air A Contractor Trade Exam - Online Exam Prep Cours… $395](https://passyourhvacexam.com/florida-air-a-air-b-contractor/online-course-air-a/) [Compare every Class A and Class B Air Conditioning Contractor (Air A, Air B) package →](https://passyourhvacexam.com/florida-air-a-air-b-contractor/) [Choose a different license →](https://passyourhvacexam.com/)
 
 ### More Florida licenses
 [All Florida licenses](https://passyourhvacexam.com/florida/) · [HVAC exam FAQ](https://passyourhvacexam.com/faq/) · [Study tips](https://passyourhvacexam.com/blog/)
@@ -306,7 +306,7 @@ The Class A and Class B Air Conditioning Contractor (Air A, Air B) license comes
 
 ### How much is the Florida Air A or Air B Contractor Exam Complete Book Set - Trade Books - Highlig?
 
-$2,195 to $2,640 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
+$2,195 to $2,650 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 

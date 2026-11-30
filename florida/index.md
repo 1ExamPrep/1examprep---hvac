@@ -3,14 +3,14 @@ title: Florida HVAC License Exam Prep
 url: https://passyourhvacexam.com/florida/
 updated: 2026-11-30
 site: Pass Your HVAC Exam
-description: Florida HVAC license exam prep: 1 license and 12 packages from $65, with books, highlighted and tabbed sets, online courses and one-click checkout.
+description: Florida HVAC license exam prep: 1 license and 13 packages from $65, with books, highlighted and tabbed sets, online courses and one-click checkout.
 ---
 
 [All states](https://passyourhvacexam.com/) /Florida
 
 # Florida HVAC license exam prep
 
-Florida HVAC licenses come from the Florida Construction Industry Licensing Board (CILB). We carry prep for 1 license in Florida, Class A and Class B Air Conditioning Contractor (Air A, Air B), with 12 packages from $65 to $4,395. Pick your license below to compare books, courses and complete packages.
+Florida HVAC licenses come from the Florida Construction Industry Licensing Board (CILB). We carry prep for 1 license in Florida, Class A and Class B Air Conditioning Contractor (Air A, Air B), with 13 packages from $65 to $4,395. Pick your license below to compare books, courses and complete packages.
 See the Florida licenses
 LicensesCompareHow licensing worksFAQSources
 
@@ -34,7 +34,7 @@ Licenses here
 
 Packages
 
-12, from $65
+13, from $65
 
 [Official site](https://www2.myfloridalicense.com/construction-industry/)
 See the licenses
@@ -43,7 +43,7 @@ Not sure which license? Call [(877) 775-9400](tel:+18777759400)
 ## Key takeaways
 
 - The Florida Construction Industry Licensing Board certifies Class A and Class B air conditioning contractors statewide.
-- 12 packages covering 1 license in Florida, from $65 to $4,395.
+- 13 packages covering 1 license in Florida, from $65 to $4,395.
 - Pearson VUE gives the state Air A and Air B trade exams.
 - Buy now goes straight to secure checkout; books ship free from 1 Exam Prep.
 
@@ -51,16 +51,16 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 
 ## Which Florida HVAC licenses do we cover?
 
-1 license and 12 packages. Pick one to compare every package for that exam.
+1 license and 13 packages. Pick one to compare every package for that exam.
 
-- [**Class A and Class B Air Conditioning Contractor (Air A, Air B)** 12 options from $65](https://passyourhvacexam.com/florida-air-a-air-b-contractor/)
+- [**Class A and Class B Air Conditioning Contractor (Air A, Air B)** 13 options from $65](https://passyourhvacexam.com/florida-air-a-air-b-contractor/)
 
 ## How do the Florida licenses compare?
 
 Starting price and the most complete package for each license.
 
 License | Options | From | Most complete
-[Class A and Class B Air Conditioning Contractor (Air A, Air B)](https://passyourhvacexam.com/florida-air-a-air-b-contractor/) | 12 | $65 | The 1 Package, $4,395
+[Class A and Class B Air Conditioning Contractor (Air A, Air B)](https://passyourhvacexam.com/florida-air-a-air-b-contractor/) | 13 | $65 | The 1 Package, $4,395
 
 ## How does HVAC licensing work in Florida?
 
@@ -86,7 +86,7 @@ Many HVAC trade exams are open book, but the rule depends on the exam. Your cand
 
 ### How much does Florida HVAC exam prep cost?
 
-Prep for the Florida licenses here runs from $65 to $4,395 across 12 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
+Prep for the Florida licenses here runs from $65 to $4,395 across 13 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
 
 ### Which Florida license should I study for?
 
