@@ -1,7 +1,7 @@
 ---
 title: HVAC License Exam: 15 Common Questions Answered
 url: https://passyourhvacexam.com/blog/hvac-license-exam-questions-answered/
-updated: 2026-12-02
+updated: 2026-12-04
 site: Pass Your HVAC Exam
 description: HVAC license answers: how long it takes, hours needed, license types, master HVAC, EPA 608 vs state licenses, open-book rules and how to study and pass.
 ---
@@ -22,7 +22,7 @@ How long does it take to get an HVAC license, is the test hard, is it open book 
 - Most states want two to five years of supervised work before a contractor or master exam.
 - Oklahoma's HVACR Unlimited exam is 90 questions in 240 minutes with a 70 percent pass mark, a good picture of what to expect.
 
-Updated December 2, 2026 · prices checked against the 1 Exam Prep store
+Updated December 4, 2026 · prices checked against the 1 Exam Prep store
 
 An HVAC license comes from your state or local board and usually takes two to five years of supervised work plus a trade exam. EPA 608 is a separate federal certification for handling refrigerant. Many HVAC trade exams are open book, with a pass mark around 70 percent. Here are the 15 questions HVAC techs search most.
 
@@ -147,6 +147,14 @@ Exam prep for 49 HVAC, refrigeration and heating licenses in 35 states and DC.
 ## Keep reading
 
 [
+HVAC Live Class Format and Requirements for Exam
+
+December 4, 2026 11 min read
+
+## HVAC Live Class Format and Requirements for Exam Prep: What You Need to Know
+
+If you are gearing up to take your HVAC licensing exam, attending a live class can be one of the smartest moves you make. These classes are designed to help you navigate the complex technical codes, business laws, and practical questions that show up on state licensing exams. A live class usually la
+](https://passyourhvacexam.com/blog/hvac-live-class-format-requirements/) · [
 Difference Between HVAC Exam Study Books and Hig
 
 December 2, 2026 11 min read
@@ -161,14 +169,7 @@ November 26, 2026 8 min read
 ## Which HVAC Licensing Books Cover Business and Law Sections Thoroughly?
 
 If you’re preparing for HVAC licensing exams, especially the business and law portions, choosing the right study materials can make all the difference. The business and law sections require understanding state contractor licensing laws, business management, contracts, labor regulations, safety rules
-](https://passyourhvacexam.com/blog/hvac-licensing-books-business-law/) · [
-
-November 18, 2026 10 min read
-
-## Best HVAC License Exam Prep Books for Refrigeration Certification: Pass Your HVAC Exam vs Competitors
-
-Preparing for a refrigeration certification HVAC license exam requires focused study materials that cover mechanical refrigeration theory, relevant state codes, and typical exam formats, including both trade and business law sections. Pass Your HVAC Exam specializes in this niche, offering books and
-](https://passyourhvacexam.com/blog/best-hvac-refrigeration-license-exam-prep-books/)
+](https://passyourhvacexam.com/blog/hvac-licensing-books-business-law/)
 
 ---
 

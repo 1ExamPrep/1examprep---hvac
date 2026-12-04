@@ -1,7 +1,7 @@
 ---
 title: HVAC Exam Study Books vs Highlighted Materials: Key Differen
 url: https://passyourhvacexam.com/blog/hvac-exam-study-books-vs-highlighted-materials/
-updated: 2026-12-02
+updated: 2026-12-04
 site: Pass Your HVAC Exam
 description: Explore the differences between HVAC exam study books and highlighted materials to find what fits your study style and exam needs.
 ---
@@ -21,7 +21,7 @@ Successfully passing an HVAC licensing exam involves choosing the right study ma
 - Highlighted guides cost more due to additional prep work but save time during study and testing.
 - Combining both study books and highlighted materials can optimize exam preparation and performance.
 
-Updated December 2, 2026 · prices checked against the 1 Exam Prep store
+Updated December 4, 2026 · prices checked against the 1 Exam Prep store
 
 ## Difference Between HVAC Exam Study Books and Highlighted Materials: What’s the Real Cost?
 
@@ -222,6 +222,14 @@ Exam prep for 49 HVAC, refrigeration and heating licenses in 35 states and DC.
 ## Keep reading
 
 [
+HVAC Live Class Format and Requirements for Exam
+
+December 4, 2026 11 min read
+
+## HVAC Live Class Format and Requirements for Exam Prep: What You Need to Know
+
+If you are gearing up to take your HVAC licensing exam, attending a live class can be one of the smartest moves you make. These classes are designed to help you navigate the complex technical codes, business laws, and practical questions that show up on state licensing exams. A live class usually la
+](https://passyourhvacexam.com/blog/hvac-live-class-format-requirements/) · [
 
 November 26, 2026 8 min read
 
@@ -236,14 +244,7 @@ November 23, 2026 7 min read
 ## HVAC License Exam: 15 Questions People Ask, Answered
 
 How long does it take to get an HVAC license, is the test hard, is it open book and what is the difference between EPA 608 and a state license? Straight answers to the 15 questions HVAC techs search most. Each answer is short, plain and checked against the official board and exam sources.
-](https://passyourhvacexam.com/blog/hvac-license-exam-questions-answered/) · [
-
-November 18, 2026 10 min read
-
-## Best HVAC License Exam Prep Books for Refrigeration Certification: Pass Your HVAC Exam vs Competitors
-
-Preparing for a refrigeration certification HVAC license exam requires focused study materials that cover mechanical refrigeration theory, relevant state codes, and typical exam formats, including both trade and business law sections. Pass Your HVAC Exam specializes in this niche, offering books and
-](https://passyourhvacexam.com/blog/best-hvac-refrigeration-license-exam-prep-books/)
+](https://passyourhvacexam.com/blog/hvac-license-exam-questions-answered/)
 
 ---
 

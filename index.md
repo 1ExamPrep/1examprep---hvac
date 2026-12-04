@@ -1,7 +1,7 @@
 ---
 title: HVAC License Exam Prep by State | Pass Your HVAC Exam
 url: https://passyourhvacexam.com/
-updated: 2026-12-02
+updated: 2026-12-04
 site: Pass Your HVAC Exam
 description: Exam prep for 49 HVAC, refrigeration and heating licenses in 35 states and DC: books, highlighted and tabbed sets, online courses and live classes.
 ---
@@ -27,7 +27,7 @@ Tap your state. Each state page names the board that issues HVAC licenses, expla
 - Highlighted and tabbed books save the most time on open-book exams such as Arizona C-39 and Oklahoma HVACR.
 - Every Buy now button goes straight to secure checkout at our fulfillment center, 1 Exam Prep.
 
-Updated December 2, 2026 · prices checked against the 1 Exam Prep store
+Updated December 4, 2026 · prices checked against the 1 Exam Prep store
 
 ## What do HVAC candidates buy most?
 
@@ -159,7 +159,7 @@ Buy now opens secure checkout at 1 Exam Prep. Books ship free and online courses
 
 Study plans and HVAC licensing news, each post checked against the board that sets the rule.
 
-[December 2, 2026**Difference Between HVAC Exam Study Books and Highlighted Materials: What’s the Real Cost?** Successfully passing an HVAC licensing exam involves choosing the right study materials. Study books and highlighted materials serve different.](https://passyourhvacexam.com/blog/hvac-exam-study-books-vs-highlighted-materials/) · [November 26, 2026**Which HVAC Licensing Books Cover Business and Law Sections Thoroughly?** If you’re preparing for HVAC licensing exams, especially the business and law portions, choosing the right study materials can make all the.](https://passyourhvacexam.com/blog/hvac-licensing-books-business-law/) · [November 23, 2026**HVAC License Exam: 15 Questions People Ask, Answered** How long does it take to get an HVAC license, is the test hard, is it open book and what is the difference between EPA 608 and a state license?.](https://passyourhvacexam.com/blog/hvac-license-exam-questions-answered/)
+[December 4, 2026**HVAC Live Class Format and Requirements for Exam Prep: What You Need to Know** If you are gearing up to take your HVAC licensing exam, attending a live class can be one of the smartest moves you make. These classes are designed.](https://passyourhvacexam.com/blog/hvac-live-class-format-requirements/) · [December 2, 2026**Difference Between HVAC Exam Study Books and Highlighted Materials: What’s the Real Cost?** Successfully passing an HVAC licensing exam involves choosing the right study materials. Study books and highlighted materials serve different.](https://passyourhvacexam.com/blog/hvac-exam-study-books-vs-highlighted-materials/) · [November 26, 2026**Which HVAC Licensing Books Cover Business and Law Sections Thoroughly?** If you’re preparing for HVAC licensing exams, especially the business and law portions, choosing the right study materials can make all the.](https://passyourhvacexam.com/blog/hvac-licensing-books-business-law/)
 [See every post](https://passyourhvacexam.com/blog/)
 
 ## What do people ask before buying?
@@ -202,7 +202,7 @@ Books ship free from our fulfillment center, 1 Exam Prep, by USPS Media Mail. On
 - [Oklahoma Construction Industries Board](https://oklahoma.gov/cib.html)
 - [Arizona Registrar of Contractors](https://roc.az.gov/)
 
-Licensing facts checked against these pages; last updated December 2, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 4, 2026. Rules change, so confirm with the board before you apply.
 
 ## Your exam date is not moving. *Start today.*
 
