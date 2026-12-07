@@ -78,7 +78,7 @@ The package also includes Business Formation assistance, EIN Filing with the IRS
 
 The Tennessee CMC-C classification is the HVAC/Refrigeration Contractor classification within the Tennessee contractor licensing system. The trade exam is designed for candidates pursuing contractor licensing for heating, ventilation, air conditioning, refrigeration, and related mechanical work.
 
-The CMC-C exam is delivered in a computerized format and is open book. Candidates preparing for the exam should therefore focus on two important skills: understanding HVAC and refrigeration concepts and knowing how to efficiently navigate the approved reference materials. :contentReference[oaicite:0]{index=0}
+The CMC-C exam is delivered in a computerized format and is open book. Candidates preparing for the exam should therefore focus on two important skills: understanding HVAC and refrigeration concepts and knowing how to efficiently navigate the approved reference materials.
 
 The references included with The 1 Package represent major areas of HVAC and refrigeration knowledge. The International Mechanical Code addresses mechanical-system requirements. Modern Refrigeration and Air Conditioning and Refrigeration and Air Conditioning Technology provide detailed trade knowledge. The SMACNA manual supports preparation involving residential comfort systems and duct-related practices, while HVAC Basics for Contractors provides additional contractor-focused HVAC material.
 
@@ -90,7 +90,7 @@ Developing this connection between subjects and books can help make your prepara
 
 ### Open Book Test
 
-The Tennessee CMC-C Mechanical HVAC / Refrigeration Contractor exam is an **open-book test**. Current Tennessee contractor examination materials identify Tennessee contractor examinations as open-book examinations. :contentReference[oaicite:1]{index=1}
+The Tennessee CMC-C Mechanical HVAC / Refrigeration Contractor exam is an **open-book test**. Current Tennessee contractor examination materials identify Tennessee contractor examinations as open-book examinations.
 
 Open-book testing does not eliminate the need to study. HVAC and refrigeration references contain extensive technical information, and attempting to locate every answer in unfamiliar books during the examination can take valuable time.
 
@@ -104,7 +104,7 @@ Instead of randomly searching across every reference, develop a repeatable syste
 
 ### Licensing Steps
 
-Tennessee contractor licensing is administered by the Tennessee Board for Licensing Contractors. The CMC-C classification is identified as the HVAC/Refrigeration Contractor classification. Tennessee also requires contractor applicants pursuing tested classifications to complete applicable examination and licensing requirements. :contentReference[oaicite:2]{index=2}
+Tennessee contractor licensing is administered by the Tennessee Board for Licensing Contractors. The CMC-C classification is identified as the HVAC/Refrigeration Contractor classification. Tennessee also requires contractor applicants pursuing tested classifications to complete applicable examination and licensing requirements.
 
 1. **Determine the correct contractor classification.** Make sure the Tennessee CMC-C HVAC/Refrigeration Contractor classification corresponds with the work your business intends to perform.
 2. **Establish your business structure.** The 1 Package includes Business Formation assistance for an LLC or corporation.
@@ -118,11 +118,11 @@ Tennessee contractor licensing is administered by the Tennessee Board for Licens
 
 ### State Requirements
 
-Tennessee contractor licensing requirements depend on the classification, business entity, qualifying agent, monetary limit, and individual application. The Tennessee Board for Licensing Contractors administers the licensing process and determines whether an applicant meets the requirements for the requested license. :contentReference[oaicite:3]{index=3}
+Tennessee contractor licensing requirements depend on the classification, business entity, qualifying agent, monetary limit, and individual application. The Tennessee Board for Licensing Contractors administers the licensing process and determines whether an applicant meets the requirements for the requested license.
 
 The qualifying agent is the individual who satisfies the applicable examination requirement for the business seeking the contractor license. The qualifying agent may be associated with the entity according to the requirements established for Tennessee contractor applicants.
 
-Tennessee contractor applications also involve financial information. The Board uses financial information as part of determining the monetary limit associated with a contractor license. Applicants should make sure that business, financial, ownership, and qualifying-agent information is completed accurately. :contentReference[oaicite:4]{index=4}
+Tennessee contractor applications also involve financial information. The Board uses financial information as part of determining the monetary limit associated with a contractor license. Applicants should make sure that business, financial, ownership, and qualifying-agent information is completed accurately.
 
 Passing the CMC-C exam does not by itself issue a Tennessee contractor license. The examination is one component of the overall licensing process. Applicants must complete all applicable Board requirements before receiving the requested license and classification.
 
@@ -201,7 +201,7 @@ Yes. **All included books are highlighted and tabbed** to support organized stud
 
 ### Is the Tennessee CMC-C HVAC / Refrigeration Contractor exam open book?
 
-Yes. Tennessee's current contractor examination program identifies the CMC-C HVAC/Refrigeration Contractor exam as an open-book examination. :contentReference[oaicite:5]{index=5}
+Yes. Tennessee's current contractor examination program identifies the CMC-C HVAC/Refrigeration Contractor exam as an open-book examination.
 
 ### How long is the course access?
 
