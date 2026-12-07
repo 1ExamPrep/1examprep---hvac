@@ -15,7 +15,7 @@ This blog has study plans, state licensing rules and exam strategy for HVAC, ref
 
 ## Key takeaways
 
-- 5 posts so far, written for HVAC, refrigeration and heating license candidates.
+- 6 posts so far, written for HVAC, refrigeration and heating license candidates.
 - Topics: epa 608, hvac exam, hvac license, mechanical contractor.
 - Exam prep for 49 HVAC licenses in 35 states and DC, with every rule linked to the board that sets it.
 - New posts appear in the RSS feed at /blog/feed.xml the moment they are published.
@@ -26,13 +26,21 @@ Most people who fail a licensing exam do not fail on knowledge. They run out of 
 [
 Latest
 
+## HVAC Books + Online Course Packages: What You Get and What They Cost
+
+Studying for your HVAC license exam can be a complex task, but using combined books and online course packages makes it simpler and more effective. These packages bundle physical study guides and interactive digital lessons, giving you both the hands-on reference and flexible learning tools needed f
+
+December 7, 2026 7 min read
+](https://passyourhvacexam.com/blog/hvac-books-online-course-packages-cost/)
+[
+HVAC Live Class Format and Requirements for Exam
+
+December 4, 2026 11 min read
+
 ## HVAC Live Class Format and Requirements for Exam Prep: What You Need to Know
 
 If you are gearing up to take your HVAC licensing exam, attending a live class can be one of the smartest moves you make. These classes are designed to help you navigate the complex technical codes, business laws, and practical questions that show up on state licensing exams. A live class usually la
-
-December 4, 2026 11 min read
-](https://passyourhvacexam.com/blog/hvac-live-class-format-requirements/)
-[
+](https://passyourhvacexam.com/blog/hvac-live-class-format-requirements/) · [
 Difference Between HVAC Exam Study Books and Hig
 
 December 2, 2026 11 min read

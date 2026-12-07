@@ -153,6 +153,14 @@ Exam prep for 49 HVAC, refrigeration and heating licenses in 35 states and DC.
 ## Keep reading
 
 [
+HVAC Books + Online Course Packages: What You Ge
+
+December 7, 2026 7 min read
+
+## HVAC Books + Online Course Packages: What You Get and What They Cost
+
+Studying for your HVAC license exam can be a complex task, but using combined books and online course packages makes it simpler and more effective. These packages bundle physical study guides and interactive digital lessons, giving you both the hands-on reference and flexible learning tools needed f
+](https://passyourhvacexam.com/blog/hvac-books-online-course-packages-cost/) · [
 HVAC Live Class Format and Requirements for Exam
 
 December 4, 2026 11 min read
@@ -168,14 +176,7 @@ December 2, 2026 11 min read
 ## Difference Between HVAC Exam Study Books and Highlighted Materials: What’s the Real Cost?
 
 Successfully passing an HVAC licensing exam involves choosing the right study materials. Study books and highlighted materials serve different purposes in your exam preparation journey. Study books are full of detailed explanations covering everything from HVAC theory to codes, safety guidelines, bu
-](https://passyourhvacexam.com/blog/hvac-exam-study-books-vs-highlighted-materials/) · [
-
-November 26, 2026 8 min read
-
-## Which HVAC Licensing Books Cover Business and Law Sections Thoroughly?
-
-If you’re preparing for HVAC licensing exams, especially the business and law portions, choosing the right study materials can make all the difference. The business and law sections require understanding state contractor licensing laws, business management, contracts, labor regulations, safety rules
-](https://passyourhvacexam.com/blog/hvac-licensing-books-business-law/)
+](https://passyourhvacexam.com/blog/hvac-exam-study-books-vs-highlighted-materials/)
 
 ---
 
