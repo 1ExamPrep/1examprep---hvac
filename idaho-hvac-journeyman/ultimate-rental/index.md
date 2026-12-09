@@ -1,7 +1,7 @@
 ---
 title: Idaho HVAC Journeyman Ultimate Exam Prep Package
 url: https://passyourhvacexam.com/idaho-hvac-journeyman/ultimate-rental/
-updated: 2026-12-07
+updated: 2026-12-09
 site: Pass Your HVAC Exam
 description: Ultimate Exam Prep Package for the Idaho HVAC Journeyman exam: highlighted and tabbed rental books, a year of course access and help with the application.
 ---
@@ -27,7 +27,7 @@ $1,215 (was $1,615) Save 25% [Buy now, go to checkout](https://1examprep.com/car
 - The Idaho HVAC Board licenses apprentices, journeymen, specialty journeymen and contractors.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Ultimate Exam Prep Package include?
 
@@ -248,7 +248,7 @@ Yes. Rental books are returned after your exam, using the return instructions th
 - [Idaho DOPL HVAC Board (official site)](https://dopl.idaho.gov/hvac/)
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 7, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 
