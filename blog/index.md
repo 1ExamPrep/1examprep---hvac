@@ -1,7 +1,7 @@
 ---
 title: HVAC License Exam Blog: Study Tips and State Rules
 url: https://passyourhvacexam.com/blog/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your HVAC Exam
 description: Study plans, state HVAC licensing rules and exam strategy for HVAC, refrigeration and heating license exams, from Pass Your HVAC Exam.
 ---
@@ -15,24 +15,32 @@ This blog has study plans, state licensing rules and exam strategy for HVAC, ref
 
 ## Key takeaways
 
-- 7 posts so far, written for HVAC, refrigeration and heating license candidates.
+- 8 posts so far, written for HVAC, refrigeration and heating license candidates.
 - Topics: epa 608, hvac exam, hvac license, mechanical contractor.
 - Exam prep for 49 HVAC licenses in 35 states and DC, with every rule linked to the board that sets it.
 - New posts appear in the RSS feed at /blog/feed.xml the moment they are published.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 Most people who fail a licensing exam do not fail on knowledge. They run out of time in the references, misread an exception, or bring the wrong edition. New posts land here first and in the [RSS feed](https://passyourhvacexam.com/blog/feed.xml). When a post is about one license, it links straight to that license page so you can act on it.
 [
 Latest
 
+## New York HVAC Licensing Requirements Cost Guide: Fees & Exam Pricing Explained
+
+Getting licensed as an HVAC professional in New York requires navigating a complex patchwork of local requirements, as the state itself does not have a unified licensing system. City and county authorities such as New York City, Nassau County, and Westchester each set their own fees for licenses, ex
+
+December 10, 2026 8 min read
+](https://passyourhvacexam.com/blog/new-york-hvac-licensing-requirements-costs-exams/)
+[
+HVAC Live Class + Materials Packages: Costs and
+
+December 9, 2026 8 min read
+
 ## HVAC Live Class + Materials Packages: Costs and Inclusions Explained
 
 Preparing for your HVAC license exam with a live class plus study materials package means investing wisely to maximize your chances of passing. Prices vary widely, typically from about $350 at the low end up to $1,200 or more for premium offerings. What you pay depends mostly on your state’s exam ru
-
-December 9, 2026 8 min read
-](https://passyourhvacexam.com/blog/hvac-live-class-materials-packages-costs/)
-[
+](https://passyourhvacexam.com/blog/hvac-live-class-materials-packages-costs/) · [
 HVAC Books + Online Course Packages: What You Ge
 
 December 7, 2026 7 min read
@@ -149,7 +157,7 @@ Exam prep for HVAC, refrigeration and heating licenses in 35 states and DC. Buy 
 - [Oklahoma Construction Industries Board](https://oklahoma.gov/cib.html)
 - [Arizona Registrar of Contractors](https://roc.az.gov/)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

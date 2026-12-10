@@ -1,7 +1,7 @@
 ---
 title: HVAC Live Class + Materials Packages Costs & Inclusions
 url: https://passyourhvacexam.com/blog/hvac-live-class-materials-packages-costs/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your HVAC Exam
 description: Discover HVAC live class and materials package pricing, what’s included, and tips for choosing the right prep bundle for your state license exam.
 ---
@@ -21,7 +21,7 @@ Preparing for your HVAC license exam with a live class plus study materials pack
 - Live instruction formats (Zoom vs. in-person) affect cost but both offer direct access to expert instructors.
 - Extras like online practice tests, retake guarantees, and personalized coaching boost preparedness and package price.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 <style>.bh{max-width:1400px;margin:0 auto;padding:0 16px;color:#0f1c46;line-height:1.7;font-size:17px}.bh *{box-sizing:border-box}.bh-card{background:#fff;border:1px solid #e3e6ec;border-radius:12px;padding:24px;margin:0 0 18px}.bh-card--accent{border-left:5px solid #f5b800;background:#fffdf5}.bh-card--navy{background:#0f1c46;color:#fff;border-color:#0f1c46}.bh-card--navy a{color:#f5b800}.bh h1{font-size:clamp(26px,4vw,38px);line-height:1.2;margin:0 0 14px}.bh h2{font-size:clamp(21px,3vw,27px);line-height:1.25;margin:0 0 12px}.bh h3{font-size:19px;margin:18px 0 8px}.bh p{margin:0 0 14px}.bh ul,.bh ol{padding-left:22px;margin:0 0 14px}.bh li{margin-bottom:7px}.bh a{color:#1f7a99;font-weight:600}.bh table{width:100%;border-collapse:collapse;margin:0 0 16px;font-size:16px}.bh th{background:#0f1c46;color:#fff;text-align:left;padding:11px;border:1px solid #e3e6ec}.bh td{padding:11px;border:1px solid #e3e6ec}.bh tbody tr:nth-child(even){background:#f6f7f9} @media(max-width:600px){.bh-card{padding:18px}.bh{font-size:16px}}.bh-faq{margin:0 0 22px}.bh-faq h1,.bh-faq h2{color:#0f1c46;margin:0 0 16px}.bh-faq__item{background:#fff;border:1px solid #e3e6ec;border-radius:12px;margin:0 0 10px;overflow:hidden}.bh-faq__q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:12px;background:none;border:0;padding:16px 18px;text-align:left;font:inherit;font-weight:700;color:#0f1c46;cursor:pointer}.bh-faq__q::after{content:"+";font-size:24px;line-height:1;color:#f5b800;transition:transform.25s;flex:0 0 auto}.bh-faq__item.is-open.bh-faq__q::after{transform:rotate(45deg)}.bh-faq__a{display:grid;grid-template-rows:0fr;transition:grid-template-rows.3s ease}.bh-faq__a>div{overflow:hidden;padding:0 18px;color:#0f1c46}.bh-faq__a p{margin:0 0 12px}.bh-faq__item.is-open.bh-faq__a{grid-template-rows:1fr}.bh-faq__item.is-open.bh-faq__a>div{padding:0 18px 16px}.bh-faq--static.bh-faq__q{cursor:default}.bh-faq--static.bh-faq__q::after{display:none}.bh-takeaways li{margin-bottom:10px}.bh-takeaways li::marker{color:#f5b800;font-weight:700}.bh-video__frame{position:relative;width:100%;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#000;margin:0 0 18px}.bh-video__frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 
@@ -136,6 +136,14 @@ Exam prep for 49 HVAC, refrigeration and heating licenses in 35 states and DC.
 ## Keep reading
 
 [
+New York HVAC Licensing Requirements Cost Guide:
+
+December 10, 2026 8 min read
+
+## New York HVAC Licensing Requirements Cost Guide: Fees & Exam Pricing Explained
+
+Getting licensed as an HVAC professional in New York requires navigating a complex patchwork of local requirements, as the state itself does not have a unified licensing system. City and county authorities such as New York City, Nassau County, and Westchester each set their own fees for licenses, ex
+](https://passyourhvacexam.com/blog/new-york-hvac-licensing-requirements-costs-exams/) · [
 HVAC Books + Online Course Packages: What You Ge
 
 December 7, 2026 7 min read
@@ -151,15 +159,7 @@ December 4, 2026 11 min read
 ## HVAC Live Class Format and Requirements for Exam Prep: What You Need to Know
 
 If you are gearing up to take your HVAC licensing exam, attending a live class can be one of the smartest moves you make. These classes are designed to help you navigate the complex technical codes, business laws, and practical questions that show up on state licensing exams. A live class usually la
-](https://passyourhvacexam.com/blog/hvac-live-class-format-requirements/) · [
-Difference Between HVAC Exam Study Books and Hig
-
-December 2, 2026 11 min read
-
-## Difference Between HVAC Exam Study Books and Highlighted Materials: What’s the Real Cost?
-
-Successfully passing an HVAC licensing exam involves choosing the right study materials. Study books and highlighted materials serve different purposes in your exam preparation journey. Study books are full of detailed explanations covering everything from HVAC theory to codes, safety guidelines, bu
-](https://passyourhvacexam.com/blog/hvac-exam-study-books-vs-highlighted-materials/)
+](https://passyourhvacexam.com/blog/hvac-live-class-format-requirements/)
 
 ---
 
