@@ -1,7 +1,7 @@
 ---
 title: HVAC Exam Study Books vs Highlighted Materials: Key Differen
 url: https://passyourhvacexam.com/blog/hvac-exam-study-books-vs-highlighted-materials/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your HVAC Exam
 description: Explore the differences between HVAC exam study books and highlighted materials to find what fits your study style and exam needs.
 ---
@@ -21,7 +21,7 @@ Successfully passing an HVAC licensing exam involves choosing the right study ma
 - Highlighted guides cost more due to additional prep work but save time during study and testing.
 - Combining both study books and highlighted materials can optimize exam preparation and performance.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 ## Difference Between HVAC Exam Study Books and Highlighted Materials: What’s the Real Cost?
 

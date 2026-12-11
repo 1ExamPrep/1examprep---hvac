@@ -1,7 +1,7 @@
 ---
 title: Arkansas Class B HVACR Contractor Online Practice Questions
 url: https://passyourhvacexam.com/arkansas-class-b-hvacr-contractor/online-practice-exams/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your HVAC Exam
 description: Online Practice Questions for the Arkansas Class B HVACR Contractor exam: online practice questions with explanations. $79.99. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $79.99 (was $120) Save 33% [Buy now, go to checkout](https://1examprep.com/cart/
 - Arkansas HVACR licenses run from Class A to Class E; Class A has no limit on BTUH or horsepower.
 - Online access arrives by email after purchase. Buying does not grant exam eligibility.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Online Practice Questions include?
 
@@ -270,7 +270,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [AR HVACR Board (official site)](https://labor.arkansas.gov/labor/code-enforcement/hvac-r/)
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 
