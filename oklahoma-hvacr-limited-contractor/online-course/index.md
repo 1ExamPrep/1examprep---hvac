@@ -321,14 +321,6 @@ No. The course provides examination preparation. Applicants must pass the requir
 
 **Prepare for the Oklahoma HVACR Limited Contractor examination through structured online study.** Strengthen mechanical code knowledge, improve residential load calculations, develop duct-sizing and refrigeration skills, and build familiarity with the technical requirements of limited HVACR contracting.
 
-## How does the HVACR Limited Contractor exam work?
-
-The HVACR Limited Contractor license comes from the Oklahoma Construction Industries Board (CIB). PSI gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The HVACR Unlimited Contractor trade exam is open book: 90 questions in 240 minutes, with a 70 percent passing score (63 correct).
-- From December 15, 2026 the affected HVACR exams use the 2024 International Mechanical Code and International Fuel Gas Code only.
-- An active Oklahoma mechanical contractor keeps a $5,000 surety bond and at least $50,000 in general liability insurance.
-
 ## Other HVACR Limited Contractor options
 
 [**Pre-Printed Tabs** Oklahoma Limited HVAC Contractor Exam; Pre-Printed Tabs $79.99](https://passyourhvacexam.com/oklahoma-hvacr-limited-contractor/tabs/) · [**Online Practice Questions** Oklahoma HVACR Limited Contractor Exam - Online Practice Que… $79.99](https://passyourhvacexam.com/oklahoma-hvacr-limited-contractor/online-practice-exams/) · [**Live Virtual Training** Oklahoma HVACR Limited Contractor Exam Prep - Live Virtual +… $595](https://passyourhvacexam.com/oklahoma-hvacr-limited-contractor/live-training/) · [**Complete Book Package** Oklahoma HVACR Limited Contractor Exam Book Package $1,095](https://passyourhvacexam.com/oklahoma-hvacr-limited-contractor/book-package/) · [**Highlighted and Tabbed Books** Oklahoma HVACR Limited Contractor Highlighted & Tabbed Book … $1,595](https://passyourhvacexam.com/oklahoma-hvacr-limited-contractor/highlighted-tabbed/) · [**Books and Courses Rental** Oklahoma HVACR Limited Contractor - Book Rental Package $2,220](https://passyourhvacexam.com/oklahoma-hvacr-limited-contractor/rental-package/) · [**Ultimate Exam Prep Package** Oklahoma HVACR Limited Contractor Ultimate Exam Prep Rental … $2,945](https://passyourhvacexam.com/oklahoma-hvacr-limited-contractor/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Oklahoma HVACR Limited Contract… $3,845](https://passyourhvacexam.com/oklahoma-hvacr-limited-contractor/the-1-package/) [Compare every HVACR Limited Contractor package →](https://passyourhvacexam.com/oklahoma-hvacr-limited-contractor/) [Choose a different license →](https://passyourhvacexam.com/)

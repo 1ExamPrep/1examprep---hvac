@@ -232,14 +232,6 @@ Students should answer practice questions, review missed items, return to the co
 
 No. This product supports preparation through online practice questions, reference-based review, and organized study structure, but it does not guarantee a passing score, licensing approval, employment, state approval, local approval, or any specific exam outcome.
 
-## How does the Class B HVACR Contractor exam work?
-
-The Class B HVACR Contractor license comes from the Arkansas HVACR Licensing Board (Department of Labor and Licensing). Prov gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Arkansas HVACR licenses run from Class A to Class E; Class A has no limit on BTUH or horsepower.
-- Prov proctors the Arkansas HVACR exams, and the board must approve you before you can sit for one.
-- Arkansas has no reciprocal HVACR licensing agreements with other states.
-
 ## Other Class B HVACR Contractor options
 
 [**Online Exam Prep Course** Arkansas Class B HVACR Contractor Exam - Online Exam Prep $295](https://passyourhvacexam.com/arkansas-class-b-hvacr-contractor/online-course/) · [**Live Virtual Training** Arkansas Class B HVACR Contractor Exam Prep - Live Virtual +… $595](https://passyourhvacexam.com/arkansas-class-b-hvacr-contractor/live-training/) · [**Complete Book Package** Arkansas Class B HVACR Contractor Exam Book Package $1,495](https://passyourhvacexam.com/arkansas-class-b-hvacr-contractor/book-package/) · [**Highlighted and Tabbed Books** Arkansas Class B HVACR Contractor Highlighted & Tabbed Book … $1,995](https://passyourhvacexam.com/arkansas-class-b-hvacr-contractor/highlighted-tabbed/) · [**Books and Courses Rental** Arkansas Class B HVACR Contractor - Books & Courses Rental P… $2,420](https://passyourhvacexam.com/arkansas-class-b-hvacr-contractor/rental-package/) · [**Ultimate Exam Prep Package** Arkansas Class B HVACR Contractor Ultimate Exam Prep Rental … $2,845](https://passyourhvacexam.com/arkansas-class-b-hvacr-contractor/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Arkansas Class B HVACR Contract… $3,545](https://passyourhvacexam.com/arkansas-class-b-hvacr-contractor/the-1-package/) [Compare every Class B HVACR Contractor package →](https://passyourhvacexam.com/arkansas-class-b-hvacr-contractor/) [Choose a different license →](https://passyourhvacexam.com/)

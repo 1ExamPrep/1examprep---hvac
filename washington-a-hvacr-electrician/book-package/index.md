@@ -250,13 +250,6 @@ Focus on motors and HVAC equipment, overcurrent protection, grounding and bondin
 
 WAC 296-46B contains the detailed scope of the HVAC/Refrigeration specialty along with examination, certification, supervision, permit, inspection, contractor, and other Washington-specific electrical requirements.
 
-## How does the A-HVAC/R Electrician exam work?
-
-The A-HVAC/R Electrician license comes from the Washington Department of Labor and Industries (L&I). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Washington's HVAC/R electrical specialties cover the electrical side of HVAC and refrigeration work.
-- The A-HVAC/R and restricted B-HVAC/R books are listed for administrators, electricians and master electricians.
-
 ## Other A-HVAC/R Electrician options
 
 No other option is listed for this license yet.

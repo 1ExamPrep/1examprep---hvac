@@ -192,13 +192,6 @@ No. This book package supports exam preparation, but it does not guarantee a pas
 
 No. Passing the exam may satisfy one requirement, but candidates must still meet all current Iowa licensing requirements, application requirements, documentation requirements, and approval requirements.
 
-## How does the Master HVAC and Refrigeration with Gas exam work?
-
-The Master HVAC and Refrigeration with Gas license comes from the Iowa Plumbing and Mechanical Systems Board. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Iowa licenses HVAC and refrigeration work at journeyperson and master level, with gas included in the license.
-- Disconnecting and reconnecting air conditioning and refrigeration systems is its own Iowa license.
-
 ## Other Master HVAC and Refrigeration with Gas options
 
 No other option is listed for this license yet.

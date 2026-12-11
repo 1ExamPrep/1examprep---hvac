@@ -200,13 +200,6 @@ Use a weekly topic rhythm (code concepts, HVAC fundamentals, Manual J workflow, 
 
 Contractor Compliance Guidance helps you understand compliance requirements so your business is positioned for long-term success. It supports your organization and readiness, but it does not replace state determinations or guarantee approval.
 
-## How does the Master HVACR Contractor exam work?
-
-The Master HVACR Contractor license comes from the Maryland Board of Heating, Ventilation, Air-Conditioning and Refrigeration Contractors. PSI gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Maryland licenses master, master restricted, limited and journeyman HVACR, with restricted licenses for air conditioning or refrigeration only.
-- PSI gives the Maryland HVACR exams.
-
 ## Other Master HVACR Contractor options
 
 [**Online Practice Questions** Maryland Master HVACR Contractor (PSI) - Online Practice Que… $79.99](https://passyourhvacexam.com/maryland-master-hvacr-contractor/online-practice-exams/) · [**Online Exam Prep Course** Maryland Master HVAC Contractor Exam - Online Exam Prep $295](https://passyourhvacexam.com/maryland-master-hvacr-contractor/online-course/) · [**Live Virtual Training** Maryland Master HVAC Contractor Exam Prep - Live Virtual + S… $595](https://passyourhvacexam.com/maryland-master-hvacr-contractor/live-training/) · [**Complete Book Package** Maryland Master HVAC Contractor Exam Book Package $795](https://passyourhvacexam.com/maryland-master-hvacr-contractor/book-package/) · [**Highlighted and Tabbed Books** Maryland Master HVAC Contractor Highlighted & Tabbed Book Pa… $1,195](https://passyourhvacexam.com/maryland-master-hvacr-contractor/highlighted-tabbed/) · [**Books and Courses Rental** Maryland Master HVAC Contractor - Books & Courses Rental Pac… $1,490](https://passyourhvacexam.com/maryland-master-hvacr-contractor/rental-package/) · [**Ultimate Exam Prep Package** Maryland Master HVAC Contractor Ultimate Exam Prep Rental Pa… $1,915](https://passyourhvacexam.com/maryland-master-hvacr-contractor/ultimate-rental/) [Compare every Master HVACR Contractor package →](https://passyourhvacexam.com/maryland-master-hvacr-contractor/) [Choose a different license →](https://passyourhvacexam.com/)

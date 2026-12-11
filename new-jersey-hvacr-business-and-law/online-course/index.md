@@ -51,13 +51,6 @@ Get one step closer to becoming a **New Jersey HVACR Contractor **with a prep co
 - Practice exams with hundreds of questions
 - 1 year of online access
 
-## How does the HVACR Contractor Business and Law exam work?
-
-The HVACR Contractor Business and Law license comes from the New Jersey State Board of Examiners of Master HVACR Contractors. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- New Jersey licenses Master HVACR contractors through the State Board of Examiners of Master HVACR Contractors.
-- The course here covers the business and law part of the New Jersey exam.
-
 ## Other HVACR Contractor Business and Law options
 
 No other option is listed for this license yet.

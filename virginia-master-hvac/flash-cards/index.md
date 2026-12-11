@@ -227,13 +227,6 @@ Yes. HVAC tradesmen must complete three hours of Board-approved continuing educa
 
 Study the cards in smaller groups, mark subjects that require additional attention, and repeatedly review weaker areas. Pair the flash cards with reference-book navigation so you practice both knowledge recall and finding information efficiently during an open-book exam.
 
-## How does the Master HVAC exam work?
-
-The Master HVAC license comes from the Virginia Board for Contractors (DPOR). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Virginia Board for Contractors certifies HVAC tradesmen as journeyman and master, plus residential HVAC tradesman.
-- Refrigeration contractor prep is listed separately from the HVAC tradesman licenses.
-
 ## Other Master HVAC options
 
 [**Online Exam Prep Course** Virginia Master HVAC Exam - Online Exam Prep Course $295](https://passyourhvacexam.com/virginia-master-hvac/online-course/) · [**Live Virtual Training** Virginia Master HVAC Exam Prep - Live Virtual + Self Study T… $495](https://passyourhvacexam.com/virginia-master-hvac/live-training/) · [**Complete Book Package** Virginia Master HVAC Exam Complete Book Package $745](https://passyourhvacexam.com/virginia-master-hvac/book-package/) · [**Highlighted and Tabbed Books** Virginia Master HVAC Exam Complete Highlighted & Tabbed Book… $1,095](https://passyourhvacexam.com/virginia-master-hvac/highlighted-tabbed/) · [**Books and Courses Rental** Virginia Master HVAC Exam - Book Rental Package $1,685](https://passyourhvacexam.com/virginia-master-hvac/rental-package/) [Compare every Master HVAC package →](https://passyourhvacexam.com/virginia-master-hvac/) [Choose a different license →](https://passyourhvacexam.com/)

@@ -1,0 +1,229 @@
+{
+ "title": "Free HVAC Practice Test: 15 Refrigeration and Load Questions",
+ "seo_title": "Free HVAC Practice Test (15 Questions with Answers)",
+ "description": "Free 15-question HVAC practice test with answers: tons and Btu, sensible and latent heat, superheat, subcooling, EPA 608, airflow and furnace efficiency.",
+ "about": "HVAC, refrigeration and mechanical contractor licensing exams",
+ "lead": "This free HVAC practice test has 15 original questions on the subjects HVAC, refrigeration and mechanical licensing exams lean on: tons and Btu, sensible, latent and total heat, superheat and subcooling, EPA Section 608 rules, airflow, controls and furnace efficiency. Answer them all, check your score, and read why each answer is right.",
+ "questions_heading": "HVAC practice questions",
+ "next": "If the heat formulas tripped you up, memorize the three constants (1.08 sensible, 0.68 latent, 4.5 total) and work ten problems with each. Charging questions on superheat and subcooling come next, then the mechanical code chapters your state adopted. Your candidate bulletin lists the references allowed in the exam room.",
+ "faq": [
+  [
+   "Are these real HVAC exam questions?",
+   "No. They are original practice questions written to the same subjects. Testing companies keep real exam questions confidential."
+  ],
+  [
+   "Do I need EPA 608 certification for a state HVAC license?",
+   "Many states require EPA Section 608 certification to buy refrigerant or work on sealed systems, separate from the state license. Check your board's requirements."
+  ],
+  [
+   "What score should I aim for?",
+   "Most HVAC licensing exams need 70% to pass. Aim for 12 of 15 here before you sit a full timed practice exam."
+  ],
+  [
+   "Do I need an account or an email address?",
+   "No. The test runs in your browser, nothing is saved and nothing is sent anywhere. Refresh the page or press Start over to take it again."
+  ],
+  [
+   "How long does the free practice test take?",
+   "Most people finish in 15 to 25 minutes. Time yourself: licensing exams give roughly 2 to 3 minutes per question, so aim to stay under that pace."
+  ],
+  [
+   "How is it different from the practice exams in the packages?",
+   "The packages include full-length practice exams at the length and time limit of the real exam, with explanations for every question. This free test is a short sample of the same subjects."
+  ]
+ ],
+ "questions": [
+  {
+   "topic": "Heat and load",
+   "q": "One ton of refrigeration equals how many Btu per hour?",
+   "options": [
+    "1,000",
+    "3,413",
+    "12,000",
+    "288,000"
+   ],
+   "answer": 2,
+   "why": "One ton is 12,000 Btu/h, the heat absorbed by melting one ton of ice over 24 hours (288,000 Btu per day)."
+  },
+  {
+   "topic": "Heat and load",
+   "q": "What is a Btu?",
+   "options": [
+    "The heat to raise 1 lb of water 1°F",
+    "The heat to raise 1 gallon of water 1°F",
+    "The heat to raise 1 kg of water 1°C",
+    "One watt-hour of heat"
+   ],
+   "answer": 0,
+   "why": "A British thermal unit raises one pound of water by one degree Fahrenheit. One watt equals 3.413 Btu/h."
+  },
+  {
+   "topic": "Heat and load",
+   "q": "1,000 CFM of air is cooled 20°F. What is the sensible heat removed?",
+   "options": [
+    "10,800 Btu/h",
+    "21,600 Btu/h",
+    "45,000 Btu/h",
+    "90,000 Btu/h"
+   ],
+   "answer": 1,
+   "why": "Sensible heat = 1.08 x CFM x temperature difference = 1.08 x 1,000 x 20 = 21,600 Btu/h."
+  },
+  {
+   "topic": "Heat and load",
+   "q": "Which constant is used in the latent heat formula when moisture is measured in grains per pound?",
+   "options": [
+    "0.68",
+    "1.08",
+    "4.5",
+    "500"
+   ],
+   "answer": 0,
+   "why": "Latent heat = 0.68 x CFM x change in grains. Total heat uses 4.5 x CFM x change in enthalpy; 500 is the water-side constant (500 x GPM x temperature difference)."
+  },
+  {
+   "topic": "Heat and load",
+   "q": "Total heat is calculated as 4.5 x CFM x change in what?",
+   "options": [
+    "Dry-bulb temperature",
+    "Enthalpy (Btu per lb)",
+    "Grains of moisture",
+    "Static pressure"
+   ],
+   "answer": 1,
+   "why": "Q total = 4.5 x CFM x change in enthalpy. The 4.5 comes from 60 minutes x 0.075 lb per cubic foot of standard air."
+  },
+  {
+   "topic": "Refrigeration",
+   "q": "The suction line reads 55°F at the evaporator outlet and the saturation temperature for the suction pressure is 40°F. What is the superheat?",
+   "options": [
+    "5°F",
+    "15°F",
+    "40°F",
+    "95°F"
+   ],
+   "answer": 1,
+   "why": "Superheat = actual suction line temperature minus saturation temperature = 55 - 40 = 15°F."
+  },
+  {
+   "topic": "Refrigeration",
+   "q": "Condensing saturation temperature is 105°F and the liquid line reads 95°F. What is the subcooling?",
+   "options": [
+    "5°F",
+    "10°F",
+    "95°F",
+    "200°F"
+   ],
+   "answer": 1,
+   "why": "Subcooling = saturated condensing temperature minus liquid line temperature = 105 - 95 = 10°F."
+  },
+  {
+   "topic": "EPA 608",
+   "q": "Which EPA Section 608 certification covers low-pressure appliances such as chillers using R-123?",
+   "options": [
+    "Type I",
+    "Type II",
+    "Type III",
+    "Universal only"
+   ],
+   "answer": 2,
+   "why": "Type I covers small appliances, Type II high-pressure equipment, Type III low-pressure equipment. Universal covers all three."
+  },
+  {
+   "topic": "EPA 608",
+   "q": "During service and disposal, knowingly venting an HFC refrigerant such as R-410A to the atmosphere is:",
+   "options": [
+    "Allowed in small amounts",
+    "Allowed if the system holds under 5 lb",
+    "Prohibited under the Clean Air Act",
+    "Allowed with a state permit"
+   ],
+   "answer": 2,
+   "why": "Section 608 of the Clean Air Act prohibits knowingly venting ozone-depleting and substitute refrigerants, including HFCs, during maintenance, service, repair or disposal. De minimis releases during good-practice recovery are the narrow exception."
+  },
+  {
+   "topic": "Refrigeration",
+   "q": "R-410A is classified as:",
+   "options": [
+    "A CFC",
+    "An HCFC",
+    "An HFC blend",
+    "A natural refrigerant"
+   ],
+   "answer": 2,
+   "why": "R-410A is a near-azeotropic blend of HFC-32 and HFC-125. It has no chlorine, so it does not deplete ozone, but it has a high global warming potential."
+  },
+  {
+   "topic": "Fuels and efficiency",
+   "q": "One therm of gas equals:",
+   "options": [
+    "1,000 Btu",
+    "10,000 Btu",
+    "100,000 Btu",
+    "1,000,000 Btu"
+   ],
+   "answer": 2,
+   "why": "A therm is 100,000 Btu. Natural gas is about 1,000 to 1,050 Btu per cubic foot, so a therm is roughly 100 cubic feet."
+  },
+  {
+   "topic": "Fuels and efficiency",
+   "q": "A furnace rated 60,000 Btu/h input has an AFUE of 95%. About how much heat does it deliver?",
+   "options": [
+    "3,000 Btu/h",
+    "57,000 Btu/h",
+    "60,000 Btu/h",
+    "63,000 Btu/h"
+   ],
+   "answer": 1,
+   "why": "Output = input x efficiency = 60,000 x 0.95 = 57,000 Btu/h."
+  },
+  {
+   "topic": "Controls",
+   "q": "A 24-volt control transformer is rated 40 VA. What is the most current it can supply?",
+   "options": [
+    "0.6 A",
+    "1.67 A",
+    "16 A",
+    "960 A"
+   ],
+   "answer": 1,
+   "why": "I = VA / V = 40 / 24 = 1.67 amperes."
+  },
+  {
+   "topic": "Air distribution",
+   "q": "800 CFM flows through a 12 x 12 inch duct. What is the air velocity?",
+   "options": [
+    "67 fpm",
+    "400 fpm",
+    "800 fpm",
+    "9,600 fpm"
+   ],
+   "answer": 2,
+   "why": "Velocity = CFM / area in square feet = 800 / 1.0 = 800 feet per minute."
+  },
+  {
+   "topic": "Hydronics",
+   "q": "How many feet of water column does 1 psi support?",
+   "options": [
+    "0.433 ft",
+    "1 ft",
+    "2.31 ft",
+    "14.7 ft"
+   ],
+   "answer": 2,
+   "why": "1 psi supports 2.31 feet of water. Each foot of water exerts 0.433 psi."
+  }
+ ],
+ "cite": [
+  [
+   "the EPA Section 608 refrigerant rules",
+   "https://www.epa.gov/section608"
+  ]
+ ],
+ "takeaways": [
+  "15 original questions on heat and load, refrigeration, EPA 608, controls, airflow and hydronics.",
+  "Every answer comes with an explanation of the formula or rule behind it.",
+  "Most HVAC exams need 70% to pass, so aim for 12 of 15.",
+  "Free, no account, scored instantly in your browser."
+ ]
+}

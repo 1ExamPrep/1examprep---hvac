@@ -202,13 +202,6 @@ The Ductulator reinforces practical relationships between airflow, duct size, an
 
 No. Study materials and course support can help you prepare more effectively, but they do not guarantee an exam outcome. Results depend on your preparation consistency, understanding, and test-day performance.
 
-## How does the HVACR Journeyman exam work?
-
-The HVACR Journeyman license comes from the Maryland Board of Heating, Ventilation, Air-Conditioning and Refrigeration Contractors. PSI gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Maryland licenses master, master restricted, limited and journeyman HVACR, with restricted licenses for air conditioning or refrigeration only.
-- PSI gives the Maryland HVACR exams.
-
 ## Other HVACR Journeyman options
 
 [**Online Practice Questions** Maryland HVACR Journeyman (PSI) - Online Practice Questions $79.99](https://passyourhvacexam.com/maryland-hvacr-journeyman/online-practice-exams/) · [**Online Exam Prep Course** Maryland HVACR Journeyman Exam - Online Exam Prep $295](https://passyourhvacexam.com/maryland-hvacr-journeyman/online-course/) · [**Live Virtual Training** Maryland HVACR Journeyman Exam Prep - Live Virtual + Self St… $595](https://passyourhvacexam.com/maryland-hvacr-journeyman/live-training/) · [**Complete Book Package** Maryland HVACR Journeyman Exam Book Package $795](https://passyourhvacexam.com/maryland-hvacr-journeyman/book-package/) · [**Highlighted and Tabbed Books** Maryland HVACR Journeyman Highlighted & Tabbed Book Package $1,195](https://passyourhvacexam.com/maryland-hvacr-journeyman/highlighted-tabbed/) · [**Ultimate Exam Prep Package** Maryland HVACR Journeyman Ultimate Exam Prep Rental Package $1,915](https://passyourhvacexam.com/maryland-hvacr-journeyman/ultimate-rental/) [Compare every HVACR Journeyman package →](https://passyourhvacexam.com/maryland-hvacr-journeyman/) [Choose a different license →](https://passyourhvacexam.com/)

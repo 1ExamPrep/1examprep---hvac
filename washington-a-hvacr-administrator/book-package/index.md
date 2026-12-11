@@ -258,13 +258,6 @@ Focus on motors and HVAC equipment, overcurrent protection, grounding and bondin
 
 Washington electrical administrator examinations are administered through **PSI**.
 
-## How does the A-HVAC/R Administrator exam work?
-
-The A-HVAC/R Administrator license comes from the Washington Department of Labor and Industries (L&I). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Washington's HVAC/R electrical specialties cover the electrical side of HVAC and refrigeration work.
-- The A-HVAC/R and restricted B-HVAC/R books are listed for administrators, electricians and master electricians.
-
 ## Other A-HVAC/R Administrator options
 
 No other option is listed for this license yet.

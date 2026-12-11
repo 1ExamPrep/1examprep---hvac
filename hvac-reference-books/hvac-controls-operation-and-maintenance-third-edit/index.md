@@ -47,13 +47,6 @@ The “HVAC Controls: Operation and Maintenance, 3rd Edition” by Guy W. Gupton
 
 Newly revised, this edition has been updated with a new chapter which discusses the installations and procedures required to update an existing pneumatic control system to a hybrid pneumatic and direct digital (DDC) system by adding DDC signal sensing and control algorithms to existing pneumatic actuators on dampers and valves. Aimed at those responsible for operating and maintaining pneumatic control systems, this book is a hands-on guide which fully addresses the latest developments in O&M- related controls technology, from equipment characteristics and operating, to troubleshooting and maintenance, to training of operating and maintenance personnel. The full range of topics pertinent to the effective operation of all types of HVAC controls systems currently in use today is explored. The book provides information on energy saving technology in HVAC plus the latest operation and maintenance criteria. HVAC equipment-to-control interactions, operating and maintaining HVAC control systems, mathematics of control systems, performance predictions, HVAC control system set-up, maintaining electric and electronic control systems, maintaining pneumatic control systems and local loop to BAS interfaces, checkout procedures, fine tuning for pneumatic control systems, operating ATC systems, training, operating and testing DDC systems, psychometrics, and installing hybrid pneumatic and DDC systems.
 
-## How does the HVAC Reference Books exam work?
-
-The HVAC Reference Books license comes from the board for the license you are testing for. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- These reference books sit beside the state exam prep and show up on many HVAC exam reference lists.
-- Check the candidate bulletin for your exam to see which editions it allows.
-
 ## Other HVAC Reference Books options
 
 [**Reference Book** HVAC Basics for Contractors, 3rd Edition $130](https://passyourhvacexam.com/hvac-reference-books/hvac-basics-for-contractors-3rd-edition/) · [**Reference Book** Washington Appliance Repair Administrator 07D Book Package $295](https://passyourhvacexam.com/hvac-reference-books/washington-appliance-repair-administrator-07d-book/) · [**Reference Book** Washington Equipment Repair Administrator 07E Book Package $295](https://passyourhvacexam.com/hvac-reference-books/washington-equipment-repair-administrator-07e-book/) [Compare every HVAC Reference Books package →](https://passyourhvacexam.com/hvac-reference-books/) [Choose a different license →](https://passyourhvacexam.com/)

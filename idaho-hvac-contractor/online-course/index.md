@@ -177,13 +177,6 @@ No. DOPL states that code books and approved references are **not provided** and
 
 This product is an **online exam prep**. DOPL requires candidates to bring approved references to the exam site. Books are not included unless your specific package version explicitly states that a book is included.
 
-## How does the HVAC Contractor exam work?
-
-The HVAC Contractor license comes from the Idaho HVAC Board in the Division of Occupational and Professional Licenses (DOPL). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Idaho HVAC Board licenses apprentices, journeymen, specialty journeymen and contractors.
-- A contractor applicant first holds an Idaho journeyman or specialty journeyman license.
-
 ## Other HVAC Contractor options
 
 [**Complete Book Package** Idaho HVAC Contractor Exam Book Package $95](https://passyourhvacexam.com/idaho-hvac-contractor/book-package/) · [**Highlighted and Tabbed Books** Idaho HVAC Contractor Highlighted & Tabbed Book Package $195](https://passyourhvacexam.com/idaho-hvac-contractor/highlighted-tabbed/) · [**Books and Courses Rental** Idaho HVAC Contractor - Books & Courses Rental Package $490](https://passyourhvacexam.com/idaho-hvac-contractor/rental-package/) · [**Ultimate Exam Prep Package** Idaho HVAC Contractor Ultimate Exam Prep Rental $915](https://passyourhvacexam.com/idaho-hvac-contractor/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Idaho HVAC Contractor Exam, Lic… $1,915](https://passyourhvacexam.com/idaho-hvac-contractor/the-1-package/) [Compare every HVAC Contractor package →](https://passyourhvacexam.com/idaho-hvac-contractor/) [Choose a different license →](https://passyourhvacexam.com/)

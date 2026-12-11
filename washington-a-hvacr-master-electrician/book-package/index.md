@@ -252,13 +252,6 @@ Washington electrical examinations are administered through **PSI** after the ap
 
 Focus on motors and HVAC equipment, overcurrent protection, grounding and bonding, wiring methods, electrical equipment, electrical theory, HVAC/R specialty scope, and Washington electrical laws and rules.
 
-## How does the A-HVAC/R Master Electrician exam work?
-
-The A-HVAC/R Master Electrician license comes from the Washington Department of Labor and Industries (L&I). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Washington's HVAC/R electrical specialties cover the electrical side of HVAC and refrigeration work.
-- The A-HVAC/R and restricted B-HVAC/R books are listed for administrators, electricians and master electricians.
-
 ## Other A-HVAC/R Master Electrician options
 
 No other option is listed for this license yet.

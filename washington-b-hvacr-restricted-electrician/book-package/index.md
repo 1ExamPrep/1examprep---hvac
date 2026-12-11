@@ -268,13 +268,6 @@ Washington electrical examinations are administered through **PSI** after the el
 
 Focus on overcurrent protection, grounding and bonding, wiring methods, motors and HVAC equipment, electrical theory, the 06B scope restrictions, experience and supervision requirements, and Washington electrical laws and rules.
 
-## How does the B-HVAC/R Restricted Electrician exam work?
-
-The B-HVAC/R Restricted Electrician license comes from the Washington Department of Labor and Industries (L&I). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Washington's HVAC/R electrical specialties cover the electrical side of HVAC and refrigeration work.
-- The A-HVAC/R and restricted B-HVAC/R books are listed for administrators, electricians and master electricians.
-
 ## Other B-HVAC/R Restricted Electrician options
 
 No other option is listed for this license yet.

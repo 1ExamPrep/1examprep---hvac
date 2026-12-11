@@ -300,13 +300,6 @@ No. Examination results depend on the candidate’s HVAC experience, preparation
 
 No. Passing the examination is one part of the licensing process. The application, supporting documentation, and final approval requirements must also be completed.
 
-## How does the Residential HVAC Contractor exam work?
-
-The Residential HVAC Contractor license comes from the Mississippi State Board of Contractors. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Mississippi State Board of Contractors licenses HVAC, residential HVAC, refrigeration and ductwork contractors.
-- Application accelerator packages add help with the Mississippi license application to the books.
-
 ## Other Residential HVAC Contractor options
 
 [**Highlighted and Tabbed Books** Mississippi Residential HVAC Contractor Exam Complete Highli… $1,895](https://passyourhvacexam.com/mississippi-residential-hvac-contractor/highlighted-tabbed/) · [**Books and Application Accelerator** Mississippi Residential HVAC Contractor Exam Complete Books … $2,345](https://passyourhvacexam.com/mississippi-residential-hvac-contractor/accelerator/) [Compare every Residential HVAC Contractor package →](https://passyourhvacexam.com/mississippi-residential-hvac-contractor/) [Choose a different license →](https://passyourhvacexam.com/)

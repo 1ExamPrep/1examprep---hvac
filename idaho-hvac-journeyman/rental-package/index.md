@@ -207,13 +207,6 @@ This package includes **6 months of course access**.
 
 No. This package price covers your rental code books, refundable deposit, and course access. Exam fees and any state licensing/application fees are paid separately to the State of Idaho or the testing provider.
 
-## How does the HVAC Journeyman exam work?
-
-The HVAC Journeyman license comes from the Idaho HVAC Board in the Division of Occupational and Professional Licenses (DOPL). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Idaho HVAC Board licenses apprentices, journeymen, specialty journeymen and contractors.
-- A contractor applicant first holds an Idaho journeyman or specialty journeyman license.
-
 ## Other HVAC Journeyman options
 
 [**Online Practice Questions** Idaho HVAC Journeyman Exam - Online Practice Questions $79.99](https://passyourhvacexam.com/idaho-hvac-journeyman/online-practice-exams/) · [**Online Exam Prep Course** Idaho HVAC Journeyman Exam - Online Exam Prep $295](https://passyourhvacexam.com/idaho-hvac-journeyman/online-course/) · [**Live Virtual Training** Idaho HVAC Journeyman Exam Prep - Live Virtual + Self Study … $495](https://passyourhvacexam.com/idaho-hvac-journeyman/live-training/) · [**Complete Book Package** Idaho HVAC Journeyman Exam Book Package $295](https://passyourhvacexam.com/idaho-hvac-journeyman/book-package/) · [**Highlighted and Tabbed Books** Idaho HVAC Journeyman Highlighted & Tabbed Book Package $495](https://passyourhvacexam.com/idaho-hvac-journeyman/highlighted-tabbed/) · [**Ultimate Exam Prep Package** Idaho HVAC Journeyman Ultimate Exam Prep Rental $1,215](https://passyourhvacexam.com/idaho-hvac-journeyman/ultimate-rental/) [Compare every HVAC Journeyman package →](https://passyourhvacexam.com/idaho-hvac-journeyman/) [Choose a different license →](https://passyourhvacexam.com/)

@@ -219,13 +219,6 @@ Virginia requires the Qualified Individual for an HVAC contractor classification
 
 Yes. Licensed HVAC tradesmen currently must complete three hours of Board-approved continuing education during the applicable renewal cycle.
 
-## How does the Master HVAC exam work?
-
-The Master HVAC license comes from the Virginia Board for Contractors (DPOR). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Virginia Board for Contractors certifies HVAC tradesmen as journeyman and master, plus residential HVAC tradesman.
-- Refrigeration contractor prep is listed separately from the HVAC tradesman licenses.
-
 ## Other Master HVAC options
 
 [**Flash Cards** Virginia Master HVAC Licensing Exam Prep Study Flash Cards $65](https://passyourhvacexam.com/virginia-master-hvac/flash-cards/) · [**Online Exam Prep Course** Virginia Master HVAC Exam - Online Exam Prep Course $295](https://passyourhvacexam.com/virginia-master-hvac/online-course/) · [**Live Virtual Training** Virginia Master HVAC Exam Prep - Live Virtual + Self Study T… $495](https://passyourhvacexam.com/virginia-master-hvac/live-training/) · [**Complete Book Package** Virginia Master HVAC Exam Complete Book Package $745](https://passyourhvacexam.com/virginia-master-hvac/book-package/) · [**Highlighted and Tabbed Books** Virginia Master HVAC Exam Complete Highlighted & Tabbed Book… $1,095](https://passyourhvacexam.com/virginia-master-hvac/highlighted-tabbed/) [Compare every Master HVAC package →](https://passyourhvacexam.com/virginia-master-hvac/) [Choose a different license →](https://passyourhvacexam.com/)

@@ -182,13 +182,6 @@ The published outline shows the largest content area is **HVAC Equipment and Mot
 
 Open-book exams are still timed. When your references are easier to navigate, you spend less time searching and more time confirming the correct code rule and answering confidently within the time limit.
 
-## How does the Limited HVAC Technician (ICC 600) exam work?
-
-The Limited HVAC Technician (ICC 600) license comes from the city where you work. ICC gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Wyoming has no statewide HVAC license; cities that license HVAC technicians use ICC exams such as the 600 Limited HVAC Technician.
-- Check with your city for the exam it uses before you order.
-
 ## Other Limited HVAC Technician (ICC 600) options
 
 [**Online Practice Questions** Wyoming ICC Limited HVAC Technician - 600-WY - Online Practi… $79.99](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/online-practice-exams/) · [**Online Exam Prep Course** Wyoming Limited HVAC Technician (ICC - 600_WY) - Online Exam… $295](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/online-course/) · [**Live Virtual Training** Wyoming Limited HVAC Technician (ICC - 600_WY) Exam Prep - L… $495](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/live-training/) · [**Complete Book Package** Wyoming Limited HVAC Technician (ICC - 600_WY) Exam Book Pac… $225](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/book-package/) · [**Books and Courses Rental** Wyoming Limited HVAC Technician (ICC - 600_WY) - Books & Cou… $720](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/rental-package/) · [**Ultimate Exam Prep Package** Wyoming Limited HVAC Technician (ICC - 600_WY) Ultimate Exam… $1,145](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/ultimate-rental/) [Compare every Limited HVAC Technician (ICC 600) package →](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/) [Choose a different license →](https://passyourhvacexam.com/)

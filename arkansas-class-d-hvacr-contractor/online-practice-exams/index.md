@@ -219,14 +219,6 @@ Students should answer practice questions, review missed items, return to the co
 
 No. This product supports preparation through online practice questions, reference-based review, and organized study structure, but it does not guarantee a passing score, licensing approval, employment, state approval, local approval, or any specific exam outcome.
 
-## How does the Class D HVACR Contractor exam work?
-
-The Class D HVACR Contractor license comes from the Arkansas HVACR Licensing Board (Department of Labor and Licensing). Prov gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Arkansas HVACR licenses run from Class A to Class E; Class A has no limit on BTUH or horsepower.
-- Prov proctors the Arkansas HVACR exams, and the board must approve you before you can sit for one.
-- Arkansas has no reciprocal HVACR licensing agreements with other states.
-
 ## Other Class D HVACR Contractor options
 
 [**Online Exam Prep Course** Arkansas Class D HVACR Contractor Exam - Online Exam Prep $295](https://passyourhvacexam.com/arkansas-class-d-hvacr-contractor/online-course/) · [**Live Virtual Training** Arkansas Class D HVACR Contractor Exam Prep - Live Virtual +… $595](https://passyourhvacexam.com/arkansas-class-d-hvacr-contractor/live-training/) · [**Complete Book Package** Arkansas Class D HVACR Contractor Exam Book package $645](https://passyourhvacexam.com/arkansas-class-d-hvacr-contractor/book-package/) · [**Highlighted and Tabbed Books** Arkansas Class D HVACR Contractor Highlighted & Tabbed Book … $895](https://passyourhvacexam.com/arkansas-class-d-hvacr-contractor/highlighted-tabbed/) · [**Books and Courses Rental** Arkansas Class D HVACR Contractor - Books & Courses Rental P… $1,320](https://passyourhvacexam.com/arkansas-class-d-hvacr-contractor/rental-package/) · [**Ultimate Exam Prep Package** Arkansas Class D HVACR Contractor Ultimate Exam Prep Rental … $1,745](https://passyourhvacexam.com/arkansas-class-d-hvacr-contractor/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Arkansas Class D HVACR Contract… $2,445](https://passyourhvacexam.com/arkansas-class-d-hvacr-contractor/the-1-package/) [Compare every Class D HVACR Contractor package →](https://passyourhvacexam.com/arkansas-class-d-hvacr-contractor/) [Choose a different license →](https://passyourhvacexam.com/)

@@ -185,13 +185,6 @@ The package price is $1,960 plus a refundable deposit of $450, for a total of $2
 
 No. Exam outcomes and licensing decisions depend on your testing performance and meeting Kentucky’s licensing requirements. This package is designed to support stronger preparation and a more organized path through the process.
 
-## How does the Master HVAC Contractor (ICC 595) exam work?
-
-The Master HVAC Contractor (ICC 595) license comes from the Kentucky Department of Housing, Buildings and Construction, HVAC Division. The exam is given by ICC or ProV. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Kentucky licenses Master HVAC Contractors and Journeyman HVAC Mechanics.
-- Prep is listed for the ICC versions (595 master, 598 journeyman) and for the state exam, so check which one your approval names.
-
 ## Other Master HVAC Contractor (ICC 595) options
 
 [**Online Practice Questions** Kentucky ICC Master HVAC - 595-KY - Online Practice Question… $79.99](https://passyourhvacexam.com/kentucky-master-hvac-contractor-icc-595/online-practice-exams/) · [**Online Exam Prep Course** Kentucky Master HVAC Contractor (ICC - 595_KY) - Online Exam… $295](https://passyourhvacexam.com/kentucky-master-hvac-contractor-icc-595/online-course/) · [**Complete Book Package** Kentucky Master HVAC Contractor (ICC - 595_KY) Exam Book Pac… $745](https://passyourhvacexam.com/kentucky-master-hvac-contractor-icc-595/book-package/) · [**Highlighted and Tabbed Books** Kentucky Master HVAC Contractor (ICC - 595_KY) Highlighted &… $1,045](https://passyourhvacexam.com/kentucky-master-hvac-contractor-icc-595/highlighted-tabbed/) · [**Books and Courses Rental** Kentucky Master HVAC Contractor (ICC - 595_KY) - Books & Cou… $1,585](https://passyourhvacexam.com/kentucky-master-hvac-contractor-icc-595/rental-package/) · [**Ultimate Exam Prep Package** Kentucky Master HVAC Contractor (ICC - 595_KY) Ultimate Exam… $2,010](https://passyourhvacexam.com/kentucky-master-hvac-contractor-icc-595/ultimate-rental/) [Compare every Master HVAC Contractor (ICC 595) package →](https://passyourhvacexam.com/kentucky-master-hvac-contractor-icc-595/) [Choose a different license →](https://passyourhvacexam.com/)

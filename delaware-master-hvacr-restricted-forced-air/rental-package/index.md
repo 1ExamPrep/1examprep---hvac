@@ -230,13 +230,6 @@ No. The package provides structured course access and organized rental reference
 
 No. The Delaware Board must determine that the applicant has satisfied all applicable experience, training, documentation, examination, and licensing requirements before issuing a professional license.
 
-## How does the Master HVACR Restricted: Forced Air, Ventilation and Gas Piping exam work?
-
-The Master HVACR Restricted: Forced Air, Ventilation and Gas Piping license comes from the Delaware Board of Plumbing, Heating, Ventilation, Air Conditioning and Refrigeration Examiners. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Delaware issues a Master HVACR license plus restricted master licenses for air conditioning, refrigeration, forced air, hydronic heating and gas piping.
-- A restricted license covers a narrower scope of work than the full Master HVACR license, with its own exam.
-
 ## Other Master HVACR Restricted: Forced Air, Ventilation and Gas Piping options
 
 [**Online Practice Questions** Delaware Master HVACR Restricted Heating, Forced Air Systems… $79.99](https://passyourhvacexam.com/delaware-master-hvacr-restricted-forced-air/online-practice-exams/) · [**Online Exam Prep Course** Delaware Master HVACR Restricted Forced Air Systems, Ventila… $295](https://passyourhvacexam.com/delaware-master-hvacr-restricted-forced-air/online-course/) · [**Live Virtual Training** Delaware Master HVACR Restricted Heating Forced Air Systems,… $595](https://passyourhvacexam.com/delaware-master-hvacr-restricted-forced-air/live-training/) · [**Complete Book Package** Delaware Master HVACR Restricted Forced Air Systems, Ventila… $645](https://passyourhvacexam.com/delaware-master-hvacr-restricted-forced-air/book-package/) · [**Highlighted and Tabbed Books** Delaware Master HVACR Restricted Forced Air Systems, Ventila… $995](https://passyourhvacexam.com/delaware-master-hvacr-restricted-forced-air/highlighted-tabbed/) · [**Ultimate Exam Prep Package** Delaware Master HVACR Restricted Forced Air Systems, Ventila… $1,715](https://passyourhvacexam.com/delaware-master-hvacr-restricted-forced-air/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Delaware Master HVACR Restricte… $2,715](https://passyourhvacexam.com/delaware-master-hvacr-restricted-forced-air/the-1-package/) [Compare every Master HVACR Restricted: Forced Air, Ventilation and Gas Piping package →](https://passyourhvacexam.com/delaware-master-hvacr-restricted-forced-air/) [Choose a different license →](https://passyourhvacexam.com/)

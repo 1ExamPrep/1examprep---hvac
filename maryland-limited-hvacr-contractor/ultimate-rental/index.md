@@ -188,13 +188,6 @@ The refundable deposit is tied to the rental portion of the package and is retur
 
 No. Books, course access, and support services can help you study more effectively and stay organized, but they do not guarantee an exam outcome, licensing approval, or eligibility approval. Results depend on your preparation and test-day performance.
 
-## How does the Limited HVACR Contractor exam work?
-
-The Limited HVACR Contractor license comes from the Maryland Board of Heating, Ventilation, Air-Conditioning and Refrigeration Contractors. PSI gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Maryland licenses master, master restricted, limited and journeyman HVACR, with restricted licenses for air conditioning or refrigeration only.
-- PSI gives the Maryland HVACR exams.
-
 ## Other Limited HVACR Contractor options
 
 [**Online Practice Questions** Maryland Limited HVACR Contractor (PSI) - Online Practice Qu… $79.99](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/online-practice-exams/) · [**Online Exam Prep Course** Maryland Limited HVACR Contractor Exam - Online Exam Prep $295](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/online-course/) · [**Live Virtual Training** Maryland Limited HVACR Contractor Exam Prep - Live Virtual +… $595](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/live-training/) · [**Complete Book Package** Maryland Limited HVACR Contractor Exam Book Package $795](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/book-package/) · [**Highlighted and Tabbed Books** Maryland Limited HVACR Contractor Highlighted & Tabbed Book … $1,195](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/highlighted-tabbed/) · [**Books and Courses Rental** Maryland Limited HVACR Contractor - Books & Courses Rental P… $1,490](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/rental-package/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Maryland Limited HVACR Contract… $2,515](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/the-1-package/) [Compare every Limited HVACR Contractor package →](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/) [Choose a different license →](https://passyourhvacexam.com/)

@@ -230,14 +230,6 @@ Visit the [**Live Class Schedule**](https://1examprep.com/pages/live-classes) to
 
 No. The course provides organized technical review, live and self-study preparation, reference-navigation guidance, and practice-oriented study structure to support candidates pursuing Oklahoma HVAC/R Unlimited Journeyman licensing.
 
-## How does the HVACR Unlimited Journeyman exam work?
-
-The HVACR Unlimited Journeyman license comes from the Oklahoma Construction Industries Board (CIB). PSI gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The HVACR Unlimited Contractor trade exam is open book: 90 questions in 240 minutes, with a 70 percent passing score (63 correct).
-- From December 15, 2026 the affected HVACR exams use the 2024 International Mechanical Code and International Fuel Gas Code only.
-- An active Oklahoma mechanical contractor keeps a $5,000 surety bond and at least $50,000 in general liability insurance.
-
 ## Other HVACR Unlimited Journeyman options
 
 [**Online Practice Questions** Oklahoma HVACR Journeyman Unlimited Contractor Exam - Online… $79.99](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/online-practice-exams/) · [**Online Exam Prep Course** Oklahoma HVACR Journeyman Unlimited Contractor Exam - Online… $295](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/online-course/) · [**Complete Book Package** Oklahoma HVACR Journeyman Unlimited Contractor Exam Book Pac… $845](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/book-package/) · [**Highlighted and Tabbed Books** Oklahoma HVACR Journeyman Unlimited Contractor Highlighted &… $1,195](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/highlighted-tabbed/) · [**Books and Courses Rental** Oklahoma HVACR Journeyman Unlimited Contractor - Book Rental… $1,420](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/rental-package/) · [**Ultimate Exam Prep Package** Oklahoma HVACR Journeyman Unlimited Contractor Ultimate Exam… $1,845](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/ultimate-rental/) [Compare every HVACR Unlimited Journeyman package →](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/) [Choose a different license →](https://passyourhvacexam.com/)

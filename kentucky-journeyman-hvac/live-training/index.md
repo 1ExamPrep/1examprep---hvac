@@ -215,13 +215,6 @@ This listing is for live virtual plus self-study training. Students should revie
 
 No. This product supports preparation through live virtual training, self-study structure, reference-based review, and organized study guidance, but it does not guarantee a passing score, license approval, employment, jurisdiction approval, registration approval, or any specific exam outcome.
 
-## How does the Journeyman HVAC (state exam) exam work?
-
-The Journeyman HVAC (state exam) license comes from the Kentucky Department of Housing, Buildings and Construction, HVAC Division. The exam is given by ICC or ProV. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Kentucky licenses Master HVAC Contractors and Journeyman HVAC Mechanics.
-- Prep is listed for the ICC versions (595 master, 598 journeyman) and for the state exam, so check which one your approval names.
-
 ## Other Journeyman HVAC (state exam) options
 
 [**Online Practice Questions** Kentucky Journeyman HVAC (ProV) - Online Practice Questions $79.99](https://passyourhvacexam.com/kentucky-journeyman-hvac/online-practice-exams/) · [**Online Exam Prep Course** Kentucky Journeyman HVAC Exam - Online Exam Prep $295](https://passyourhvacexam.com/kentucky-journeyman-hvac/online-course/) · [**Complete Book Package** Kentucky Journeyman HVAC Exam Book Package $795](https://passyourhvacexam.com/kentucky-journeyman-hvac/book-package/) · [**Highlighted and Tabbed Books** Kentucky Journeyman HVAC Highlighted & Tabbed Book Package $1,095](https://passyourhvacexam.com/kentucky-journeyman-hvac/highlighted-tabbed/) · [**Books and Courses Rental** Kentucky Journeyman HVAC - Books & Courses Rental Package $1,685](https://passyourhvacexam.com/kentucky-journeyman-hvac/rental-package/) · [**Ultimate Exam Prep Package** Kentucky Journeyman HVAC Ultimate Exam Prep Rental Package $2,110](https://passyourhvacexam.com/kentucky-journeyman-hvac/ultimate-rental/) [Compare every Journeyman HVAC (state exam) package →](https://passyourhvacexam.com/kentucky-journeyman-hvac/) [Choose a different license →](https://passyourhvacexam.com/)

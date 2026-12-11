@@ -166,13 +166,6 @@ Build speed with consistent navigation drills: use the table of contents and ind
 
 Most candidates do best when they focus on understanding concepts and learning how to confirm details quickly in the references. Efficient navigation and accurate verification are key skills for code-based HVAC testing.
 
-## How does the Journeyman HVAC Mechanic (ICC 598) exam work?
-
-The Journeyman HVAC Mechanic (ICC 598) license comes from the Kentucky Department of Housing, Buildings and Construction, HVAC Division. The exam is given by ICC or ProV. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Kentucky licenses Master HVAC Contractors and Journeyman HVAC Mechanics.
-- Prep is listed for the ICC versions (595 master, 598 journeyman) and for the state exam, so check which one your approval names.
-
 ## Other Journeyman HVAC Mechanic (ICC 598) options
 
 [**Online Practice Questions** Kentucky ICC Journeyman HVAC Mechanic - 598-KY - Online Prac… $79.99](https://passyourhvacexam.com/kentucky-journeyman-hvac-mechanic-icc-598/online-practice-exams/) · [**Online Exam Prep Course** Kentucky Journeyman HVAC Mechanic (ICC - 598_KY) - Online Ex… $295](https://passyourhvacexam.com/kentucky-journeyman-hvac-mechanic-icc-598/online-course/) · [**Complete Book Package** Kentucky Journeyman HVAC Mechanic (ICC - 598_KY) Exam Book P… $745](https://passyourhvacexam.com/kentucky-journeyman-hvac-mechanic-icc-598/book-package/) · [**Highlighted and Tabbed Books** Kentucky Journeyman HVAC Mechanic (ICC - 598_KY) Highlighted… $1,045](https://passyourhvacexam.com/kentucky-journeyman-hvac-mechanic-icc-598/highlighted-tabbed/) · [**Ultimate Exam Prep Package** Kentucky Journeyman HVAC Mechanic (ICC - 598_KY) Ultimate Ex… $1,765](https://passyourhvacexam.com/kentucky-journeyman-hvac-mechanic-icc-598/ultimate-rental/) [Compare every Journeyman HVAC Mechanic (ICC 598) package →](https://passyourhvacexam.com/kentucky-journeyman-hvac-mechanic-icc-598/) [Choose a different license →](https://passyourhvacexam.com/)

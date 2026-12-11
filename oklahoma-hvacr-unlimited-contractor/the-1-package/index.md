@@ -305,16 +305,6 @@ The package is designed for HVACR technicians, mechanical journeymen, refrigerat
 
 **Package Price: $3,095 | Refundable Book Deposit: $550 | Total Initial Payment: $3,645Please allow up to 15 business days for The 1 Package book orders.**
 
-## How does the HVACR Unlimited Contractor exam work?
-
-The HVACR Unlimited Contractor license comes from the Oklahoma Construction Industries Board (CIB). PSI gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The trade exam is open book: 90 questions in 240 minutes, passing score 70 percent (63 correct).
-- PSI gives the exam for the Oklahoma Construction Industries Board.
-- The HVACR Unlimited Contractor trade exam is open book: 90 questions in 240 minutes, with a 70 percent passing score (63 correct).
-- From December 15, 2026 the affected HVACR exams use the 2024 International Mechanical Code and International Fuel Gas Code only.
-- An active Oklahoma mechanical contractor keeps a $5,000 surety bond and at least $50,000 in general liability insurance.
-
 ## Other HVACR Unlimited Contractor options
 
 [**Pre-Printed Tabs** Oklahoma Unlimited HVAC Contractor Exam; Pre-Printed Tabs $64.99](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-contractor/tabs/) · [**Online Practice Questions** Oklahoma HVACR Unlimited Contractor Exam - Online Practice Q… $79.99](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-contractor/online-practice-exams/) · [**Online Exam Prep Course** Oklahoma HVACR Unlimited Contractor - Online Exam Prep Cours… $295](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-contractor/online-course/) · [**Live Virtual Training** Oklahoma HVACR Unlimited Contractor Exam Prep - Live Virtual… $595](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-contractor/live-training/) · [**Complete Book Package** Oklahoma HVACR Unlimited Contractor Exam Book Package $995](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-contractor/book-package/) · [**Highlighted and Tabbed Books** Oklahoma HVACR Unlimited Contractor Highlighted & Tabbed Boo… $1,395](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-contractor/highlighted-tabbed/) · [**Books and Courses Rental** Oklahoma HVACR Unlimited Contractor - Book Rental Package $2,020](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-contractor/rental-package/) · [**Ultimate Exam Prep Package** Oklahoma HVACR Unlimited Contractor Ultimate Exam Prep Renta… $2,745](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-contractor/ultimate-rental/) [Compare every HVACR Unlimited Contractor package →](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-contractor/) [Choose a different license →](https://passyourhvacexam.com/)

@@ -160,13 +160,6 @@ No. This is a journeyman-focused code package containing the IMC and IFGC. The C
 
 Start by learning which topics belong to IMC versus IFGC, then practice timed lookups. Build a clean tab system, highlight key exceptions and thresholds, and review missed questions by finding the exact supporting section in the code.
 
-## How does the HVAC Journeyman exam work?
-
-The HVAC Journeyman license comes from the Idaho HVAC Board in the Division of Occupational and Professional Licenses (DOPL). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Idaho HVAC Board licenses apprentices, journeymen, specialty journeymen and contractors.
-- A contractor applicant first holds an Idaho journeyman or specialty journeyman license.
-
 ## Other HVAC Journeyman options
 
 [**Online Practice Questions** Idaho HVAC Journeyman Exam - Online Practice Questions $79.99](https://passyourhvacexam.com/idaho-hvac-journeyman/online-practice-exams/) · [**Online Exam Prep Course** Idaho HVAC Journeyman Exam - Online Exam Prep $295](https://passyourhvacexam.com/idaho-hvac-journeyman/online-course/) · [**Live Virtual Training** Idaho HVAC Journeyman Exam Prep - Live Virtual + Self Study … $495](https://passyourhvacexam.com/idaho-hvac-journeyman/live-training/) · [**Highlighted and Tabbed Books** Idaho HVAC Journeyman Highlighted & Tabbed Book Package $495](https://passyourhvacexam.com/idaho-hvac-journeyman/highlighted-tabbed/) · [**Books and Courses Rental** Idaho HVAC Journeyman - Books & Courses Rental Package $790](https://passyourhvacexam.com/idaho-hvac-journeyman/rental-package/) · [**Ultimate Exam Prep Package** Idaho HVAC Journeyman Ultimate Exam Prep Rental $1,215](https://passyourhvacexam.com/idaho-hvac-journeyman/ultimate-rental/) [Compare every HVAC Journeyman package →](https://passyourhvacexam.com/idaho-hvac-journeyman/) [Choose a different license →](https://passyourhvacexam.com/)

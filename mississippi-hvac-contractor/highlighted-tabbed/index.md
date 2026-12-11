@@ -206,13 +206,6 @@ Please allow up to 15 business days for tabbed and highlighted book package orde
 
 No. Examination results depend on the candidate’s knowledge, preparation, reference-navigation skills, calculations, and performance on test day.
 
-## How does the HVAC Contractor exam work?
-
-The HVAC Contractor license comes from the Mississippi State Board of Contractors. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Mississippi State Board of Contractors licenses HVAC, residential HVAC, refrigeration and ductwork contractors.
-- Application accelerator packages add help with the Mississippi license application to the books.
-
 ## Other HVAC Contractor options
 
 [**Online Exam Prep Course** Mississippi HVAC Contractor - Online Exam Prep Course $295](https://passyourhvacexam.com/mississippi-hvac-contractor/online-course/) · [**Live Virtual Training** Mississippi HVAC Contractor Exam Prep - Live Virtual + Self … $595](https://passyourhvacexam.com/mississippi-hvac-contractor/live-training/) · [**Complete Book Package** Mississippi HVAC Contractor Exam Book Package $1,745](https://passyourhvacexam.com/mississippi-hvac-contractor/book-package/) · [**Books and Courses Rental** Mississippi HVAC Contractor - Book Rental Package $2,645](https://passyourhvacexam.com/mississippi-hvac-contractor/rental-package/) · [**Ultimate Exam Prep Package** Mississippi HVAC Contractor Ultimate Exam Prep Rental Packag… $3,095](https://passyourhvacexam.com/mississippi-hvac-contractor/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Mississippi HVAC Contractor Exa… $3,795](https://passyourhvacexam.com/mississippi-hvac-contractor/the-1-package/) [Compare every HVAC Contractor package →](https://passyourhvacexam.com/mississippi-hvac-contractor/) [Choose a different license →](https://passyourhvacexam.com/)

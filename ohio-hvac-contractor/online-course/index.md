@@ -50,13 +50,6 @@ The Ohio PSI HVAC Online Course offered by Pass Your HVAC Exam is designed to pr
 
 **Android and iOS Compatible - Complete the course on your phone, anytime or anywhere.**
 
-## How does the HVAC Contractor exam work?
-
-The HVAC Contractor license comes from the Ohio Construction Industry Licensing Board (OCILB). PSI gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Ohio Construction Industry Licensing Board licenses HVAC and refrigeration contractors.
-- PSI gives the Ohio HVAC contractor exam.
-
 ## Other HVAC Contractor options
 
 No other option is listed for this license yet.

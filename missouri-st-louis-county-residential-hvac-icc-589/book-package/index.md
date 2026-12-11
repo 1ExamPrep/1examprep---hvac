@@ -258,13 +258,6 @@ The package includes **Practical Problems in Mathematics for Heating and Cooling
 
 This listing is an **Exam Book Package** focused on the reference books used for preparation. It is designed for candidates who want their study materials in place so they can begin structured prep.
 
-## How does the St. Louis County Residential HVAC Servicer/Installer (ICC 589) exam work?
-
-The St. Louis County Residential HVAC Servicer/Installer (ICC 589) license comes from Kansas City or St. Louis County. ICC gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Missouri has no statewide HVAC license; Kansas City and St. Louis County license HVAC and refrigeration work locally.
-- Both use ICC exams: 228 for Kansas City refrigeration operators, 588 and 589 for St. Louis County HVAC.
-
 ## Other St. Louis County Residential HVAC Servicer/Installer (ICC 589) options
 
 No other option is listed for this license yet.

@@ -239,13 +239,6 @@ No. State application fees, examination fees, licensing fees, and other third-pa
 
 No. The package provides structured course access and prepared rental references. Examination performance depends on the candidate’s qualifications, experience, study effort, and test-day performance.
 
-## How does the Master HVACR Restricted: Refrigeration exam work?
-
-The Master HVACR Restricted: Refrigeration license comes from the Delaware Board of Plumbing, Heating, Ventilation, Air Conditioning and Refrigeration Examiners. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Delaware issues a Master HVACR license plus restricted master licenses for air conditioning, refrigeration, forced air, hydronic heating and gas piping.
-- A restricted license covers a narrower scope of work than the full Master HVACR license, with its own exam.
-
 ## Other Master HVACR Restricted: Refrigeration options
 
 [**Online Practice Questions** Delaware Master HVACR Restricted Refrigeration Contractor Ex… $79.99](https://passyourhvacexam.com/delaware-master-hvacr-restricted-refrigeration/online-practice-exams/) · [**Online Exam Prep Course** Delaware Master HVACR Restricted Refrigeration Contractor Ex… $295](https://passyourhvacexam.com/delaware-master-hvacr-restricted-refrigeration/online-course/) · [**Live Virtual Training** Delaware Master HVACR Restricted Refrigeration Contractor Ex… $495](https://passyourhvacexam.com/delaware-master-hvacr-restricted-refrigeration/live-training/) · [**Complete Book Package** Delaware Master HVACR Restricted Refrigeration Contractor Ex… $495](https://passyourhvacexam.com/delaware-master-hvacr-restricted-refrigeration/book-package/) · [**Highlighted and Tabbed Books** Delaware Master HVACR Restricted Refrigeration Contractor Hi… $795](https://passyourhvacexam.com/delaware-master-hvacr-restricted-refrigeration/highlighted-tabbed/) · [**Ultimate Exam Prep Package** Delaware Master HVACR Restricted Refrigeration Contractor Ul… $1,515](https://passyourhvacexam.com/delaware-master-hvacr-restricted-refrigeration/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Delaware Master HVACR Restricte… $2,515](https://passyourhvacexam.com/delaware-master-hvacr-restricted-refrigeration/the-1-package/) [Compare every Master HVACR Restricted: Refrigeration package →](https://passyourhvacexam.com/delaware-master-hvacr-restricted-refrigeration/) [Choose a different license →](https://passyourhvacexam.com/)

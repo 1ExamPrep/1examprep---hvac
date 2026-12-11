@@ -179,13 +179,6 @@ Yes. The package includes the South Carolina - NASCLA Contractors Guide to Busin
 
 This package is intended for students preparing for South Carolina Residential HVAC licensing exams who want highlighted and tabbed rental references, online course access, and study support for both trade and business exam preparation.
 
-## How does the Residential HVAC Contractor exam work?
-
-The Residential HVAC Contractor license comes from the South Carolina Department of Labor, Licensing and Regulation (LLR). PSI gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Residential HVAC contractors are licensed by the SC Residential Builders Commission; commercial air conditioning, heating and refrigeration by the SC Contractor's Licensing Board.
-- PSI gives the South Carolina exams.
-
 ## Other Residential HVAC Contractor options
 
 [**Pre-Printed Tabs** South Carolina Residential HVAC Contractor Exam; Pre-Printed… $69.99](https://passyourhvacexam.com/south-carolina-residential-hvac-contractor/tabs/) · [**Online Exam Prep Course** South Carolina Residential HVAC Contractor - Online Exam Pre… $295](https://passyourhvacexam.com/south-carolina-residential-hvac-contractor/online-course/) · [**Live Virtual Training** South Carolina Residential HVAC Contractor Exam Prep - Live … $595](https://passyourhvacexam.com/south-carolina-residential-hvac-contractor/live-training/) · [**Complete Book Package** South Carolina Residential HVAC Exam Book Package $1,245](https://passyourhvacexam.com/south-carolina-residential-hvac-contractor/book-package/) · [**Highlighted and Tabbed Books** South Carolina Residential HVAC Contractor Exam Complete Hig… $1,895](https://passyourhvacexam.com/south-carolina-residential-hvac-contractor/highlighted-tabbed/) · [**Ultimate Exam Prep Package** South Carolina Residential HVAC Contractor Ultimate Exam Pre… $3,210](https://passyourhvacexam.com/south-carolina-residential-hvac-contractor/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive South Carolina Residential HVAC… $3,575](https://passyourhvacexam.com/south-carolina-residential-hvac-contractor/the-1-package/) [Compare every Residential HVAC Contractor package →](https://passyourhvacexam.com/south-carolina-residential-hvac-contractor/) [Choose a different license →](https://passyourhvacexam.com/)

@@ -53,13 +53,6 @@ Our permanent quick reference tabs will help you navigate quickly through the bo
 
 All products and company names are trademarks™ or registered® trademarks and/or copyrights of their respective holders. Use of them does not imply any affiliation with or endorsement by the respective holders.
 
-## How does the HVAC Contractor exam work?
-
-The HVAC Contractor license comes from the West Virginia Contractor Licensing Board and Division of Labor. Prov gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- West Virginia requires an HVAC technician certification from the Division of Labor for HVAC work.
-- Contractor licenses come from the West Virginia Contractor Licensing Board, and Prov gives the exams.
-
 ## Other HVAC Contractor options
 
 [**Online Exam Prep Course** West Virginia HVAC Contractor Exam - Online Exam Prep Course… $295](https://passyourhvacexam.com/west-virginia-hvac-contractor/online-course/) · [**Complete Book Package** West Virginia HVAC Contractor Exam Book Package (Prov) $375](https://passyourhvacexam.com/west-virginia-hvac-contractor/book-package/) · [**Highlighted and Tabbed Books** West Virginia HVAC Contractor Exam Book Package - Highlighte… $525](https://passyourhvacexam.com/west-virginia-hvac-contractor/highlighted-tabbed/) · [**Books and Courses Rental** West Virginia HVAC Contractor Exam - Books & Courses Rental … $899](https://passyourhvacexam.com/west-virginia-hvac-contractor/rental-package/) [Compare every HVAC Contractor package →](https://passyourhvacexam.com/west-virginia-hvac-contractor/) [Choose a different license →](https://passyourhvacexam.com/)

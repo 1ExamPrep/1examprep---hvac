@@ -243,13 +243,6 @@ Highlighted and tabbed references provide an organized navigation system that ca
 
 No. The package provides study materials, course access, reference books, and application support, but exam performance depends on the individual candidate's preparation, knowledge, and use of the materials.
 
-## How does the CMC-C Mechanical HVAC and Refrigeration Contractor exam work?
-
-The CMC-C Mechanical HVAC and Refrigeration Contractor license comes from the Tennessee Board for Licensing Contractors. Prov gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Tennessee CMC-C classification covers mechanical HVAC and refrigeration contracting.
-- Prov gives the Tennessee CMC-C trade exam.
-
 ## Other CMC-C Mechanical HVAC and Refrigeration Contractor options
 
 [**Online Exam Prep Course** Tennessee CMC-C Mechanical HVAC / Refrigeration Contractor -… $395](https://passyourhvacexam.com/tennessee-cmc-c-mechanical-hvac-refrigeration/online-course/) · [**Live Virtual Training** Tennessee CMC-C Mechanical HVAC / Refrigeration Contractor E… $595](https://passyourhvacexam.com/tennessee-cmc-c-mechanical-hvac-refrigeration/live-training/) · [**Complete Book Package** Tennessee CMC-C Mechanical HVAC / Refrigeration Contractor B… $1,195](https://passyourhvacexam.com/tennessee-cmc-c-mechanical-hvac-refrigeration/book-package/) · [**Highlighted and Tabbed Books** Tennessee CMC-C Mechanical HVAC / Refrigeration Contractor E… $1,595](https://passyourhvacexam.com/tennessee-cmc-c-mechanical-hvac-refrigeration/highlighted-tabbed/) · [**Books and Courses Rental** Tennessee CMC-C Mechanical HVAC / Refrigeration Contractor -… $2,285](https://passyourhvacexam.com/tennessee-cmc-c-mechanical-hvac-refrigeration/rental-package/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Tennessee CMC-C Mechanical HVAC… $3,275](https://passyourhvacexam.com/tennessee-cmc-c-mechanical-hvac-refrigeration/the-1-package/) [Compare every CMC-C Mechanical HVAC and Refrigeration Contractor package →](https://passyourhvacexam.com/tennessee-cmc-c-mechanical-hvac-refrigeration/) [Choose a different license →](https://passyourhvacexam.com/)

@@ -192,13 +192,6 @@ Yes. Open book works best when you understand the concepts and know where to con
 
 Modern Refrigeration and Air Conditioning is especially helpful for strengthening system fundamentals and troubleshooting logic used in scenario-based questions.
 
-## How does the Journeyman HVAC (state exam) exam work?
-
-The Journeyman HVAC (state exam) license comes from the Kentucky Department of Housing, Buildings and Construction, HVAC Division. The exam is given by ICC or ProV. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Kentucky licenses Master HVAC Contractors and Journeyman HVAC Mechanics.
-- Prep is listed for the ICC versions (595 master, 598 journeyman) and for the state exam, so check which one your approval names.
-
 ## Other Journeyman HVAC (state exam) options
 
 [**Online Practice Questions** Kentucky Journeyman HVAC (ProV) - Online Practice Questions $79.99](https://passyourhvacexam.com/kentucky-journeyman-hvac/online-practice-exams/) · [**Online Exam Prep Course** Kentucky Journeyman HVAC Exam - Online Exam Prep $295](https://passyourhvacexam.com/kentucky-journeyman-hvac/online-course/) · [**Live Virtual Training** Kentucky Journeyman HVAC Exam Prep - Live Virtual + Self Stu… $595](https://passyourhvacexam.com/kentucky-journeyman-hvac/live-training/) · [**Complete Book Package** Kentucky Journeyman HVAC Exam Book Package $795](https://passyourhvacexam.com/kentucky-journeyman-hvac/book-package/) · [**Books and Courses Rental** Kentucky Journeyman HVAC - Books & Courses Rental Package $1,685](https://passyourhvacexam.com/kentucky-journeyman-hvac/rental-package/) · [**Ultimate Exam Prep Package** Kentucky Journeyman HVAC Ultimate Exam Prep Rental Package $2,110](https://passyourhvacexam.com/kentucky-journeyman-hvac/ultimate-rental/) [Compare every Journeyman HVAC (state exam) package →](https://passyourhvacexam.com/kentucky-journeyman-hvac/) [Choose a different license →](https://passyourhvacexam.com/)

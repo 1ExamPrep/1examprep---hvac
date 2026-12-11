@@ -237,13 +237,6 @@ The examination is administered through **Prov** for the Utah Division of Profes
 
 The package brings together key HVAC codes, sizing manuals, refrigeration material, calculation tools, and Utah licensing references so candidates can organize technical study and practice efficient open-book navigation.
 
-## How does the HVAC Contractor Written Exam exam work?
-
-The HVAC Contractor Written Exam license comes from the Utah Division of Professional Licensing (DOPL). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Utah DOPL licenses HVAC contractors.
-- The book package covers the Utah HVAC written exam references.
-
 ## Other HVAC Contractor Written Exam options
 
 No other option is listed for this license yet.

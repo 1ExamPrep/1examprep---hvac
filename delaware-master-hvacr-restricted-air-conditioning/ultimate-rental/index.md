@@ -270,13 +270,6 @@ No. Highlighting and tabs support navigation, but candidates must still understa
 
 No. The package provides organized study support, prepared rental books, and Application Service, but examination and licensing results depend on the candidate’s qualifications, preparation, and performance.
 
-## How does the Master HVACR Restricted: Air Conditioning exam work?
-
-The Master HVACR Restricted: Air Conditioning license comes from the Delaware Board of Plumbing, Heating, Ventilation, Air Conditioning and Refrigeration Examiners. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Delaware issues a Master HVACR license plus restricted master licenses for air conditioning, refrigeration, forced air, hydronic heating and gas piping.
-- A restricted license covers a narrower scope of work than the full Master HVACR license, with its own exam.
-
 ## Other Master HVACR Restricted: Air Conditioning options
 
 [**Online Practice Questions** Delaware Master HVACR Restricted Air Conditioning Contractor… $79.99](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/online-practice-exams/) · [**Online Exam Prep Course** Delaware Master HVACR Restricted Air Conditioning Contractor… $295](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/online-course/) · [**Live Virtual Training** Delaware Master HVACR Restricted Air Conditioning Contractor… $595](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/live-training/) · [**Complete Book Package** Delaware Master HVACR Restricted Air Conditioning Contractor… $995](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/book-package/) · [**Highlighted and Tabbed Books** Delaware Master HVACR Restricted Air Conditioning Contractor… $1,545](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/highlighted-tabbed/) · [**Books and Courses Rental** Delaware Master HVACR Restricted Air Conditioning Contractor… $1,840](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/rental-package/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Delaware Master HVACR Restricte… $3,265](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/the-1-package/) [Compare every Master HVACR Restricted: Air Conditioning package →](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/) [Choose a different license →](https://passyourhvacexam.com/)

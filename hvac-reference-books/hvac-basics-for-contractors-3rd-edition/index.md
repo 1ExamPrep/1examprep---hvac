@@ -43,13 +43,6 @@ The *HVAC Basics for Contractors, 3rd Edition* offered by Pass Your HVAC Exam pr
 
  978-1-323-72514-6
 
-## How does the HVAC Reference Books exam work?
-
-The HVAC Reference Books license comes from the board for the license you are testing for. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- These reference books sit beside the state exam prep and show up on many HVAC exam reference lists.
-- Check the candidate bulletin for your exam to see which editions it allows.
-
 ## Other HVAC Reference Books options
 
 [**Reference Book** HVAC Controls: Operation and Maintenance, Third Edition, Guy… $75](https://passyourhvacexam.com/hvac-reference-books/hvac-controls-operation-and-maintenance-third-edit/) · [**Reference Book** Washington Appliance Repair Administrator 07D Book Package $295](https://passyourhvacexam.com/hvac-reference-books/washington-appliance-repair-administrator-07d-book/) · [**Reference Book** Washington Equipment Repair Administrator 07E Book Package $295](https://passyourhvacexam.com/hvac-reference-books/washington-equipment-repair-administrator-07e-book/) [Compare every HVAC Reference Books package →](https://passyourhvacexam.com/hvac-reference-books/) [Choose a different license →](https://passyourhvacexam.com/)

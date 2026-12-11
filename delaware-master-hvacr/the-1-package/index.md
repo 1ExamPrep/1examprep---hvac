@@ -265,13 +265,6 @@ A score of at least 70 percent is required to pass the Delaware HVACR examinatio
 
 No. Examination results, eligibility decisions, licensing approval, and business registrations depend on the customer’s qualifications and the decisions of the applicable agencies.
 
-## How does the Master HVACR Contractor exam work?
-
-The Master HVACR Contractor license comes from the Delaware Board of Plumbing, Heating, Ventilation, Air Conditioning and Refrigeration Examiners. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Delaware issues a Master HVACR license plus restricted master licenses for air conditioning, refrigeration, forced air, hydronic heating and gas piping.
-- A restricted license covers a narrower scope of work than the full Master HVACR license, with its own exam.
-
 ## Other Master HVACR Contractor options
 
 [**Online Practice Questions** Delaware Master HVACR Exam - Online Practice Questions $79.99](https://passyourhvacexam.com/delaware-master-hvacr/online-practice-exams/) · [**Online Exam Prep Course** Delaware Master HVACR Contractor Exam - Online Exam Prep $295](https://passyourhvacexam.com/delaware-master-hvacr/online-course/) · [**Live Virtual Training** Delaware Master HVACR Contractor Exam Prep - Live Virtual + … $595](https://passyourhvacexam.com/delaware-master-hvacr/live-training/) · [**Complete Book Package** Delaware Master HVACR Contractor Exam Book Package $1,095](https://passyourhvacexam.com/delaware-master-hvacr/book-package/) · [**Highlighted and Tabbed Books** Delaware Master HVACR Contractor Highlighted & Tabbed Book P… $1,595](https://passyourhvacexam.com/delaware-master-hvacr/highlighted-tabbed/) · [**Books and Courses Rental** Delaware Master HVACR Contractor - Books & Courses Rental Pa… $1,890](https://passyourhvacexam.com/delaware-master-hvacr/rental-package/) · [**Ultimate Exam Prep Package** Delaware Master HVACR Contractor Ultimate Exam Prep Rental P… $2,315](https://passyourhvacexam.com/delaware-master-hvacr/ultimate-rental/) [Compare every Master HVACR Contractor package →](https://passyourhvacexam.com/delaware-master-hvacr/) [Choose a different license →](https://passyourhvacexam.com/)

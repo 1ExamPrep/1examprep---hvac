@@ -164,13 +164,6 @@ Many candidates find that organized references help them move faster in an open-
 
 No. These references are also valuable for day-to-day contracting work because they support code compliance decisions, safety requirements, and understanding of HVAC and fuel gas standards.
 
-## How does the Master HVAC Contractor (state exam) exam work?
-
-The Master HVAC Contractor (state exam) license comes from the Kentucky Department of Housing, Buildings and Construction, HVAC Division. The exam is given by ICC or ProV. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Kentucky licenses Master HVAC Contractors and Journeyman HVAC Mechanics.
-- Prep is listed for the ICC versions (595 master, 598 journeyman) and for the state exam, so check which one your approval names.
-
 ## Other Master HVAC Contractor (state exam) options
 
 No other option is listed for this license yet.

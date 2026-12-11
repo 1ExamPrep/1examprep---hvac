@@ -251,13 +251,6 @@ No. Virginia's Residential HVAC Tradesman credential is a residential license an
 
 No. The Residential HVAC Tradesman license is issued to an individual. A Virginia contractor license applies separately to a business when its contracting activity falls within the state's contractor licensing requirements.
 
-## How does the Residential HVAC Tradesman exam work?
-
-The Residential HVAC Tradesman license comes from the Virginia Board for Contractors (DPOR). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Virginia Board for Contractors certifies HVAC tradesmen as journeyman and master, plus residential HVAC tradesman.
-- Refrigeration contractor prep is listed separately from the HVAC tradesman licenses.
-
 ## Other Residential HVAC Tradesman options
 
 [**Online Exam Prep Course** Virginia Residential HVAC Tradesman - Online Exam Prep $295](https://passyourhvacexam.com/virginia-residential-hvac-tradesman/online-course/) · [**Complete Book Package** Virginia Residential HVAC Tradesman Book Package $745](https://passyourhvacexam.com/virginia-residential-hvac-tradesman/book-package/) · [**Highlighted and Tabbed Books** Virginia Residential HVAC Tradesman Highlighted & Tabbed Boo… $1,495](https://passyourhvacexam.com/virginia-residential-hvac-tradesman/highlighted-tabbed/) · [**Ultimate Exam Prep Package** Virginia Residential HVAC Tradesman Ultimate Exam Prep Renta… $2,510](https://passyourhvacexam.com/virginia-residential-hvac-tradesman/ultimate-rental/) [Compare every Residential HVAC Tradesman package →](https://passyourhvacexam.com/virginia-residential-hvac-tradesman/) [Choose a different license →](https://passyourhvacexam.com/)

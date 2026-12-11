@@ -167,13 +167,6 @@ No. Idaho’s HVAC bulletin states code books are **not provided** and candidate
 
 Idaho’s HVAC exam blueprint for the fuel gas piping specialty includes **Idaho HVAC statutes and rules** in addition to the IFGC. This package includes the IFGC only, so plan to obtain the current statutes and rules separately unless your package version explicitly includes them.
 
-## How does the HVAC Specialty Journeyman exam work?
-
-The HVAC Specialty Journeyman license comes from the Idaho HVAC Board in the Division of Occupational and Professional Licenses (DOPL). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Idaho HVAC Board licenses apprentices, journeymen, specialty journeymen and contractors.
-- A contractor applicant first holds an Idaho journeyman or specialty journeyman license.
-
 ## Other HVAC Specialty Journeyman options
 
 [**Online Practice Questions** Idaho HVAC Specialty Journeyman - Online Practice Questions $79.99](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/online-practice-exams/) · [**Online Exam Prep Course** Idaho HVAC Specialty Journeyman Exam - Online Exam Prep $295](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/online-course/) · [**Live Virtual Training** Idaho HVAC Specialty Journeyman Exam Prep - Live Virtual + S… $395](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/live-training/) · [**Highlighted and Tabbed Books** Idaho HVAC Specialty Journeyman Highlighted & Tabbed Book Pa… $245](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/highlighted-tabbed/) · [**Books and Courses Rental** Idaho HVAC Specialty Journeyman - Books & Courses Rental Pac… $540](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/rental-package/) · [**Ultimate Exam Prep Package** Idaho HVAC Specialty Journeyman Ultimate Exam Prep Rental $965](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/ultimate-rental/) [Compare every HVAC Specialty Journeyman package →](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/) [Choose a different license →](https://passyourhvacexam.com/)

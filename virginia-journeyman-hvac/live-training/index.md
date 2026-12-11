@@ -245,13 +245,6 @@ Yes. Candidates must satisfy the applicable Virginia Board for Contractors requi
 
 No. The training provides structured preparation, live instruction, self-study support, and reference-navigation practice. Examination results and licensing decisions depend on the candidate meeting the applicable Virginia requirements and successfully completing the required process.
 
-## How does the Journeyman HVAC exam work?
-
-The Journeyman HVAC license comes from the Virginia Board for Contractors (DPOR). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Virginia Board for Contractors certifies HVAC tradesmen as journeyman and master, plus residential HVAC tradesman.
-- Refrigeration contractor prep is listed separately from the HVAC tradesman licenses.
-
 ## Other Journeyman HVAC options
 
 [**Online Exam Prep Course** Virginia Journeyman HVAC - Online Exam Prep Course $295](https://passyourhvacexam.com/virginia-journeyman-hvac/online-course/) · [**Complete Book Package** Virginia Journeyman HVAC Exam Complete Book Package $745](https://passyourhvacexam.com/virginia-journeyman-hvac/book-package/) · [**Highlighted and Tabbed Books** Virginia Journeyman HVAC Exam Complete Highlighted & Tabbed … $1,095](https://passyourhvacexam.com/virginia-journeyman-hvac/highlighted-tabbed/) · [**Books and Courses Rental** Virginia Journeyman HVAC - Book & Courses Rental Package $1,685](https://passyourhvacexam.com/virginia-journeyman-hvac/rental-package/) [Compare every Journeyman HVAC package →](https://passyourhvacexam.com/virginia-journeyman-hvac/) [Choose a different license →](https://passyourhvacexam.com/)

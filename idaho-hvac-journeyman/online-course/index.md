@@ -187,13 +187,6 @@ Yes. DOPL states you may highlight your book, tab different sections, and leave 
 
 This product is an **online exam prep** program. The approved references for the Idaho HVAC Journeyman exam are the 2018 IMC and 2018 IFGC, and candidates are responsible for bringing approved references to the exam site. Code books are not included unless your specific package version explicitly states the books are included.
 
-## How does the HVAC Journeyman exam work?
-
-The HVAC Journeyman license comes from the Idaho HVAC Board in the Division of Occupational and Professional Licenses (DOPL). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Idaho HVAC Board licenses apprentices, journeymen, specialty journeymen and contractors.
-- A contractor applicant first holds an Idaho journeyman or specialty journeyman license.
-
 ## Other HVAC Journeyman options
 
 [**Online Practice Questions** Idaho HVAC Journeyman Exam - Online Practice Questions $79.99](https://passyourhvacexam.com/idaho-hvac-journeyman/online-practice-exams/) · [**Live Virtual Training** Idaho HVAC Journeyman Exam Prep - Live Virtual + Self Study … $495](https://passyourhvacexam.com/idaho-hvac-journeyman/live-training/) · [**Complete Book Package** Idaho HVAC Journeyman Exam Book Package $295](https://passyourhvacexam.com/idaho-hvac-journeyman/book-package/) · [**Highlighted and Tabbed Books** Idaho HVAC Journeyman Highlighted & Tabbed Book Package $495](https://passyourhvacexam.com/idaho-hvac-journeyman/highlighted-tabbed/) · [**Books and Courses Rental** Idaho HVAC Journeyman - Books & Courses Rental Package $790](https://passyourhvacexam.com/idaho-hvac-journeyman/rental-package/) · [**Ultimate Exam Prep Package** Idaho HVAC Journeyman Ultimate Exam Prep Rental $1,215](https://passyourhvacexam.com/idaho-hvac-journeyman/ultimate-rental/) [Compare every HVAC Journeyman package →](https://passyourhvacexam.com/idaho-hvac-journeyman/) [Choose a different license →](https://passyourhvacexam.com/)

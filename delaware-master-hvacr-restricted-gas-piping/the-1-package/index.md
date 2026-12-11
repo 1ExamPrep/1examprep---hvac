@@ -226,13 +226,6 @@ The package includes LLC or corporation formation and EIN filing. Additional reg
 
 No. The package provides books, course access, preparation resources, application support, and business setup services. Examination results and licensing decisions are controlled by the testing provider and the Delaware Board.
 
-## How does the Master HVACR Restricted: Gas Piping exam work?
-
-The Master HVACR Restricted: Gas Piping license comes from the Delaware Board of Plumbing, Heating, Ventilation, Air Conditioning and Refrigeration Examiners. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Delaware issues a Master HVACR license plus restricted master licenses for air conditioning, refrigeration, forced air, hydronic heating and gas piping.
-- A restricted license covers a narrower scope of work than the full Master HVACR license, with its own exam.
-
 ## Other Master HVACR Restricted: Gas Piping options
 
 [**Online Practice Questions** Delaware Master HVACR Restricted Gas Piping Contractor Exam … $79.99](https://passyourhvacexam.com/delaware-master-hvacr-restricted-gas-piping/online-practice-exams/) · [**Online Exam Prep Course** Delaware Master HVACR Restricted Gas Piping Contractor Exam … $295](https://passyourhvacexam.com/delaware-master-hvacr-restricted-gas-piping/online-course/) · [**Live Virtual Training** Delaware Master HVACR Restricted Gas Piping Contractor Exam … $595](https://passyourhvacexam.com/delaware-master-hvacr-restricted-gas-piping/live-training/) · [**Complete Book Package** Delaware Master HVACR Restricted Gas Piping Contractor Exam … $395](https://passyourhvacexam.com/delaware-master-hvacr-restricted-gas-piping/book-package/) · [**Highlighted and Tabbed Books** Delaware Master HVACR Restricted Gas Piping Contractor Highl… $595](https://passyourhvacexam.com/delaware-master-hvacr-restricted-gas-piping/highlighted-tabbed/) · [**Books and Courses Rental** Delaware Master HVACR Restricted Gas Piping Contractor - Boo… $890](https://passyourhvacexam.com/delaware-master-hvacr-restricted-gas-piping/rental-package/) · [**Ultimate Exam Prep Package** Delaware Master HVACR Restricted Gas Piping Contractor Ultim… $1,315](https://passyourhvacexam.com/delaware-master-hvacr-restricted-gas-piping/ultimate-rental/) [Compare every Master HVACR Restricted: Gas Piping package →](https://passyourhvacexam.com/delaware-master-hvacr-restricted-gas-piping/) [Choose a different license →](https://passyourhvacexam.com/)

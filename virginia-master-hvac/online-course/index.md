@@ -200,13 +200,6 @@ The examination is open book, so candidates benefit from knowing which reference
 
 No. Exam preparation and license-renewal continuing education are separate. Continuing education used for renewal must satisfy the Virginia Board for Contractors' applicable approval requirements.
 
-## How does the Master HVAC exam work?
-
-The Master HVAC license comes from the Virginia Board for Contractors (DPOR). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Virginia Board for Contractors certifies HVAC tradesmen as journeyman and master, plus residential HVAC tradesman.
-- Refrigeration contractor prep is listed separately from the HVAC tradesman licenses.
-
 ## Other Master HVAC options
 
 [**Flash Cards** Virginia Master HVAC Licensing Exam Prep Study Flash Cards $65](https://passyourhvacexam.com/virginia-master-hvac/flash-cards/) · [**Live Virtual Training** Virginia Master HVAC Exam Prep - Live Virtual + Self Study T… $495](https://passyourhvacexam.com/virginia-master-hvac/live-training/) · [**Complete Book Package** Virginia Master HVAC Exam Complete Book Package $745](https://passyourhvacexam.com/virginia-master-hvac/book-package/) · [**Highlighted and Tabbed Books** Virginia Master HVAC Exam Complete Highlighted & Tabbed Book… $1,095](https://passyourhvacexam.com/virginia-master-hvac/highlighted-tabbed/) · [**Books and Courses Rental** Virginia Master HVAC Exam - Book Rental Package $1,685](https://passyourhvacexam.com/virginia-master-hvac/rental-package/) [Compare every Master HVAC package →](https://passyourhvacexam.com/virginia-master-hvac/) [Choose a different license →](https://passyourhvacexam.com/)
