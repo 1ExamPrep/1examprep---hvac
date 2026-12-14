@@ -1,16 +1,16 @@
 ---
 title: Maryland Master HVACR Contractor Exam Prep
 url: https://passyourhvacexam.com/maryland-master-hvacr-contractor/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your HVAC Exam
-description: Master HVACR Contractor exam prep for Maryland: 8 options from $79.99 to $2,515, including books and courses rental, complete book package, highlighted and.
+description: Master HVACR Contractor exam prep for Maryland: 9 options from $75 to $2,515, including books and courses rental, complete book package, flash cards.
 ---
 
 [All states](https://passyourhvacexam.com/) /[Maryland](https://passyourhvacexam.com/maryland/) /Master HVACR Contractor
 
 # Maryland Master HVACR Contractor exam prep
 
-The Maryland Master HVACR Contractor license comes from the Maryland Board of Heating, Ventilation, Air-Conditioning and Refrigeration Contractors. Here are 8 packages, from $79.99 to $2,515, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
+The Maryland Master HVACR Contractor license comes from the Maryland Board of Heating, Ventilation, Air-Conditioning and Refrigeration Contractors. Here are 9 packages, from $75 to $2,515, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
 See the packages
 PackagesCompareHow the exam worksFAQSources
 
@@ -18,11 +18,11 @@ Quick facts
 
 Price range
 
-$79.99 to $2,515
+$75 to $2,515
 
 Options
 
-8
+9
 
 Licensed by
 
@@ -36,16 +36,24 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
-- 8 options for the Master HVACR Contractor exam, from $79.99 to $2,515.
+- 9 options for the Master HVACR Contractor exam, from $75 to $2,515.
 - Maryland licenses master, master restricted, limited and journeyman HVACR, with restricted licenses for air conditioning or refrigeration only.
 - PSI gives the Maryland HVACR exams.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
-## 8 Master HVACR Contractor packages
+## 9 Master HVACR Contractor packages
 
 Buy now adds the item to your cart and opens secure checkout at 1 Exam Prep. Details shows the full description first.
+
+Flash Cards
+[Maryland Master HVAC Contractor Exam Study Flash Cards + Cram Sheet Combo](https://passyourhvacexam.com/maryland-master-hvacr-contractor/flash-cards/)
+
+Study flash cards for quick review.
+
+$75 (was $125) Save 40%
+[Buy now](https://1examprep.com/cart/51442124783673:1?attributes%5BSite%5D=passyourhvacexam.com&ref=passyourhvacexam.com) · [Details](https://passyourhvacexam.com/maryland-master-hvacr-contractor/flash-cards/)
 
 Online Practice Questions
 [Maryland Master HVACR Contractor (PSI) - Online Practice Questions](https://passyourhvacexam.com/maryland-master-hvacr-contractor/online-practice-exams/)
@@ -76,7 +84,7 @@ Complete Book Package
 
 Every reference book the exam is written to, new and unmarked.
 
-$795 (was $895) Save 11%  to $1,195
+$795 (was $895) Save 11%  to $1,270
 [Buy now](https://1examprep.com/cart/50597817647161:1?attributes%5BSite%5D=passyourhvacexam.com&ref=passyourhvacexam.com) · [Details](https://passyourhvacexam.com/maryland-master-hvacr-contractor/book-package/)
 
 Highlighted and Tabbed Books
@@ -116,6 +124,7 @@ $2,515 (was $3,015) Save 17%
 Prices are the starting price for each option; some offer add-ons at checkout.
 
 Option | What you get | Price
+[Flash Cards](https://passyourhvacexam.com/maryland-master-hvacr-contractor/flash-cards/) | study flash cards for quick review | $75
 [Online Practice Questions](https://passyourhvacexam.com/maryland-master-hvacr-contractor/online-practice-exams/) | online practice questions with explanations | $79.99
 [Online Exam Prep Course](https://passyourhvacexam.com/maryland-master-hvacr-contractor/online-course/) | a self-study online course built around the exam | $295
 [Live Virtual Training](https://passyourhvacexam.com/maryland-master-hvacr-contractor/live-training/) | live virtual classes with an instructor plus the self-study course | $595
@@ -134,13 +143,13 @@ The Master HVACR Contractor license comes from the Maryland Board of Heating, Ve
 
 ### Which Master HVACR Contractor option should I choose?
 
-The Online Practice Questions at $79.99 is the lightest way into the Master HVACR Contractor exam: online practice questions with explanations. Highlighted and Tabbed Books at $1,195 are the biggest time saver on an open-book test, because the references arrive ready for the exam room. The Online Exam Prep Course at $295 adds timed practice you can run on a phone between jobs. Live Virtual Training at $595 suits people who learn better with an instructor and a fixed schedule. The The 1 Package (all-inclusive) at $2,515 is the most complete option: everything in the Ultimate package plus LLC or corporation setup, EIN filing and compliance guidance.
+The Flash Cards at $75 is the lightest way into the Master HVACR Contractor exam: study flash cards for quick review. Highlighted and Tabbed Books at $1,195 are the biggest time saver on an open-book test, because the references arrive ready for the exam room. The Online Exam Prep Course at $295 adds timed practice you can run on a phone between jobs. Live Virtual Training at $595 suits people who learn better with an instructor and a fixed schedule. The The 1 Package (all-inclusive) at $2,515 is the most complete option: everything in the Ultimate package plus LLC or corporation setup, EIN filing and compliance guidance.
 
 ## Master HVACR Contractor exam questions
 
 ### How much does Master HVACR Contractor exam prep cost?
 
-Master HVACR Contractor exam prep runs from $79.99 to $2,515 across 8 options: Online Practice Questions $79.99; Online Exam Prep Course $295; Live Virtual Training $595; Complete Book Package $795; Highlighted and Tabbed Books $1,195; Books and Courses Rental $1,490; and 2 more.
+Master HVACR Contractor exam prep runs from $75 to $2,515 across 9 options: Flash Cards $75; Online Practice Questions $79.99; Online Exam Prep Course $295; Live Virtual Training $595; Complete Book Package $795; Highlighted and Tabbed Books $1,195; and 3 more.
 
 ### Is the Master HVACR Contractor exam open book?
 
@@ -197,7 +206,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [MD HVACR Board (official site)](https://www.labor.maryland.gov/license/hvacr/)
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

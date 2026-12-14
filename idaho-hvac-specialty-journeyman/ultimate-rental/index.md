@@ -1,7 +1,7 @@
 ---
 title: Idaho HVAC Specialty Journeyman Ultimate Exam Prep Package
 url: https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/ultimate-rental/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your HVAC Exam
 description: Ultimate Exam Prep Package for the Idaho HVAC Specialty Journeyman exam: highlighted and tabbed rental books, a year of course access and help with the.
 ---
@@ -27,7 +27,7 @@ $965 (was $1,365) Save 29% [Buy now, go to checkout](https://1examprep.com/cart/
 - The Idaho HVAC Board licenses apprentices, journeymen, specialty journeymen and contractors.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Ultimate Exam Prep Package include?
 
@@ -174,7 +174,7 @@ No. This package does not guarantee a passing score, licensing approval, or exam
 
 ## Other HVAC Specialty Journeyman options
 
-[**Online Practice Questions** Idaho HVAC Specialty Journeyman - Online Practice Questions $79.99](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/online-practice-exams/) · [**Online Exam Prep Course** Idaho HVAC Specialty Journeyman Exam - Online Exam Prep $295](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/online-course/) · [**Live Virtual Training** Idaho HVAC Specialty Journeyman Exam Prep - Live Virtual + S… $395](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/live-training/) · [**Complete Book Package** Idaho HVAC Specialty Journeyman Exam Book Package $145](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/book-package/) · [**Highlighted and Tabbed Books** Idaho HVAC Specialty Journeyman Highlighted & Tabbed Book Pa… $245](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/highlighted-tabbed/) · [**Books and Courses Rental** Idaho HVAC Specialty Journeyman - Books & Courses Rental Pac… $540](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/rental-package/) [Compare every HVAC Specialty Journeyman package →](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/) [Choose a different license →](https://passyourhvacexam.com/)
+[**Flash Cards** Idaho HVAC Specialty Journeyman Exam Study Flash Cards + Cra… $65](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/flash-cards/) · [**Online Practice Questions** Idaho HVAC Specialty Journeyman - Online Practice Questions $79.99](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/online-practice-exams/) · [**Online Exam Prep Course** Idaho HVAC Specialty Journeyman Exam - Online Exam Prep $295](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/online-course/) · [**Live Virtual Training** Idaho HVAC Specialty Journeyman Exam Prep - Live Virtual + S… $395](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/live-training/) · [**Complete Book Package** Idaho HVAC Specialty Journeyman Exam Book Package $145](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/book-package/) · [**Highlighted and Tabbed Books** Idaho HVAC Specialty Journeyman Highlighted & Tabbed Book Pa… $245](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/highlighted-tabbed/) · [**Books and Courses Rental** Idaho HVAC Specialty Journeyman - Books & Courses Rental Pac… $540](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/rental-package/) [Compare every HVAC Specialty Journeyman package →](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/) [Choose a different license →](https://passyourhvacexam.com/)
 
 ### More Idaho licenses
 [All Idaho licenses](https://passyourhvacexam.com/idaho/) · [HVAC Journeyman](https://passyourhvacexam.com/idaho-hvac-journeyman/) · [HVAC Contractor](https://passyourhvacexam.com/idaho-hvac-contractor/) · [HVAC exam FAQ](https://passyourhvacexam.com/faq/) · [Study tips](https://passyourhvacexam.com/blog/)
@@ -214,7 +214,7 @@ Yes. Rental books are returned after your exam, using the return instructions th
 - [Idaho DOPL HVAC Board (official site)](https://dopl.idaho.gov/hvac/)
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

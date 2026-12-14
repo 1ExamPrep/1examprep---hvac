@@ -1,16 +1,16 @@
 ---
 title: Maryland HVAC License Exam Prep
 url: https://passyourhvacexam.com/maryland/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your HVAC Exam
-description: Maryland HVAC license exam prep: 3 licenses and 23 packages from $79.99, with books, highlighted and tabbed sets, online courses and one-click checkout.
+description: Maryland HVAC license exam prep: 3 licenses and 26 packages from $75, with books, highlighted and tabbed sets, online courses and one-click checkout.
 ---
 
 [All states](https://passyourhvacexam.com/) /Maryland
 
 # Maryland HVAC license exam prep
 
-Maryland HVAC licenses come from the Maryland Board of Heating, Ventilation, Air-Conditioning and Refrigeration Contractors. We carry prep for 3 licenses in Maryland, HVACR Journeyman, Limited HVACR Contractor and more, with 23 packages from $79.99 to $2,515. Pick your license below to compare books, courses and complete packages.
+Maryland HVAC licenses come from the Maryland Board of Heating, Ventilation, Air-Conditioning and Refrigeration Contractors. We carry prep for 3 licenses in Maryland, HVACR Journeyman, Limited HVACR Contractor and more, with 26 packages from $75 to $2,515. Pick your license below to compare books, courses and complete packages.
 See the Maryland licenses
 LicensesCompareHow licensing worksFAQSources
 
@@ -34,7 +34,7 @@ Licenses here
 
 Packages
 
-23, from $79.99
+26, from $75
 
 [Official site](https://www.labor.maryland.gov/license/hvacr/)
 See the licenses
@@ -43,28 +43,28 @@ Not sure which license? Call [(877) 775-9400](tel:+18777759400)
 ## Key takeaways
 
 - Maryland licenses master, master restricted, limited and journeyman HVACR, with restricted licenses for air conditioning or refrigeration only.
-- 23 packages covering 3 licenses in Maryland, from $79.99 to $2,515.
+- 26 packages covering 3 licenses in Maryland, from $75 to $2,515.
 - PSI gives the Maryland HVACR exams.
 - Buy now goes straight to secure checkout; books ship free from 1 Exam Prep.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## Which Maryland HVAC licenses do we cover?
 
-3 licenses and 23 packages. Pick one to compare every package for that exam.
+3 licenses and 26 packages. Pick one to compare every package for that exam.
 
-- [**HVACR Journeyman** 7 options from $79.99](https://passyourhvacexam.com/maryland-hvacr-journeyman/)
-- [**Limited HVACR Contractor** 8 options from $79.99](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/)
-- [**Master HVACR Contractor** 8 options from $79.99](https://passyourhvacexam.com/maryland-master-hvacr-contractor/)
+- [**HVACR Journeyman** 8 options from $75](https://passyourhvacexam.com/maryland-hvacr-journeyman/)
+- [**Limited HVACR Contractor** 9 options from $75](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/)
+- [**Master HVACR Contractor** 9 options from $75](https://passyourhvacexam.com/maryland-master-hvacr-contractor/)
 
 ## How do the Maryland licenses compare?
 
 Starting price and the most complete package for each license.
 
 License | Options | From | Most complete
-[HVACR Journeyman](https://passyourhvacexam.com/maryland-hvacr-journeyman/) | 7 | $79.99 | Ultimate Exam Prep Package, $1,915
-[Limited HVACR Contractor](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/) | 8 | $79.99 | The 1 Package, $2,515
-[Master HVACR Contractor](https://passyourhvacexam.com/maryland-master-hvacr-contractor/) | 8 | $79.99 | The 1 Package, $2,515
+[HVACR Journeyman](https://passyourhvacexam.com/maryland-hvacr-journeyman/) | 8 | $75 | Ultimate Exam Prep Package, $1,915
+[Limited HVACR Contractor](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/) | 9 | $75 | The 1 Package, $2,515
+[Master HVACR Contractor](https://passyourhvacexam.com/maryland-master-hvacr-contractor/) | 9 | $75 | The 1 Package, $2,515
 
 ## How does HVAC licensing work in Maryland?
 
@@ -89,7 +89,7 @@ Many HVAC trade exams are open book, but the rule depends on the exam. Your cand
 
 ### How much does Maryland HVAC exam prep cost?
 
-Prep for the Maryland licenses here runs from $79.99 to $2,515 across 23 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
+Prep for the Maryland licenses here runs from $75 to $2,515 across 26 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
 
 ### Which Maryland license should I study for?
 
@@ -142,7 +142,7 @@ Books ship free from our fulfillment center, 1 Exam Prep, by USPS Media Mail. On
 - [MD HVACR Board (official site)](https://www.labor.maryland.gov/license/hvacr/)
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

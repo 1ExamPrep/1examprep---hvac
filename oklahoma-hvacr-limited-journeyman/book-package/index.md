@@ -1,7 +1,7 @@
 ---
 title: Oklahoma HVACR Limited Journeyman Complete Book Package
 url: https://passyourhvacexam.com/oklahoma-hvacr-limited-journeyman/book-package/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your HVAC Exam
 description: Complete Book Package for the Oklahoma HVACR Limited Journeyman exam: every reference book the exam is written to, new and unmarked. $845. One-click checkout.
 ---
@@ -27,18 +27,18 @@ $845 (was $945) Save 11% [Buy now, go to checkout](https://1examprep.com/cart/46
 - The HVACR Unlimited Contractor trade exam is open book: 90 questions in 240 minutes, with a 70 percent passing score (63 correct).
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Complete Book Package include?
 
 - Complete Book Package: every reference book the exam is written to, new and unmarked
 - Written for the HVACR Limited Journeyman exam
 - Books ship from our fulfillment center, 1 Exam Prep
-- Options from $845 to $1,195, chosen above before checkout
+- Options from $845 to $1,310, chosen above before checkout
 
-The Complete Book Package costs $845 to $1,195 with the options above and is written for the HVACR Limited Journeyman exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Complete Book Package costs $845 to $1,310 with the options above and is written for the HVACR Limited Journeyman exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
 
-**Options at checkout:** Book Package; Highlighted & Tabbed Book Package [+$350]. Pick one above and the price updates.
+**Options at checkout:** Book Package; Highlighted & Tabbed Book Package [+$350]; Highlighted & Tabbed Book Package + Flash Cards / Cram Sheet Combo [+$465]. Pick one above and the price updates.
 
 ## About this HVACR Limited Journeyman package
 
@@ -235,7 +235,7 @@ No. Working with the books throughout your preparation helps you become familiar
 
 ## Other HVACR Limited Journeyman options
 
-[**Online Practice Questions** Oklahoma HVACR Journeyman Limited Contractor Exam - Online P… $79.99](https://passyourhvacexam.com/oklahoma-hvacr-limited-journeyman/online-practice-exams/) · [**Online Exam Prep Course** Oklahoma HVACR Limited Journeyman Contractor - Online Exam P… $295](https://passyourhvacexam.com/oklahoma-hvacr-limited-journeyman/online-course/) · [**Live Virtual Training** Oklahoma HVACR Limited Journeyman Contractor Exam Prep - Liv… $595](https://passyourhvacexam.com/oklahoma-hvacr-limited-journeyman/live-training/) · [**Highlighted and Tabbed Books** Oklahoma HVACR Limited Journeyman Contractor Highlighted & T… $1,195](https://passyourhvacexam.com/oklahoma-hvacr-limited-journeyman/highlighted-tabbed/) · [**Books and Courses Rental** Oklahoma HVACR Limited Journeyman Contractor - Book Rental P… $1,420](https://passyourhvacexam.com/oklahoma-hvacr-limited-journeyman/rental-package/) · [**Ultimate Exam Prep Package** Oklahoma HVACR Limited Journeyman Contractor Ultimate Exam P… $1,845](https://passyourhvacexam.com/oklahoma-hvacr-limited-journeyman/ultimate-rental/) [Compare every HVACR Limited Journeyman package →](https://passyourhvacexam.com/oklahoma-hvacr-limited-journeyman/) [Choose a different license →](https://passyourhvacexam.com/)
+[**Flash Cards** Oklahoma HVACR Journeyman Limited Exam Study Flash Cards + C… $115](https://passyourhvacexam.com/oklahoma-hvacr-limited-journeyman/flash-cards/) · [**Online Practice Questions** Oklahoma HVACR Journeyman Limited Contractor Exam - Online P… $79.99](https://passyourhvacexam.com/oklahoma-hvacr-limited-journeyman/online-practice-exams/) · [**Online Exam Prep Course** Oklahoma HVACR Limited Journeyman Contractor - Online Exam P… $295](https://passyourhvacexam.com/oklahoma-hvacr-limited-journeyman/online-course/) · [**Live Virtual Training** Oklahoma HVACR Limited Journeyman Contractor Exam Prep - Liv… $595](https://passyourhvacexam.com/oklahoma-hvacr-limited-journeyman/live-training/) · [**Highlighted and Tabbed Books** Oklahoma HVACR Limited Journeyman Contractor Highlighted & T… $1,195](https://passyourhvacexam.com/oklahoma-hvacr-limited-journeyman/highlighted-tabbed/) · [**Books and Courses Rental** Oklahoma HVACR Limited Journeyman Contractor - Book Rental P… $1,420](https://passyourhvacexam.com/oklahoma-hvacr-limited-journeyman/rental-package/) · [**Ultimate Exam Prep Package** Oklahoma HVACR Limited Journeyman Contractor Ultimate Exam P… $1,845](https://passyourhvacexam.com/oklahoma-hvacr-limited-journeyman/ultimate-rental/) [Compare every HVACR Limited Journeyman package →](https://passyourhvacexam.com/oklahoma-hvacr-limited-journeyman/) [Choose a different license →](https://passyourhvacexam.com/)
 
 ### More Oklahoma licenses
 [All Oklahoma licenses](https://passyourhvacexam.com/oklahoma/) · [HVACR Unlimited Journeyman](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/) · [HVACR Limited Contractor](https://passyourhvacexam.com/oklahoma-hvacr-limited-contractor/) · [HVACR Unlimited Contractor](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-contractor/) · [HVAC exam FAQ](https://passyourhvacexam.com/faq/) · [Study tips](https://passyourhvacexam.com/blog/)
@@ -244,7 +244,7 @@ No. Working with the books throughout your preparation helps you become familiar
 
 ### How much is the Oklahoma HVACR Limited Journeyman Contractor Exam Book Package?
 
-$845 to $1,195 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
+$845 to $1,310 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 
@@ -271,7 +271,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [Oklahoma CIB (official site)](https://oklahoma.gov/cib.html)
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

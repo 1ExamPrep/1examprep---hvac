@@ -1,7 +1,7 @@
 ---
 title: Maryland Master HVACR Contractor Online Practice Questions
 url: https://passyourhvacexam.com/maryland-master-hvacr-contractor/online-practice-exams/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your HVAC Exam
 description: Online Practice Questions for the Maryland Master HVACR Contractor exam: online practice questions with explanations. $79.99. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $79.99 (was $120) Save 33% [Buy now, go to checkout](https://1examprep.com/cart/
 - Maryland licenses master, master restricted, limited and journeyman HVACR, with restricted licenses for air conditioning or refrigeration only.
 - Online access arrives by email after purchase. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Online Practice Questions include?
 
@@ -378,7 +378,7 @@ Pass Your HVAC Exam provides online practice questions designed to support organ
 
 ## Other Master HVACR Contractor options
 
-[**Online Exam Prep Course** Maryland Master HVAC Contractor Exam - Online Exam Prep $295](https://passyourhvacexam.com/maryland-master-hvacr-contractor/online-course/) · [**Live Virtual Training** Maryland Master HVAC Contractor Exam Prep - Live Virtual + S… $595](https://passyourhvacexam.com/maryland-master-hvacr-contractor/live-training/) · [**Complete Book Package** Maryland Master HVAC Contractor Exam Book Package $795](https://passyourhvacexam.com/maryland-master-hvacr-contractor/book-package/) · [**Highlighted and Tabbed Books** Maryland Master HVAC Contractor Highlighted & Tabbed Book Pa… $1,195](https://passyourhvacexam.com/maryland-master-hvacr-contractor/highlighted-tabbed/) · [**Books and Courses Rental** Maryland Master HVAC Contractor - Books & Courses Rental Pac… $1,490](https://passyourhvacexam.com/maryland-master-hvacr-contractor/rental-package/) · [**Ultimate Exam Prep Package** Maryland Master HVAC Contractor Ultimate Exam Prep Rental Pa… $1,915](https://passyourhvacexam.com/maryland-master-hvacr-contractor/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Maryland Master HVAC Contractor… $2,515](https://passyourhvacexam.com/maryland-master-hvacr-contractor/the-1-package/) [Compare every Master HVACR Contractor package →](https://passyourhvacexam.com/maryland-master-hvacr-contractor/) [Choose a different license →](https://passyourhvacexam.com/)
+[**Flash Cards** Maryland Master HVAC Contractor Exam Study Flash Cards + Cra… $75](https://passyourhvacexam.com/maryland-master-hvacr-contractor/flash-cards/) · [**Online Exam Prep Course** Maryland Master HVAC Contractor Exam - Online Exam Prep $295](https://passyourhvacexam.com/maryland-master-hvacr-contractor/online-course/) · [**Live Virtual Training** Maryland Master HVAC Contractor Exam Prep - Live Virtual + S… $595](https://passyourhvacexam.com/maryland-master-hvacr-contractor/live-training/) · [**Complete Book Package** Maryland Master HVAC Contractor Exam Book Package $795](https://passyourhvacexam.com/maryland-master-hvacr-contractor/book-package/) · [**Highlighted and Tabbed Books** Maryland Master HVAC Contractor Highlighted & Tabbed Book Pa… $1,195](https://passyourhvacexam.com/maryland-master-hvacr-contractor/highlighted-tabbed/) · [**Books and Courses Rental** Maryland Master HVAC Contractor - Books & Courses Rental Pac… $1,490](https://passyourhvacexam.com/maryland-master-hvacr-contractor/rental-package/) · [**Ultimate Exam Prep Package** Maryland Master HVAC Contractor Ultimate Exam Prep Rental Pa… $1,915](https://passyourhvacexam.com/maryland-master-hvacr-contractor/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Maryland Master HVAC Contractor… $2,515](https://passyourhvacexam.com/maryland-master-hvacr-contractor/the-1-package/) [Compare every Master HVACR Contractor package →](https://passyourhvacexam.com/maryland-master-hvacr-contractor/) [Choose a different license →](https://passyourhvacexam.com/)
 
 ### More Maryland licenses
 [All Maryland licenses](https://passyourhvacexam.com/maryland/) · [HVACR Journeyman](https://passyourhvacexam.com/maryland-hvacr-journeyman/) · [Limited HVACR Contractor](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/) · [HVAC exam FAQ](https://passyourhvacexam.com/faq/) · [Study tips](https://passyourhvacexam.com/blog/)
@@ -414,7 +414,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [MD HVACR Board (official site)](https://www.labor.maryland.gov/license/hvacr/)
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

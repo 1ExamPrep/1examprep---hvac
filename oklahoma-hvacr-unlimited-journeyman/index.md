@@ -1,16 +1,16 @@
 ---
 title: Oklahoma HVACR Unlimited Journeyman Exam Prep
 url: https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your HVAC Exam
-description: HVACR Unlimited Journeyman exam prep for Oklahoma: 7 options from $79.99 to $1,845, including books and courses rental, complete book package, highlighted.
+description: HVACR Unlimited Journeyman exam prep for Oklahoma: 8 options from $79.99 to $1,845, including books and courses rental, complete book package, flash cards.
 ---
 
 [All states](https://passyourhvacexam.com/) /[Oklahoma](https://passyourhvacexam.com/oklahoma/) /HVACR Unlimited Journeyman
 
 # Oklahoma HVACR Unlimited Journeyman exam prep
 
-The Oklahoma HVACR Unlimited Journeyman license comes from the Oklahoma Construction Industries Board (CIB). Here are 7 packages, from $79.99 to $1,845, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
+The Oklahoma HVACR Unlimited Journeyman license comes from the Oklahoma Construction Industries Board (CIB). Here are 8 packages, from $79.99 to $1,845, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
 See the packages
 PackagesCompareHow the exam worksFAQSources
 
@@ -22,7 +22,7 @@ $79.99 to $1,845
 
 Options
 
-7
+8
 
 Licensed by
 
@@ -36,16 +36,24 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
-- 7 options for the HVACR Unlimited Journeyman exam, from $79.99 to $1,845.
+- 8 options for the HVACR Unlimited Journeyman exam, from $79.99 to $1,845.
 - The HVACR Unlimited Contractor trade exam is open book: 90 questions in 240 minutes, with a 70 percent passing score (63 correct).
 - From December 15, 2026 the affected HVACR exams use the 2024 International Mechanical Code and International Fuel Gas Code only.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
-## 7 HVACR Unlimited Journeyman packages
+## 8 HVACR Unlimited Journeyman packages
 
 Buy now adds the item to your cart and opens secure checkout at 1 Exam Prep. Details shows the full description first.
+
+Flash Cards
+[Oklahoma HVACR Journeyman Unlimited Exam Study Flash Cards + Cram Sheet Combo](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/flash-cards/)
+
+Study flash cards for quick review.
+
+$115 (was $160) Save 28%
+[Buy now](https://1examprep.com/cart/51442125832249:1?attributes%5BSite%5D=passyourhvacexam.com&ref=passyourhvacexam.com) · [Details](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/flash-cards/)
 
 Online Practice Questions
 [Oklahoma HVACR Journeyman Unlimited Contractor Exam - Online Practice Questions](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/online-practice-exams/)
@@ -76,7 +84,7 @@ Complete Book Package
 
 Every reference book the exam is written to, new and unmarked.
 
-$845 (was $945) Save 11%  to $1,195
+$845 (was $945) Save 11%  to $1,310
 [Buy now](https://1examprep.com/cart/46304206553145:1?attributes%5BSite%5D=passyourhvacexam.com&ref=passyourhvacexam.com) · [Details](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/book-package/)
 
 Highlighted and Tabbed Books
@@ -84,7 +92,7 @@ Highlighted and Tabbed Books
 
 The reference books already highlighted and tabbed.
 
-$1,195 (was $1,395) Save 14%  to $1,490
+$1,195 (was $1,395) Save 14%  to $1,605
 [Buy now](https://1examprep.com/cart/46304190726201:1?attributes%5BSite%5D=passyourhvacexam.com&ref=passyourhvacexam.com) · [Details](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/highlighted-tabbed/)
 
 Books and Courses Rental
@@ -108,6 +116,7 @@ $1,845 (was $2,445) Save 25%
 Prices are the starting price for each option; some offer add-ons at checkout.
 
 Option | What you get | Price
+[Flash Cards](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/flash-cards/) | study flash cards for quick review | $115
 [Online Practice Questions](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/online-practice-exams/) | online practice questions with explanations | $79.99
 [Online Exam Prep Course](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/online-course/) | a self-study online course built around the exam | $295
 [Live Virtual Training](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/live-training/) | live virtual classes with an instructor plus the self-study course | $595
@@ -132,7 +141,7 @@ The Online Practice Questions at $79.99 is the lightest way into the HVACR Unlim
 
 ### How much does HVACR Unlimited Journeyman exam prep cost?
 
-HVACR Unlimited Journeyman exam prep runs from $79.99 to $1,845 across 7 options: Online Practice Questions $79.99; Online Exam Prep Course $295; Live Virtual Training $595; Complete Book Package $845; Highlighted and Tabbed Books $1,195; Books and Courses Rental $1,420; and 1 more.
+HVACR Unlimited Journeyman exam prep runs from $79.99 to $1,845 across 8 options: Flash Cards $115; Online Practice Questions $79.99; Online Exam Prep Course $295; Live Virtual Training $595; Complete Book Package $845; Highlighted and Tabbed Books $1,195; and 2 more.
 
 ### Is the HVACR Unlimited Journeyman exam open book?
 
@@ -190,7 +199,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [Oklahoma CIB (official site)](https://oklahoma.gov/cib.html)
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

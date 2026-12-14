@@ -1,16 +1,16 @@
 ---
 title: Delaware Master HVACR Restricted: Refrigeration Exam Prep
 url: https://passyourhvacexam.com/delaware-master-hvacr-restricted-refrigeration/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your HVAC Exam
-description: Master HVACR Restricted: Refrigeration exam prep for Delaware: 8 options from $79.99 to $2,515, including books and courses rental, complete book package.
+description: Master HVACR Restricted: Refrigeration exam prep for Delaware: 9 options from $79.99 to $2,515, including books and courses rental, complete book package.
 ---
 
 [All states](https://passyourhvacexam.com/) /[Delaware](https://passyourhvacexam.com/delaware/) /Master HVACR Restricted: Refrigeration
 
 # Delaware Master HVACR Restricted: Refrigeration exam prep
 
-The Delaware Master HVACR Restricted: Refrigeration license comes from the Delaware Board of Plumbing, Heating, Ventilation, Air Conditioning and Refrigeration Examiners. Here are 8 packages, from $79.99 to $2,515, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
+The Delaware Master HVACR Restricted: Refrigeration license comes from the Delaware Board of Plumbing, Heating, Ventilation, Air Conditioning and Refrigeration Examiners. Here are 9 packages, from $79.99 to $2,515, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
 See the packages
 PackagesCompareHow the exam worksFAQSources
 
@@ -22,7 +22,7 @@ $79.99 to $2,515
 
 Options
 
-8
+9
 
 Licensed by
 
@@ -36,16 +36,24 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
-- 8 options for the Master HVACR Restricted: Refrigeration exam, from $79.99 to $2,515.
+- 9 options for the Master HVACR Restricted: Refrigeration exam, from $79.99 to $2,515.
 - Delaware issues a Master HVACR license plus restricted master licenses for air conditioning, refrigeration, forced air, hydronic heating and gas piping.
 - A restricted license covers a narrower scope of work than the full Master HVACR license, with its own exam.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
-## 8 Master HVACR Restricted: Refrigeration packages
+## 9 Master HVACR Restricted: Refrigeration packages
 
 Buy now adds the item to your cart and opens secure checkout at 1 Exam Prep. Details shows the full description first.
+
+Flash Cards
+[Delaware Master HVACR Restricted Refrigeration Contractor Exam Study Flash Cards + Cram Sheet Combo](https://passyourhvacexam.com/delaware-master-hvacr-restricted-refrigeration/flash-cards/)
+
+Study flash cards for quick review.
+
+$95 (was $145) Save 34%
+[Buy now](https://1examprep.com/cart/51442121801785:1?attributes%5BSite%5D=passyourhvacexam.com&ref=passyourhvacexam.com) · [Details](https://passyourhvacexam.com/delaware-master-hvacr-restricted-refrigeration/flash-cards/)
 
 Online Practice Questions
 [Delaware Master HVACR Restricted Refrigeration Contractor Exam - Online Practice Questions](https://passyourhvacexam.com/delaware-master-hvacr-restricted-refrigeration/online-practice-exams/)
@@ -76,7 +84,7 @@ Complete Book Package
 
 Every reference book the exam is written to, new and unmarked.
 
-$495 (was $595) Save 17%  to $795
+$495 (was $595) Save 17%  to $890
 [Buy now](https://1examprep.com/cart/46241218953273:1?attributes%5BSite%5D=passyourhvacexam.com&ref=passyourhvacexam.com) · [Details](https://passyourhvacexam.com/delaware-master-hvacr-restricted-refrigeration/book-package/)
 
 Highlighted and Tabbed Books
@@ -84,7 +92,7 @@ Highlighted and Tabbed Books
 
 The reference books already highlighted and tabbed.
 
-$795 (was $995) Save 20%  to $1,090
+$795 (was $995) Save 20%  to $1,185
 [Buy now](https://1examprep.com/cart/46241216692281:1?attributes%5BSite%5D=passyourhvacexam.com&ref=passyourhvacexam.com) · [Details](https://passyourhvacexam.com/delaware-master-hvacr-restricted-refrigeration/highlighted-tabbed/)
 
 Books and Courses Rental
@@ -116,6 +124,7 @@ $2,515 (was $3,815) Save 34%
 Prices are the starting price for each option; some offer add-ons at checkout.
 
 Option | What you get | Price
+[Flash Cards](https://passyourhvacexam.com/delaware-master-hvacr-restricted-refrigeration/flash-cards/) | study flash cards for quick review | $95
 [Online Practice Questions](https://passyourhvacexam.com/delaware-master-hvacr-restricted-refrigeration/online-practice-exams/) | online practice questions with explanations | $79.99
 [Online Exam Prep Course](https://passyourhvacexam.com/delaware-master-hvacr-restricted-refrigeration/online-course/) | a self-study online course built around the exam | $295
 [Live Virtual Training](https://passyourhvacexam.com/delaware-master-hvacr-restricted-refrigeration/live-training/) | live virtual classes with an instructor plus the self-study course | $495
@@ -140,7 +149,7 @@ The Online Practice Questions at $79.99 is the lightest way into the Master HVAC
 
 ### How much does Master HVACR Restricted: Refrigeration exam prep cost?
 
-Master HVACR Restricted: Refrigeration exam prep runs from $79.99 to $2,515 across 8 options: Online Practice Questions $79.99; Online Exam Prep Course $295; Live Virtual Training $495; Complete Book Package $495; Highlighted and Tabbed Books $795; Books and Courses Rental $1,090; and 2 more.
+Master HVACR Restricted: Refrigeration exam prep runs from $79.99 to $2,515 across 9 options: Flash Cards $95; Online Practice Questions $79.99; Online Exam Prep Course $295; Live Virtual Training $495; Complete Book Package $495; Highlighted and Tabbed Books $795; and 3 more.
 
 ### Is the Master HVACR Restricted: Refrigeration exam open book?
 
@@ -200,7 +209,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [DE PHVACR Board (official site)](https://dpr.delaware.gov/boards/plumbers/)
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

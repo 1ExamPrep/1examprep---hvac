@@ -1,6 +1,6 @@
 # Pass Your HVAC Exam
 
-> Exam prep for 49 HVAC, refrigeration and heating licenses in 35 states and Washington DC, grouped by state, plus HVAC reference books. 267 products: online courses, reference book packages, highlighted books, rentals, combos and The 1 Package. Buy buttons go straight to checkout; orders are fulfilled by 1 Exam Prep. Phone (877) 775-9400, email sales@1examprep.com.
+> Exam prep for 49 HVAC, refrigeration and heating licenses in 35 states and Washington DC, grouped by state, plus HVAC reference books. 279 products: online courses, reference book packages, highlighted books, rentals, combos and The 1 Package. Buy buttons go straight to checkout; orders are fulfilled by 1 Exam Prep. Phone (877) 775-9400, email sales@1examprep.com.
 
 ## How the site is organised
 
@@ -22,10 +22,10 @@
 
 - [Delaware state page](https://passyourhvacexam.com/delaware/index.md): the Delaware Board of Plumbing, Heating, Ventilation, Air Conditioning and Refrigeration Examiners
 - [Master HVACR Restricted: Gas Piping](https://passyourhvacexam.com/delaware-master-hvacr-restricted-gas-piping/index.md): 8 options from $79.99
-- [Master HVACR Restricted: Air Conditioning](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/index.md): 8 options from $79.99
-- [Master HVACR Restricted: Forced Air, Ventilation and Gas Piping](https://passyourhvacexam.com/delaware-master-hvacr-restricted-forced-air/index.md): 8 options from $79.99
+- [Master HVACR Restricted: Air Conditioning](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/index.md): 9 options from $75
+- [Master HVACR Restricted: Forced Air, Ventilation and Gas Piping](https://passyourhvacexam.com/delaware-master-hvacr-restricted-forced-air/index.md): 9 options from $79.99
 - [Master HVACR Restricted: Hydronic Heating and Gas Piping](https://passyourhvacexam.com/delaware-master-hvacr-restricted-hydronic/index.md): 8 options from $79.99
-- [Master HVACR Restricted: Refrigeration](https://passyourhvacexam.com/delaware-master-hvacr-restricted-refrigeration/index.md): 8 options from $79.99
+- [Master HVACR Restricted: Refrigeration](https://passyourhvacexam.com/delaware-master-hvacr-restricted-refrigeration/index.md): 9 options from $79.99
 - [Master HVACR Contractor](https://passyourhvacexam.com/delaware-master-hvacr/index.md): 8 options from $79.99
 
 ## Florida
@@ -36,9 +36,9 @@
 ## Idaho
 
 - [Idaho state page](https://passyourhvacexam.com/idaho/index.md): the Idaho HVAC Board in the Division of Occupational and Professional Licenses (DOPL)
-- [HVAC Specialty Journeyman](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/index.md): 7 options from $79.99
-- [HVAC Journeyman](https://passyourhvacexam.com/idaho-hvac-journeyman/index.md): 7 options from $79.99
-- [HVAC Contractor](https://passyourhvacexam.com/idaho-hvac-contractor/index.md): 6 options from $95
+- [HVAC Specialty Journeyman](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/index.md): 8 options from $65
+- [HVAC Journeyman](https://passyourhvacexam.com/idaho-hvac-journeyman/index.md): 8 options from $79.99
+- [HVAC Contractor](https://passyourhvacexam.com/idaho-hvac-contractor/index.md): 7 options from $65
 
 ## Iowa
 
@@ -57,9 +57,9 @@
 ## Maryland
 
 - [Maryland state page](https://passyourhvacexam.com/maryland/index.md): the Maryland Board of Heating, Ventilation, Air-Conditioning and Refrigeration Contractors
-- [HVACR Journeyman](https://passyourhvacexam.com/maryland-hvacr-journeyman/index.md): 7 options from $79.99
-- [Limited HVACR Contractor](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/index.md): 8 options from $79.99
-- [Master HVACR Contractor](https://passyourhvacexam.com/maryland-master-hvacr-contractor/index.md): 8 options from $79.99
+- [HVACR Journeyman](https://passyourhvacexam.com/maryland-hvacr-journeyman/index.md): 8 options from $75
+- [Limited HVACR Contractor](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/index.md): 9 options from $75
+- [Master HVACR Contractor](https://passyourhvacexam.com/maryland-master-hvacr-contractor/index.md): 9 options from $75
 
 ## Mississippi
 
@@ -86,8 +86,8 @@
 ## Oklahoma
 
 - [Oklahoma state page](https://passyourhvacexam.com/oklahoma/index.md): the Oklahoma Construction Industries Board (CIB)
-- [HVACR Limited Journeyman](https://passyourhvacexam.com/oklahoma-hvacr-limited-journeyman/index.md): 7 options from $79.99
-- [HVACR Unlimited Journeyman](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/index.md): 7 options from $79.99
+- [HVACR Limited Journeyman](https://passyourhvacexam.com/oklahoma-hvacr-limited-journeyman/index.md): 8 options from $79.99
+- [HVACR Unlimited Journeyman](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/index.md): 8 options from $79.99
 - [HVACR Limited Contractor](https://passyourhvacexam.com/oklahoma-hvacr-limited-contractor/index.md): 9 options from $79.99
 - [HVACR Unlimited Contractor](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-contractor/index.md): 9 options from $64.99
 
@@ -131,7 +131,7 @@
 ## Wyoming
 
 - [Wyoming state page](https://passyourhvacexam.com/wyoming/index.md): the city where you work
-- [Limited HVAC Technician (ICC 600)](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/index.md): 7 options from $79.99
+- [Limited HVAC Technician (ICC 600)](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/index.md): 8 options from $79.99
 
 ## HVAC reference books
 

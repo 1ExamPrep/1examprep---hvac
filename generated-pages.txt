@@ -72,6 +72,7 @@ delaware-master-hvacr-restricted-gas-piping/rental-package
 delaware-master-hvacr-restricted-gas-piping/ultimate-rental
 delaware-master-hvacr-restricted-gas-piping/the-1-package
 delaware-master-hvacr-restricted-air-conditioning
+delaware-master-hvacr-restricted-air-conditioning/flash-cards
 delaware-master-hvacr-restricted-air-conditioning/online-practice-exams
 delaware-master-hvacr-restricted-air-conditioning/online-course
 delaware-master-hvacr-restricted-air-conditioning/live-training
@@ -81,6 +82,7 @@ delaware-master-hvacr-restricted-air-conditioning/rental-package
 delaware-master-hvacr-restricted-air-conditioning/ultimate-rental
 delaware-master-hvacr-restricted-air-conditioning/the-1-package
 delaware-master-hvacr-restricted-forced-air
+delaware-master-hvacr-restricted-forced-air/flash-cards
 delaware-master-hvacr-restricted-forced-air/online-practice-exams
 delaware-master-hvacr-restricted-forced-air/online-course
 delaware-master-hvacr-restricted-forced-air/live-training
@@ -99,6 +101,7 @@ delaware-master-hvacr-restricted-hydronic/rental-package
 delaware-master-hvacr-restricted-hydronic/ultimate-rental
 delaware-master-hvacr-restricted-hydronic/the-1-package
 delaware-master-hvacr-restricted-refrigeration
+delaware-master-hvacr-restricted-refrigeration/flash-cards
 delaware-master-hvacr-restricted-refrigeration/online-practice-exams
 delaware-master-hvacr-restricted-refrigeration/online-course
 delaware-master-hvacr-restricted-refrigeration/live-training
@@ -131,6 +134,7 @@ florida-air-a-air-b-contractor/rental-package-air-a
 florida-air-a-air-b-contractor/ultimate-rental
 florida-air-a-air-b-contractor/the-1-package-air-a
 idaho-hvac-specialty-journeyman
+idaho-hvac-specialty-journeyman/flash-cards
 idaho-hvac-specialty-journeyman/online-practice-exams
 idaho-hvac-specialty-journeyman/online-course
 idaho-hvac-specialty-journeyman/live-training
@@ -139,6 +143,7 @@ idaho-hvac-specialty-journeyman/highlighted-tabbed
 idaho-hvac-specialty-journeyman/rental-package
 idaho-hvac-specialty-journeyman/ultimate-rental
 idaho-hvac-journeyman
+idaho-hvac-journeyman/flash-cards
 idaho-hvac-journeyman/online-practice-exams
 idaho-hvac-journeyman/online-course
 idaho-hvac-journeyman/live-training
@@ -147,6 +152,7 @@ idaho-hvac-journeyman/highlighted-tabbed
 idaho-hvac-journeyman/rental-package
 idaho-hvac-journeyman/ultimate-rental
 idaho-hvac-contractor
+idaho-hvac-contractor/flash-cards
 idaho-hvac-contractor/online-course
 idaho-hvac-contractor/book-package
 idaho-hvac-contractor/highlighted-tabbed
@@ -183,6 +189,7 @@ kentucky-journeyman-hvac/ultimate-rental
 kentucky-master-hvac-contractor
 kentucky-master-hvac-contractor/book-package
 maryland-hvacr-journeyman
+maryland-hvacr-journeyman/flash-cards
 maryland-hvacr-journeyman/online-practice-exams
 maryland-hvacr-journeyman/online-course
 maryland-hvacr-journeyman/live-training
@@ -191,6 +198,7 @@ maryland-hvacr-journeyman/highlighted-tabbed
 maryland-hvacr-journeyman/rental-package
 maryland-hvacr-journeyman/ultimate-rental
 maryland-limited-hvacr-contractor
+maryland-limited-hvacr-contractor/flash-cards
 maryland-limited-hvacr-contractor/online-practice-exams
 maryland-limited-hvacr-contractor/online-course
 maryland-limited-hvacr-contractor/live-training
@@ -200,6 +208,7 @@ maryland-limited-hvacr-contractor/rental-package
 maryland-limited-hvacr-contractor/ultimate-rental
 maryland-limited-hvacr-contractor/the-1-package
 maryland-master-hvacr-contractor
+maryland-master-hvacr-contractor/flash-cards
 maryland-master-hvacr-contractor/online-practice-exams
 maryland-master-hvacr-contractor/online-course
 maryland-master-hvacr-contractor/live-training
@@ -229,6 +238,7 @@ new-jersey-hvacr-business-and-law/online-course
 ohio-hvac-contractor
 ohio-hvac-contractor/online-course
 oklahoma-hvacr-limited-journeyman
+oklahoma-hvacr-limited-journeyman/flash-cards
 oklahoma-hvacr-limited-journeyman/online-practice-exams
 oklahoma-hvacr-limited-journeyman/online-course
 oklahoma-hvacr-limited-journeyman/live-training
@@ -237,6 +247,7 @@ oklahoma-hvacr-limited-journeyman/highlighted-tabbed
 oklahoma-hvacr-limited-journeyman/rental-package
 oklahoma-hvacr-limited-journeyman/ultimate-rental
 oklahoma-hvacr-unlimited-journeyman
+oklahoma-hvacr-unlimited-journeyman/flash-cards
 oklahoma-hvacr-unlimited-journeyman/online-practice-exams
 oklahoma-hvacr-unlimited-journeyman/online-course
 oklahoma-hvacr-unlimited-journeyman/live-training
@@ -321,6 +332,7 @@ west-virginia-hvac-contractor/book-package
 west-virginia-hvac-contractor/highlighted-tabbed
 west-virginia-hvac-contractor/rental-package
 wyoming-limited-hvac-technician-icc-600
+wyoming-limited-hvac-technician-icc-600/flash-cards
 wyoming-limited-hvac-technician-icc-600/online-practice-exams
 wyoming-limited-hvac-technician-icc-600/online-course
 wyoming-limited-hvac-technician-icc-600/live-training

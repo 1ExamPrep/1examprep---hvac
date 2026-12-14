@@ -1,7 +1,7 @@
 ---
 title: Idaho HVAC Journeyman Online Exam Prep Course
 url: https://passyourhvacexam.com/idaho-hvac-journeyman/online-course/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your HVAC Exam
 description: Online Exam Prep Course for the Idaho HVAC Journeyman exam: a self-study online course built around the exam. $295. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $295 (was $395) Save 25% [Buy now, go to checkout](https://1examprep.com/cart/46
 - The Idaho HVAC Board licenses apprentices, journeymen, specialty journeymen and contractors.
 - Online access arrives by email after purchase. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Online Exam Prep Course include?
 
@@ -189,7 +189,7 @@ This product is an **online exam prep** program. The approved references for the
 
 ## Other HVAC Journeyman options
 
-[**Online Practice Questions** Idaho HVAC Journeyman Exam - Online Practice Questions $79.99](https://passyourhvacexam.com/idaho-hvac-journeyman/online-practice-exams/) · [**Live Virtual Training** Idaho HVAC Journeyman Exam Prep - Live Virtual + Self Study … $495](https://passyourhvacexam.com/idaho-hvac-journeyman/live-training/) · [**Complete Book Package** Idaho HVAC Journeyman Exam Book Package $295](https://passyourhvacexam.com/idaho-hvac-journeyman/book-package/) · [**Highlighted and Tabbed Books** Idaho HVAC Journeyman Highlighted & Tabbed Book Package $495](https://passyourhvacexam.com/idaho-hvac-journeyman/highlighted-tabbed/) · [**Books and Courses Rental** Idaho HVAC Journeyman - Books & Courses Rental Package $790](https://passyourhvacexam.com/idaho-hvac-journeyman/rental-package/) · [**Ultimate Exam Prep Package** Idaho HVAC Journeyman Ultimate Exam Prep Rental $1,215](https://passyourhvacexam.com/idaho-hvac-journeyman/ultimate-rental/) [Compare every HVAC Journeyman package →](https://passyourhvacexam.com/idaho-hvac-journeyman/) [Choose a different license →](https://passyourhvacexam.com/)
+[**Flash Cards** Idaho HVAC Journeyman Exam Study Flash Cards + Cram Sheet Co… $85](https://passyourhvacexam.com/idaho-hvac-journeyman/flash-cards/) · [**Online Practice Questions** Idaho HVAC Journeyman Exam - Online Practice Questions $79.99](https://passyourhvacexam.com/idaho-hvac-journeyman/online-practice-exams/) · [**Live Virtual Training** Idaho HVAC Journeyman Exam Prep - Live Virtual + Self Study … $495](https://passyourhvacexam.com/idaho-hvac-journeyman/live-training/) · [**Complete Book Package** Idaho HVAC Journeyman Exam Book Package $295](https://passyourhvacexam.com/idaho-hvac-journeyman/book-package/) · [**Highlighted and Tabbed Books** Idaho HVAC Journeyman Highlighted & Tabbed Book Package $495](https://passyourhvacexam.com/idaho-hvac-journeyman/highlighted-tabbed/) · [**Books and Courses Rental** Idaho HVAC Journeyman - Books & Courses Rental Package $790](https://passyourhvacexam.com/idaho-hvac-journeyman/rental-package/) · [**Ultimate Exam Prep Package** Idaho HVAC Journeyman Ultimate Exam Prep Rental $1,215](https://passyourhvacexam.com/idaho-hvac-journeyman/ultimate-rental/) [Compare every HVAC Journeyman package →](https://passyourhvacexam.com/idaho-hvac-journeyman/) [Choose a different license →](https://passyourhvacexam.com/)
 
 ### More Idaho licenses
 [All Idaho licenses](https://passyourhvacexam.com/idaho/) · [HVAC Specialty Journeyman](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/) · [HVAC Contractor](https://passyourhvacexam.com/idaho-hvac-contractor/) · [HVAC exam FAQ](https://passyourhvacexam.com/faq/) · [Study tips](https://passyourhvacexam.com/blog/)
@@ -225,7 +225,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [Idaho DOPL HVAC Board (official site)](https://dopl.idaho.gov/hvac/)
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

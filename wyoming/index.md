@@ -1,16 +1,16 @@
 ---
 title: Wyoming HVAC License Exam Prep
 url: https://passyourhvacexam.com/wyoming/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your HVAC Exam
-description: Wyoming HVAC license exam prep: 1 license and 7 packages from $79.99, with books, highlighted and tabbed sets, online courses and one-click checkout.
+description: Wyoming HVAC license exam prep: 1 license and 8 packages from $79.99, with books, highlighted and tabbed sets, online courses and one-click checkout.
 ---
 
 [All states](https://passyourhvacexam.com/) /Wyoming
 
 # Wyoming HVAC license exam prep
 
-Wyoming HVAC licenses come from the city where you work. We carry prep for 1 license in Wyoming, Limited HVAC Technician (ICC 600), with 7 packages from $79.99 to $1,145. Pick your license below to compare books, courses and complete packages.
+Wyoming HVAC licenses come from the city where you work. We carry prep for 1 license in Wyoming, Limited HVAC Technician (ICC 600), with 8 packages from $79.99 to $1,145. Pick your license below to compare books, courses and complete packages.
 See the Wyoming licenses
 LicensesCompareHow licensing worksFAQSources
 
@@ -34,31 +34,31 @@ Licenses here
 
 Packages
 
-7, from $79.99
+8, from $79.99
 See the licenses
 Not sure which license? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
 - Wyoming has no statewide HVAC license; cities that license HVAC technicians use ICC exams such as the 600 Limited HVAC Technician.
-- 7 packages covering 1 license in Wyoming, from $79.99 to $1,145.
+- 8 packages covering 1 license in Wyoming, from $79.99 to $1,145.
 - Check with your city for the exam it uses before you order.
 - Buy now goes straight to secure checkout; books ship free from 1 Exam Prep.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## Which Wyoming HVAC licenses do we cover?
 
-1 license and 7 packages. Pick one to compare every package for that exam.
+1 license and 8 packages. Pick one to compare every package for that exam.
 
-- [**Limited HVAC Technician (ICC 600)** 7 options from $79.99](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/)
+- [**Limited HVAC Technician (ICC 600)** 8 options from $79.99](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/)
 
 ## How do the Wyoming licenses compare?
 
 Starting price and the most complete package for each license.
 
 License | Options | From | Most complete
-[Limited HVAC Technician (ICC 600)](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/) | 7 | $79.99 | Ultimate Exam Prep Package, $1,145
+[Limited HVAC Technician (ICC 600)](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/) | 8 | $79.99 | Ultimate Exam Prep Package, $1,145
 
 ## How does HVAC licensing work in Wyoming?
 
@@ -83,7 +83,7 @@ Many HVAC trade exams are open book, but the rule depends on the exam. Your cand
 
 ### How much does Wyoming HVAC exam prep cost?
 
-Prep for the Wyoming licenses here runs from $79.99 to $1,145 across 7 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
+Prep for the Wyoming licenses here runs from $79.99 to $1,145 across 8 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
 
 ### Which Wyoming license should I study for?
 
@@ -133,7 +133,7 @@ Books ship free from our fulfillment center, 1 Exam Prep, by USPS Media Mail. On
 
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

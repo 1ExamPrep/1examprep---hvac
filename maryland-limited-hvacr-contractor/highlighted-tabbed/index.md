@@ -1,7 +1,7 @@
 ---
 title: MD Limited HVACR Contractor Highlighted and Tabbed Books
 url: https://passyourhvacexam.com/maryland-limited-hvacr-contractor/highlighted-tabbed/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your HVAC Exam
 description: Highlighted and Tabbed Books for the Maryland Limited HVACR Contractor exam: the reference books already highlighted and tabbed. $1,195. One-click checkout.
 ---
@@ -27,18 +27,18 @@ $1,195 (was $1,395) Save 14% [Buy now, go to checkout](https://1examprep.com/car
 - Maryland licenses master, master restricted, limited and journeyman HVACR, with restricted licenses for air conditioning or refrigeration only.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Highlighted and Tabbed Books include?
 
 - Highlighted and Tabbed Books: the reference books already highlighted and tabbed
 - Written for the Limited HVACR Contractor exam
 - Books ship from our fulfillment center, 1 Exam Prep
-- Options from $1,195 to $1,490, chosen above before checkout
+- Options from $1,195 to $1,565, chosen above before checkout
 
-The Highlighted and Tabbed Books costs $1,195 to $1,490 with the options above and is written for the Limited HVACR Contractor exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Highlighted and Tabbed Books costs $1,195 to $1,565 with the options above and is written for the Limited HVACR Contractor exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
 
-**Options at checkout:** Highlighted & Tabbed Book Package; Highlighted & Tabbed Book Package + Online Courses [+$295]. Pick one above and the price updates.
+**Options at checkout:** Highlighted & Tabbed Book Package; Highlighted & Tabbed Book Package + Online Courses [+$295]; Highlighted & Tabbed Book Package + Online Courses + Flash Cards / Cram Sheet Combo [+$370]. Pick one above and the price updates.
 
 ## About this Limited HVACR Contractor package
 
@@ -182,7 +182,7 @@ Speed improves through practice. Use index-first lookups, timed drills, consiste
 
 ## Other Limited HVACR Contractor options
 
-[**Online Practice Questions** Maryland Limited HVACR Contractor (PSI) - Online Practice Qu… $79.99](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/online-practice-exams/) · [**Online Exam Prep Course** Maryland Limited HVACR Contractor Exam - Online Exam Prep $295](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/online-course/) · [**Live Virtual Training** Maryland Limited HVACR Contractor Exam Prep - Live Virtual +… $595](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/live-training/) · [**Complete Book Package** Maryland Limited HVACR Contractor Exam Book Package $795](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/book-package/) · [**Books and Courses Rental** Maryland Limited HVACR Contractor - Books & Courses Rental P… $1,490](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/rental-package/) · [**Ultimate Exam Prep Package** Maryland Limited HVACR Contractor Ultimate Exam Prep Rental … $1,915](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Maryland Limited HVACR Contract… $2,515](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/the-1-package/) [Compare every Limited HVACR Contractor package →](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/) [Choose a different license →](https://passyourhvacexam.com/)
+[**Flash Cards** Maryland Limited HVACR Contractor Exam Study Flash Cards + C… $75](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/flash-cards/) · [**Online Practice Questions** Maryland Limited HVACR Contractor (PSI) - Online Practice Qu… $79.99](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/online-practice-exams/) · [**Online Exam Prep Course** Maryland Limited HVACR Contractor Exam - Online Exam Prep $295](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/online-course/) · [**Live Virtual Training** Maryland Limited HVACR Contractor Exam Prep - Live Virtual +… $595](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/live-training/) · [**Complete Book Package** Maryland Limited HVACR Contractor Exam Book Package $795](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/book-package/) · [**Books and Courses Rental** Maryland Limited HVACR Contractor - Books & Courses Rental P… $1,490](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/rental-package/) · [**Ultimate Exam Prep Package** Maryland Limited HVACR Contractor Ultimate Exam Prep Rental … $1,915](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Maryland Limited HVACR Contract… $2,515](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/the-1-package/) [Compare every Limited HVACR Contractor package →](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/) [Choose a different license →](https://passyourhvacexam.com/)
 
 ### More Maryland licenses
 [All Maryland licenses](https://passyourhvacexam.com/maryland/) · [HVACR Journeyman](https://passyourhvacexam.com/maryland-hvacr-journeyman/) · [Master HVACR Contractor](https://passyourhvacexam.com/maryland-master-hvacr-contractor/) · [HVAC exam FAQ](https://passyourhvacexam.com/faq/) · [Study tips](https://passyourhvacexam.com/blog/)
@@ -191,7 +191,7 @@ Speed improves through practice. Use index-first lookups, timed drills, consiste
 
 ### How much is the Maryland Limited HVACR Contractor Highlighted & Tabbed Book Package?
 
-$1,195 to $1,490 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
+$1,195 to $1,565 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 
@@ -218,7 +218,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [MD HVACR Board (official site)](https://www.labor.maryland.gov/license/hvacr/)
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

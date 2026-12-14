@@ -1,7 +1,7 @@
 ---
 title: Wyoming Limited HVAC Technician Online Practice Questions
 url: https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/online-practice-exams/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your HVAC Exam
 description: Online Practice Questions for the Wyoming Limited HVAC Technician (ICC 600) exam: online practice questions with explanations. $79.99. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $79.99 (was $120) Save 33% [Buy now, go to checkout](https://1examprep.com/cart/
 - Wyoming has no statewide HVAC license; cities that license HVAC technicians use ICC exams such as the 600 Limited HVAC Technician.
 - Online access arrives by email after purchase. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Online Practice Questions include?
 
@@ -396,7 +396,7 @@ Pass Your HVAC Exam provides online practice questions focused on HVAC electrica
 
 ## Other Limited HVAC Technician (ICC 600) options
 
-[**Online Exam Prep Course** Wyoming Limited HVAC Technician (ICC - 600_WY) - Online Exam… $295](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/online-course/) · [**Live Virtual Training** Wyoming Limited HVAC Technician (ICC - 600_WY) Exam Prep - L… $495](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/live-training/) · [**Complete Book Package** Wyoming Limited HVAC Technician (ICC - 600_WY) Exam Book Pac… $225](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/book-package/) · [**Highlighted and Tabbed Books** Wyoming Limited HVAC Technician (ICC - 600_WY) Highlighted &… $425](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/highlighted-tabbed/) · [**Books and Courses Rental** Wyoming Limited HVAC Technician (ICC - 600_WY) - Books & Cou… $720](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/rental-package/) · [**Ultimate Exam Prep Package** Wyoming Limited HVAC Technician (ICC - 600_WY) Ultimate Exam… $1,145](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/ultimate-rental/) [Compare every Limited HVAC Technician (ICC 600) package →](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/) [Choose a different license →](https://passyourhvacexam.com/)
+[**Flash Cards** Wyoming Limited HVAC Technician (ICC - 600_WY) Exam Study Fl… $85](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/flash-cards/) · [**Online Exam Prep Course** Wyoming Limited HVAC Technician (ICC - 600_WY) - Online Exam… $295](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/online-course/) · [**Live Virtual Training** Wyoming Limited HVAC Technician (ICC - 600_WY) Exam Prep - L… $495](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/live-training/) · [**Complete Book Package** Wyoming Limited HVAC Technician (ICC - 600_WY) Exam Book Pac… $225](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/book-package/) · [**Highlighted and Tabbed Books** Wyoming Limited HVAC Technician (ICC - 600_WY) Highlighted &… $425](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/highlighted-tabbed/) · [**Books and Courses Rental** Wyoming Limited HVAC Technician (ICC - 600_WY) - Books & Cou… $720](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/rental-package/) · [**Ultimate Exam Prep Package** Wyoming Limited HVAC Technician (ICC - 600_WY) Ultimate Exam… $1,145](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/ultimate-rental/) [Compare every Limited HVAC Technician (ICC 600) package →](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/) [Choose a different license →](https://passyourhvacexam.com/)
 
 ### More Wyoming licenses
 [All Wyoming licenses](https://passyourhvacexam.com/wyoming/) · [HVAC exam FAQ](https://passyourhvacexam.com/faq/) · [Study tips](https://passyourhvacexam.com/blog/)
@@ -431,7 +431,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

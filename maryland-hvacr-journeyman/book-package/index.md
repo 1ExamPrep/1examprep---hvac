@@ -1,7 +1,7 @@
 ---
 title: Maryland HVACR Journeyman Complete Book Package
 url: https://passyourhvacexam.com/maryland-hvacr-journeyman/book-package/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your HVAC Exam
 description: Complete Book Package for the Maryland HVACR Journeyman exam: every reference book the exam is written to, new and unmarked. $795. One-click checkout.
 ---
@@ -27,18 +27,18 @@ $795 (was $895) Save 11% [Buy now, go to checkout](https://1examprep.com/cart/50
 - Maryland licenses master, master restricted, limited and journeyman HVACR, with restricted licenses for air conditioning or refrigeration only.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Complete Book Package include?
 
 - Complete Book Package: every reference book the exam is written to, new and unmarked
 - Written for the HVACR Journeyman exam
 - Books ship from our fulfillment center, 1 Exam Prep
-- Options from $795 to $1,195, chosen above before checkout
+- Options from $795 to $1,270, chosen above before checkout
 
-The Complete Book Package costs $795 to $1,195 with the options above and is written for the HVACR Journeyman exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Complete Book Package costs $795 to $1,270 with the options above and is written for the HVACR Journeyman exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
 
-**Options at checkout:** Book Package; Highlighted & Tabbed Book Package [+$400]. Pick one above and the price updates.
+**Options at checkout:** Book Package; Highlighted & Tabbed Book Package [+$400]; Highlighted & Tabbed Book Package + Flash Cards / Cram Sheet Combo [+$475]. Pick one above and the price updates.
 
 ## About this HVACR Journeyman package
 
@@ -225,7 +225,7 @@ Study OSHA through scenarios: ladder safety, fall protection situations, PPE dec
 
 ## Other HVACR Journeyman options
 
-[**Online Practice Questions** Maryland HVACR Journeyman (PSI) - Online Practice Questions $79.99](https://passyourhvacexam.com/maryland-hvacr-journeyman/online-practice-exams/) · [**Online Exam Prep Course** Maryland HVACR Journeyman Exam - Online Exam Prep $295](https://passyourhvacexam.com/maryland-hvacr-journeyman/online-course/) · [**Live Virtual Training** Maryland HVACR Journeyman Exam Prep - Live Virtual + Self St… $595](https://passyourhvacexam.com/maryland-hvacr-journeyman/live-training/) · [**Highlighted and Tabbed Books** Maryland HVACR Journeyman Highlighted & Tabbed Book Package $1,195](https://passyourhvacexam.com/maryland-hvacr-journeyman/highlighted-tabbed/) · [**Books and Courses Rental** Maryland HVACR Journeyman - Books & Courses Rental Package $1,490](https://passyourhvacexam.com/maryland-hvacr-journeyman/rental-package/) · [**Ultimate Exam Prep Package** Maryland HVACR Journeyman Ultimate Exam Prep Rental Package $1,915](https://passyourhvacexam.com/maryland-hvacr-journeyman/ultimate-rental/) [Compare every HVACR Journeyman package →](https://passyourhvacexam.com/maryland-hvacr-journeyman/) [Choose a different license →](https://passyourhvacexam.com/)
+[**Flash Cards** Maryland HVACR Journeyman Exam Study Flash Cards + Cram Shee… $75](https://passyourhvacexam.com/maryland-hvacr-journeyman/flash-cards/) · [**Online Practice Questions** Maryland HVACR Journeyman (PSI) - Online Practice Questions $79.99](https://passyourhvacexam.com/maryland-hvacr-journeyman/online-practice-exams/) · [**Online Exam Prep Course** Maryland HVACR Journeyman Exam - Online Exam Prep $295](https://passyourhvacexam.com/maryland-hvacr-journeyman/online-course/) · [**Live Virtual Training** Maryland HVACR Journeyman Exam Prep - Live Virtual + Self St… $595](https://passyourhvacexam.com/maryland-hvacr-journeyman/live-training/) · [**Highlighted and Tabbed Books** Maryland HVACR Journeyman Highlighted & Tabbed Book Package $1,195](https://passyourhvacexam.com/maryland-hvacr-journeyman/highlighted-tabbed/) · [**Books and Courses Rental** Maryland HVACR Journeyman - Books & Courses Rental Package $1,490](https://passyourhvacexam.com/maryland-hvacr-journeyman/rental-package/) · [**Ultimate Exam Prep Package** Maryland HVACR Journeyman Ultimate Exam Prep Rental Package $1,915](https://passyourhvacexam.com/maryland-hvacr-journeyman/ultimate-rental/) [Compare every HVACR Journeyman package →](https://passyourhvacexam.com/maryland-hvacr-journeyman/) [Choose a different license →](https://passyourhvacexam.com/)
 
 ### More Maryland licenses
 [All Maryland licenses](https://passyourhvacexam.com/maryland/) · [Limited HVACR Contractor](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/) · [Master HVACR Contractor](https://passyourhvacexam.com/maryland-master-hvacr-contractor/) · [HVAC exam FAQ](https://passyourhvacexam.com/faq/) · [Study tips](https://passyourhvacexam.com/blog/)
@@ -234,7 +234,7 @@ Study OSHA through scenarios: ladder safety, fall protection situations, PPE dec
 
 ### How much is the Maryland HVACR Journeyman Exam Book Package?
 
-$795 to $1,195 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
+$795 to $1,270 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 
@@ -261,7 +261,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [MD HVACR Board (official site)](https://www.labor.maryland.gov/license/hvacr/)
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

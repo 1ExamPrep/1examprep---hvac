@@ -1,7 +1,7 @@
 ---
 title: DE Live Virtual Training Master HVACR Restricted: Air
 url: https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/live-training/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your HVAC Exam
 description: Live Virtual Training for the Delaware Master HVACR Restricted: Air Conditioning exam: live virtual classes with an instructor plus the self-study course.
 ---
@@ -27,7 +27,7 @@ $595 (was $795) Save 25% [Buy now, go to checkout](https://1examprep.com/cart/46
 - Delaware issues a Master HVACR license plus restricted master licenses for air conditioning, refrigeration, forced air, hydronic heating and gas piping.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Live Virtual Training include?
 
@@ -230,7 +230,7 @@ No. This product supports preparation through live virtual training, self-study 
 
 ## Other Master HVACR Restricted: Air Conditioning options
 
-[**Online Practice Questions** Delaware Master HVACR Restricted Air Conditioning Contractor… $79.99](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/online-practice-exams/) · [**Online Exam Prep Course** Delaware Master HVACR Restricted Air Conditioning Contractor… $295](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/online-course/) · [**Complete Book Package** Delaware Master HVACR Restricted Air Conditioning Contractor… $995](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/book-package/) · [**Highlighted and Tabbed Books** Delaware Master HVACR Restricted Air Conditioning Contractor… $1,545](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/highlighted-tabbed/) · [**Books and Courses Rental** Delaware Master HVACR Restricted Air Conditioning Contractor… $1,840](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/rental-package/) · [**Ultimate Exam Prep Package** Delaware Master HVACR Restricted Air Conditioning Contractor… $2,265](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Delaware Master HVACR Restricte… $3,265](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/the-1-package/) [Compare every Master HVACR Restricted: Air Conditioning package →](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/) [Choose a different license →](https://passyourhvacexam.com/)
+[**Flash Cards** Delaware Master HVACR Restricted Air Conditioning Contractor… $75](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/flash-cards/) · [**Online Practice Questions** Delaware Master HVACR Restricted Air Conditioning Contractor… $79.99](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/online-practice-exams/) · [**Online Exam Prep Course** Delaware Master HVACR Restricted Air Conditioning Contractor… $295](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/online-course/) · [**Complete Book Package** Delaware Master HVACR Restricted Air Conditioning Contractor… $995](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/book-package/) · [**Highlighted and Tabbed Books** Delaware Master HVACR Restricted Air Conditioning Contractor… $1,545](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/highlighted-tabbed/) · [**Books and Courses Rental** Delaware Master HVACR Restricted Air Conditioning Contractor… $1,840](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/rental-package/) · [**Ultimate Exam Prep Package** Delaware Master HVACR Restricted Air Conditioning Contractor… $2,265](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Delaware Master HVACR Restricte… $3,265](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/the-1-package/) [Compare every Master HVACR Restricted: Air Conditioning package →](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/) [Choose a different license →](https://passyourhvacexam.com/)
 
 ### More Delaware licenses
 [All Delaware licenses](https://passyourhvacexam.com/delaware/) · [Master HVACR Restricted: Gas Piping](https://passyourhvacexam.com/delaware-master-hvacr-restricted-gas-piping/) · [Master HVACR Restricted: Forced Air, Ventilation and Gas Piping](https://passyourhvacexam.com/delaware-master-hvacr-restricted-forced-air/) · [Master HVACR Restricted: Hydronic Heating and Gas Piping](https://passyourhvacexam.com/delaware-master-hvacr-restricted-hydronic/) · [Master HVACR Restricted: Refrigeration](https://passyourhvacexam.com/delaware-master-hvacr-restricted-refrigeration/) · [Master HVACR Contractor](https://passyourhvacexam.com/delaware-master-hvacr/) · [HVAC exam FAQ](https://passyourhvacexam.com/faq/) · [Study tips](https://passyourhvacexam.com/blog/)
@@ -266,7 +266,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [DE PHVACR Board (official site)](https://dpr.delaware.gov/boards/plumbers/)
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

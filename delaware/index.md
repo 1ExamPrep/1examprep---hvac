@@ -1,16 +1,16 @@
 ---
 title: Delaware HVAC License Exam Prep
 url: https://passyourhvacexam.com/delaware/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your HVAC Exam
-description: Delaware HVAC license exam prep: 6 licenses and 48 packages from $79.99, with books, highlighted and tabbed sets, online courses and one-click checkout.
+description: Delaware HVAC license exam prep: 6 licenses and 51 packages from $75, with books, highlighted and tabbed sets, online courses and one-click checkout.
 ---
 
 [All states](https://passyourhvacexam.com/) /Delaware
 
 # Delaware HVAC license exam prep
 
-Delaware HVAC licenses come from the Delaware Board of Plumbing, Heating, Ventilation, Air Conditioning and Refrigeration Examiners. We carry prep for 6 licenses in Delaware, with 48 packages from $79.99 to $3,315. Pick your license below to compare its packages.
+Delaware HVAC licenses come from the Delaware Board of Plumbing, Heating, Ventilation, Air Conditioning and Refrigeration Examiners. We carry prep for 6 licenses in Delaware, with 51 packages from $75 to $3,315. Pick your license below to compare its packages.
 See the Delaware licenses
 LicensesCompareHow licensing worksFAQSources
 
@@ -34,7 +34,7 @@ Licenses here
 
 Packages
 
-48, from $79.99
+51, from $75
 
 [Official site](https://dpr.delaware.gov/boards/plumbers/)
 See the licenses
@@ -43,21 +43,21 @@ Not sure which license? Call [(877) 775-9400](tel:+18777759400)
 ## Key takeaways
 
 - Delaware issues a Master HVACR license plus restricted master licenses for air conditioning, refrigeration, forced air, hydronic heating and gas piping.
-- 48 packages covering 6 licenses in Delaware, from $79.99 to $3,315.
+- 51 packages covering 6 licenses in Delaware, from $75 to $3,315.
 - A restricted license covers a narrower scope of work than the full Master HVACR license, with its own exam.
 - Buy now goes straight to secure checkout; books ship free from 1 Exam Prep.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## Which Delaware HVAC licenses do we cover?
 
-6 licenses and 48 packages. Pick one to compare every package for that exam.
+6 licenses and 51 packages. Pick one to compare every package for that exam.
 
 - [**Master HVACR Restricted: Gas Piping** 8 options from $79.99](https://passyourhvacexam.com/delaware-master-hvacr-restricted-gas-piping/)
-- [**Master HVACR Restricted: Air Conditioning** 8 options from $79.99](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/)
-- [**Master HVACR Restricted: Forced Air, Ventilation and Gas Piping** 8 options from $79.99](https://passyourhvacexam.com/delaware-master-hvacr-restricted-forced-air/)
+- [**Master HVACR Restricted: Air Conditioning** 9 options from $75](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/)
+- [**Master HVACR Restricted: Forced Air, Ventilation and Gas Piping** 9 options from $79.99](https://passyourhvacexam.com/delaware-master-hvacr-restricted-forced-air/)
 - [**Master HVACR Restricted: Hydronic Heating and Gas Piping** 8 options from $79.99](https://passyourhvacexam.com/delaware-master-hvacr-restricted-hydronic/)
-- [**Master HVACR Restricted: Refrigeration** 8 options from $79.99](https://passyourhvacexam.com/delaware-master-hvacr-restricted-refrigeration/)
+- [**Master HVACR Restricted: Refrigeration** 9 options from $79.99](https://passyourhvacexam.com/delaware-master-hvacr-restricted-refrigeration/)
 - [**Master HVACR Contractor** 8 options from $79.99](https://passyourhvacexam.com/delaware-master-hvacr/)
 
 ## How do the Delaware licenses compare?
@@ -66,10 +66,10 @@ Starting price and the most complete package for each license.
 
 License | Options | From | Most complete
 [Master HVACR Restricted: Gas Piping](https://passyourhvacexam.com/delaware-master-hvacr-restricted-gas-piping/) | 8 | $79.99 | The 1 Package, $2,315
-[Master HVACR Restricted: Air Conditioning](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/) | 8 | $79.99 | The 1 Package, $3,265
-[Master HVACR Restricted: Forced Air, Ventilation and Gas Piping](https://passyourhvacexam.com/delaware-master-hvacr-restricted-forced-air/) | 8 | $79.99 | The 1 Package, $2,715
+[Master HVACR Restricted: Air Conditioning](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/) | 9 | $75 | The 1 Package, $3,265
+[Master HVACR Restricted: Forced Air, Ventilation and Gas Piping](https://passyourhvacexam.com/delaware-master-hvacr-restricted-forced-air/) | 9 | $79.99 | The 1 Package, $2,715
 [Master HVACR Restricted: Hydronic Heating and Gas Piping](https://passyourhvacexam.com/delaware-master-hvacr-restricted-hydronic/) | 8 | $79.99 | The 1 Package, $2,915
-[Master HVACR Restricted: Refrigeration](https://passyourhvacexam.com/delaware-master-hvacr-restricted-refrigeration/) | 8 | $79.99 | The 1 Package, $2,515
+[Master HVACR Restricted: Refrigeration](https://passyourhvacexam.com/delaware-master-hvacr-restricted-refrigeration/) | 9 | $79.99 | The 1 Package, $2,515
 [Master HVACR Contractor](https://passyourhvacexam.com/delaware-master-hvacr/) | 8 | $79.99 | The 1 Package, $3,315
 
 ## How does HVAC licensing work in Delaware?
@@ -95,7 +95,7 @@ Many HVAC trade exams are open book, but the rule depends on the exam. Your cand
 
 ### How much does Delaware HVAC exam prep cost?
 
-Prep for the Delaware licenses here runs from $79.99 to $3,315 across 48 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
+Prep for the Delaware licenses here runs from $75 to $3,315 across 51 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
 
 ### Which Delaware license should I study for?
 
@@ -117,11 +117,11 @@ Books ship free from our fulfillment center, 1 Exam Prep, by USPS Media Mail. On
 
 ### Popular Delaware licenses
 
-- [Master HVACR Restricted: Gas Piping](https://passyourhvacexam.com/delaware-master-hvacr-restricted-gas-piping/)
 - [Master HVACR Restricted: Air Conditioning](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/)
 - [Master HVACR Restricted: Forced Air, Ventilation and Gas Piping](https://passyourhvacexam.com/delaware-master-hvacr-restricted-forced-air/)
-- [Master HVACR Restricted: Hydronic Heating and Gas Piping](https://passyourhvacexam.com/delaware-master-hvacr-restricted-hydronic/)
 - [Master HVACR Restricted: Refrigeration](https://passyourhvacexam.com/delaware-master-hvacr-restricted-refrigeration/)
+- [Master HVACR Restricted: Gas Piping](https://passyourhvacexam.com/delaware-master-hvacr-restricted-gas-piping/)
+- [Master HVACR Restricted: Hydronic Heating and Gas Piping](https://passyourhvacexam.com/delaware-master-hvacr-restricted-hydronic/)
 - [Master HVACR Contractor](https://passyourhvacexam.com/delaware-master-hvacr/)
 
 ### Other states
@@ -151,7 +151,7 @@ Books ship free from our fulfillment center, 1 Exam Prep, by USPS Media Mail. On
 - [DE PHVACR Board (official site)](https://dpr.delaware.gov/boards/plumbers/)
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

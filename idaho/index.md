@@ -1,16 +1,16 @@
 ---
 title: Idaho HVAC Exam Prep by License
 url: https://passyourhvacexam.com/idaho/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your HVAC Exam
-description: Idaho HVAC license exam prep: 3 licenses and 20 packages from $79.99, with books, highlighted and tabbed sets, online courses and one-click checkout.
+description: Idaho HVAC license exam prep: 3 licenses and 23 packages from $65, with books, highlighted and tabbed sets, online courses and one-click checkout.
 ---
 
 [All states](https://passyourhvacexam.com/) /Idaho
 
 # Idaho HVAC license exam prep
 
-Idaho HVAC licenses come from the Idaho HVAC Board in the Division of Occupational and Professional Licenses (DOPL). We carry prep for 3 licenses in Idaho, HVAC Specialty Journeyman, HVAC Journeyman and more, with 20 packages from $79.99 to $1,915. Pick your license below to compare books, courses and complete packages.
+Idaho HVAC licenses come from the Idaho HVAC Board in the Division of Occupational and Professional Licenses (DOPL). We carry prep for 3 licenses in Idaho, HVAC Specialty Journeyman, HVAC Journeyman and more, with 23 packages from $65 to $1,915. Pick your license below to compare books, courses and complete packages.
 See the Idaho licenses
 LicensesCompareHow licensing worksFAQSources
 
@@ -34,7 +34,7 @@ Licenses here
 
 Packages
 
-20, from $79.99
+23, from $65
 
 [Official site](https://dopl.idaho.gov/hvac/)
 See the licenses
@@ -43,28 +43,28 @@ Not sure which license? Call [(877) 775-9400](tel:+18777759400)
 ## Key takeaways
 
 - The Idaho HVAC Board licenses apprentices, journeymen, specialty journeymen and contractors.
-- 20 packages covering 3 licenses in Idaho, from $79.99 to $1,915.
+- 23 packages covering 3 licenses in Idaho, from $65 to $1,915.
 - A contractor applicant first holds an Idaho journeyman or specialty journeyman license.
 - Buy now goes straight to secure checkout; books ship free from 1 Exam Prep.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## Which Idaho HVAC licenses do we cover?
 
-3 licenses and 20 packages. Pick one to compare every package for that exam.
+3 licenses and 23 packages. Pick one to compare every package for that exam.
 
-- [**HVAC Specialty Journeyman** 7 options from $79.99](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/)
-- [**HVAC Journeyman** 7 options from $79.99](https://passyourhvacexam.com/idaho-hvac-journeyman/)
-- [**HVAC Contractor** 6 options from $95](https://passyourhvacexam.com/idaho-hvac-contractor/)
+- [**HVAC Specialty Journeyman** 8 options from $65](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/)
+- [**HVAC Journeyman** 8 options from $79.99](https://passyourhvacexam.com/idaho-hvac-journeyman/)
+- [**HVAC Contractor** 7 options from $65](https://passyourhvacexam.com/idaho-hvac-contractor/)
 
 ## How do the Idaho licenses compare?
 
 Starting price and the most complete package for each license.
 
 License | Options | From | Most complete
-[HVAC Specialty Journeyman](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/) | 7 | $79.99 | Ultimate Exam Prep Package, $965
-[HVAC Journeyman](https://passyourhvacexam.com/idaho-hvac-journeyman/) | 7 | $79.99 | Ultimate Exam Prep Package, $1,215
-[HVAC Contractor](https://passyourhvacexam.com/idaho-hvac-contractor/) | 6 | $95 | The 1 Package, $1,915
+[HVAC Specialty Journeyman](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/) | 8 | $65 | Ultimate Exam Prep Package, $965
+[HVAC Journeyman](https://passyourhvacexam.com/idaho-hvac-journeyman/) | 8 | $79.99 | Ultimate Exam Prep Package, $1,215
+[HVAC Contractor](https://passyourhvacexam.com/idaho-hvac-contractor/) | 7 | $65 | The 1 Package, $1,915
 
 ## How does HVAC licensing work in Idaho?
 
@@ -89,7 +89,7 @@ Several exams in this state let you bring approved books, which is why exam-room
 
 ### How much does Idaho HVAC exam prep cost?
 
-Prep for the Idaho licenses here runs from $79.99 to $1,915 across 20 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
+Prep for the Idaho licenses here runs from $65 to $1,915 across 23 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
 
 ### Which Idaho license should I study for?
 
@@ -142,7 +142,7 @@ Books ship free from our fulfillment center, 1 Exam Prep, by USPS Media Mail. On
 - [Idaho DOPL HVAC Board (official site)](https://dopl.idaho.gov/hvac/)
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

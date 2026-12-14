@@ -1,7 +1,7 @@
 ---
 title: OK HVACR Unlimited Journeyman Online Practice Questions
 url: https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/online-practice-exams/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your HVAC Exam
 description: Online Practice Questions for the Oklahoma HVACR Unlimited Journeyman exam: online practice questions with explanations. $79.99. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $79.99 (was $129.99) Save 38% [Buy now, go to checkout](https://1examprep.com/ca
 - The HVACR Unlimited Contractor trade exam is open book: 90 questions in 240 minutes, with a 70 percent passing score (63 correct).
 - Online access arrives by email after purchase. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Online Practice Questions include?
 
@@ -219,7 +219,7 @@ PSI administers Oklahoma mechanical licensing examinations for the Oklahoma Cons
 
 ## Other HVACR Unlimited Journeyman options
 
-[**Online Exam Prep Course** Oklahoma HVACR Journeyman Unlimited Contractor Exam - Online… $295](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/online-course/) · [**Live Virtual Training** Oklahoma HVACR Journeyman Unlimited Exam Prep - Live Virtual… $595](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/live-training/) · [**Complete Book Package** Oklahoma HVACR Journeyman Unlimited Contractor Exam Book Pac… $845](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/book-package/) · [**Highlighted and Tabbed Books** Oklahoma HVACR Journeyman Unlimited Contractor Highlighted &… $1,195](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/highlighted-tabbed/) · [**Books and Courses Rental** Oklahoma HVACR Journeyman Unlimited Contractor - Book Rental… $1,420](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/rental-package/) · [**Ultimate Exam Prep Package** Oklahoma HVACR Journeyman Unlimited Contractor Ultimate Exam… $1,845](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/ultimate-rental/) [Compare every HVACR Unlimited Journeyman package →](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/) [Choose a different license →](https://passyourhvacexam.com/)
+[**Flash Cards** Oklahoma HVACR Journeyman Unlimited Exam Study Flash Cards +… $115](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/flash-cards/) · [**Online Exam Prep Course** Oklahoma HVACR Journeyman Unlimited Contractor Exam - Online… $295](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/online-course/) · [**Live Virtual Training** Oklahoma HVACR Journeyman Unlimited Exam Prep - Live Virtual… $595](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/live-training/) · [**Complete Book Package** Oklahoma HVACR Journeyman Unlimited Contractor Exam Book Pac… $845](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/book-package/) · [**Highlighted and Tabbed Books** Oklahoma HVACR Journeyman Unlimited Contractor Highlighted &… $1,195](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/highlighted-tabbed/) · [**Books and Courses Rental** Oklahoma HVACR Journeyman Unlimited Contractor - Book Rental… $1,420](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/rental-package/) · [**Ultimate Exam Prep Package** Oklahoma HVACR Journeyman Unlimited Contractor Ultimate Exam… $1,845](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/ultimate-rental/) [Compare every HVACR Unlimited Journeyman package →](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/) [Choose a different license →](https://passyourhvacexam.com/)
 
 ### More Oklahoma licenses
 [All Oklahoma licenses](https://passyourhvacexam.com/oklahoma/) · [HVACR Limited Journeyman](https://passyourhvacexam.com/oklahoma-hvacr-limited-journeyman/) · [HVACR Limited Contractor](https://passyourhvacexam.com/oklahoma-hvacr-limited-contractor/) · [HVACR Unlimited Contractor](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-contractor/) · [HVAC exam FAQ](https://passyourhvacexam.com/faq/) · [Study tips](https://passyourhvacexam.com/blog/)
@@ -255,7 +255,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [Oklahoma CIB (official site)](https://oklahoma.gov/cib.html)
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

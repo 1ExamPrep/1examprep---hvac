@@ -1,7 +1,7 @@
 ---
 title: Maryland HVACR Journeyman Online Practice Questions
 url: https://passyourhvacexam.com/maryland-hvacr-journeyman/online-practice-exams/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your HVAC Exam
 description: Online Practice Questions for the Maryland HVACR Journeyman exam: online practice questions with explanations. $79.99. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $79.99 (was $120) Save 33% [Buy now, go to checkout](https://1examprep.com/cart/
 - Maryland licenses master, master restricted, limited and journeyman HVACR, with restricted licenses for air conditioning or refrigeration only.
 - Online access arrives by email after purchase. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Online Practice Questions include?
 
@@ -332,7 +332,7 @@ Pass Your HVAC Exam provides online practice questions designed to support organ
 
 ## Other HVACR Journeyman options
 
-[**Online Exam Prep Course** Maryland HVACR Journeyman Exam - Online Exam Prep $295](https://passyourhvacexam.com/maryland-hvacr-journeyman/online-course/) · [**Live Virtual Training** Maryland HVACR Journeyman Exam Prep - Live Virtual + Self St… $595](https://passyourhvacexam.com/maryland-hvacr-journeyman/live-training/) · [**Complete Book Package** Maryland HVACR Journeyman Exam Book Package $795](https://passyourhvacexam.com/maryland-hvacr-journeyman/book-package/) · [**Highlighted and Tabbed Books** Maryland HVACR Journeyman Highlighted & Tabbed Book Package $1,195](https://passyourhvacexam.com/maryland-hvacr-journeyman/highlighted-tabbed/) · [**Books and Courses Rental** Maryland HVACR Journeyman - Books & Courses Rental Package $1,490](https://passyourhvacexam.com/maryland-hvacr-journeyman/rental-package/) · [**Ultimate Exam Prep Package** Maryland HVACR Journeyman Ultimate Exam Prep Rental Package $1,915](https://passyourhvacexam.com/maryland-hvacr-journeyman/ultimate-rental/) [Compare every HVACR Journeyman package →](https://passyourhvacexam.com/maryland-hvacr-journeyman/) [Choose a different license →](https://passyourhvacexam.com/)
+[**Flash Cards** Maryland HVACR Journeyman Exam Study Flash Cards + Cram Shee… $75](https://passyourhvacexam.com/maryland-hvacr-journeyman/flash-cards/) · [**Online Exam Prep Course** Maryland HVACR Journeyman Exam - Online Exam Prep $295](https://passyourhvacexam.com/maryland-hvacr-journeyman/online-course/) · [**Live Virtual Training** Maryland HVACR Journeyman Exam Prep - Live Virtual + Self St… $595](https://passyourhvacexam.com/maryland-hvacr-journeyman/live-training/) · [**Complete Book Package** Maryland HVACR Journeyman Exam Book Package $795](https://passyourhvacexam.com/maryland-hvacr-journeyman/book-package/) · [**Highlighted and Tabbed Books** Maryland HVACR Journeyman Highlighted & Tabbed Book Package $1,195](https://passyourhvacexam.com/maryland-hvacr-journeyman/highlighted-tabbed/) · [**Books and Courses Rental** Maryland HVACR Journeyman - Books & Courses Rental Package $1,490](https://passyourhvacexam.com/maryland-hvacr-journeyman/rental-package/) · [**Ultimate Exam Prep Package** Maryland HVACR Journeyman Ultimate Exam Prep Rental Package $1,915](https://passyourhvacexam.com/maryland-hvacr-journeyman/ultimate-rental/) [Compare every HVACR Journeyman package →](https://passyourhvacexam.com/maryland-hvacr-journeyman/) [Choose a different license →](https://passyourhvacexam.com/)
 
 ### More Maryland licenses
 [All Maryland licenses](https://passyourhvacexam.com/maryland/) · [Limited HVACR Contractor](https://passyourhvacexam.com/maryland-limited-hvacr-contractor/) · [Master HVACR Contractor](https://passyourhvacexam.com/maryland-master-hvacr-contractor/) · [HVAC exam FAQ](https://passyourhvacexam.com/faq/) · [Study tips](https://passyourhvacexam.com/blog/)
@@ -368,7 +368,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [MD HVACR Board (official site)](https://www.labor.maryland.gov/license/hvacr/)
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

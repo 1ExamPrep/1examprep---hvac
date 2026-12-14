@@ -1,16 +1,16 @@
 ---
 title: Oklahoma HVAC License Exam Prep
 url: https://passyourhvacexam.com/oklahoma/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your HVAC Exam
-description: Oklahoma HVAC license exam prep: 4 licenses and 32 packages from $64.99, with books, highlighted and tabbed sets, online courses and one-click checkout.
+description: Oklahoma HVAC license exam prep: 4 licenses and 34 packages from $64.99, with books, highlighted and tabbed sets, online courses and one-click checkout.
 ---
 
 [All states](https://passyourhvacexam.com/) /Oklahoma
 
 # Oklahoma HVAC license exam prep
 
-Oklahoma HVAC licenses come from the Oklahoma Construction Industries Board (CIB). We carry prep for 4 licenses in Oklahoma, HVACR Limited Journeyman, HVACR Unlimited Journeyman and more, with 32 packages from $64.99 to $3,845. Pick your license below to compare books, courses and complete packages.
+Oklahoma HVAC licenses come from the Oklahoma Construction Industries Board (CIB). We carry prep for 4 licenses in Oklahoma, HVACR Limited Journeyman, HVACR Unlimited Journeyman and more, with 34 packages from $64.99 to $3,845. Pick your license below to compare books, courses and complete packages.
 See the Oklahoma licenses
 LicensesCompareHow licensing worksFAQSources
 
@@ -34,7 +34,7 @@ Licenses here
 
 Packages
 
-32, from $64.99
+34, from $64.99
 
 [Official site](https://oklahoma.gov/cib.html)
 See the licenses
@@ -43,18 +43,18 @@ Not sure which license? Call [(877) 775-9400](tel:+18777759400)
 ## Key takeaways
 
 - The HVACR Unlimited Contractor trade exam is open book: 90 questions in 240 minutes, with a 70 percent passing score (63 correct).
-- 32 packages covering 4 licenses in Oklahoma, from $64.99 to $3,845.
+- 34 packages covering 4 licenses in Oklahoma, from $64.99 to $3,845.
 - From December 15, 2026 the affected HVACR exams use the 2024 International Mechanical Code and International Fuel Gas Code only.
 - Buy now goes straight to secure checkout; books ship free from 1 Exam Prep.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## Which Oklahoma HVAC licenses do we cover?
 
-4 licenses and 32 packages. Pick one to compare every package for that exam.
+4 licenses and 34 packages. Pick one to compare every package for that exam.
 
-- [**HVACR Limited Journeyman** 7 options from $79.99](https://passyourhvacexam.com/oklahoma-hvacr-limited-journeyman/)
-- [**HVACR Unlimited Journeyman** 7 options from $79.99](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/)
+- [**HVACR Limited Journeyman** 8 options from $79.99](https://passyourhvacexam.com/oklahoma-hvacr-limited-journeyman/)
+- [**HVACR Unlimited Journeyman** 8 options from $79.99](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/)
 - [**HVACR Limited Contractor** 9 options from $79.99](https://passyourhvacexam.com/oklahoma-hvacr-limited-contractor/)
 - [**HVACR Unlimited Contractor** 9 options from $64.99](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-contractor/)
 
@@ -63,8 +63,8 @@ Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 Starting price and the most complete package for each license.
 
 License | Options | From | Most complete
-[HVACR Limited Journeyman](https://passyourhvacexam.com/oklahoma-hvacr-limited-journeyman/) | 7 | $79.99 | Ultimate Exam Prep Package, $1,845
-[HVACR Unlimited Journeyman](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/) | 7 | $79.99 | Ultimate Exam Prep Package, $1,845
+[HVACR Limited Journeyman](https://passyourhvacexam.com/oklahoma-hvacr-limited-journeyman/) | 8 | $79.99 | Ultimate Exam Prep Package, $1,845
+[HVACR Unlimited Journeyman](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/) | 8 | $79.99 | Ultimate Exam Prep Package, $1,845
 [HVACR Limited Contractor](https://passyourhvacexam.com/oklahoma-hvacr-limited-contractor/) | 9 | $79.99 | The 1 Package, $3,845
 [HVACR Unlimited Contractor](https://passyourhvacexam.com/oklahoma-hvacr-unlimited-contractor/) | 9 | $64.99 | The 1 Package, $3,645
 
@@ -92,7 +92,7 @@ Several exams in this state let you bring approved books, which is why exam-room
 
 ### How much does Oklahoma HVAC exam prep cost?
 
-Prep for the Oklahoma licenses here runs from $64.99 to $3,845 across 32 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
+Prep for the Oklahoma licenses here runs from $64.99 to $3,845 across 34 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
 
 ### Which Oklahoma license should I study for?
 
@@ -146,7 +146,7 @@ Books ship free from our fulfillment center, 1 Exam Prep, by USPS Media Mail. On
 - [Oklahoma CIB (official site)](https://oklahoma.gov/cib.html)
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

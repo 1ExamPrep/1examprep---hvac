@@ -1,7 +1,7 @@
 ---
 title: Idaho HVAC Contractor Complete Book Package
 url: https://passyourhvacexam.com/idaho-hvac-contractor/book-package/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your HVAC Exam
 description: Complete Book Package for the Idaho HVAC Contractor exam: every reference book the exam is written to, new and unmarked. $95. One-click checkout.
 ---
@@ -27,15 +27,18 @@ $95 (was $195) Save 51% [Buy now, go to checkout](https://1examprep.com/cart/458
 - The Idaho HVAC Board licenses apprentices, journeymen, specialty journeymen and contractors.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Complete Book Package include?
 
 - Complete Book Package: every reference book the exam is written to, new and unmarked
 - Written for the HVAC Contractor exam
 - Books ship from our fulfillment center, 1 Exam Prep
+- Options from $95 to $260, chosen above before checkout
 
-The Complete Book Package costs $95 and is written for the HVAC Contractor exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Complete Book Package costs $95 to $260 with the options above and is written for the HVAC Contractor exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+
+**Options at checkout:** Book Package; Highlighted & Tabbed Book Package [+$100]; Highlighted & Tabbed Book Package + Flash Cards / Cram Sheet Combo [+$165]. Pick one above and the price updates.
 
 ## About this HVAC Contractor package
 
@@ -179,7 +182,7 @@ No. This package includes the Contractor’s Business and Law Reference Manual o
 
 ## Other HVAC Contractor options
 
-[**Online Exam Prep Course** Idaho HVAC Contractor Exam - Online Exam Prep $295](https://passyourhvacexam.com/idaho-hvac-contractor/online-course/) · [**Highlighted and Tabbed Books** Idaho HVAC Contractor Highlighted & Tabbed Book Package $195](https://passyourhvacexam.com/idaho-hvac-contractor/highlighted-tabbed/) · [**Books and Courses Rental** Idaho HVAC Contractor - Books & Courses Rental Package $490](https://passyourhvacexam.com/idaho-hvac-contractor/rental-package/) · [**Ultimate Exam Prep Package** Idaho HVAC Contractor Ultimate Exam Prep Rental $915](https://passyourhvacexam.com/idaho-hvac-contractor/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Idaho HVAC Contractor Exam, Lic… $1,915](https://passyourhvacexam.com/idaho-hvac-contractor/the-1-package/) [Compare every HVAC Contractor package →](https://passyourhvacexam.com/idaho-hvac-contractor/) [Choose a different license →](https://passyourhvacexam.com/)
+[**Flash Cards** Idaho HVAC Contractor Exam Study Flash Cards + Cram Sheet Co… $65](https://passyourhvacexam.com/idaho-hvac-contractor/flash-cards/) · [**Online Exam Prep Course** Idaho HVAC Contractor Exam - Online Exam Prep $295](https://passyourhvacexam.com/idaho-hvac-contractor/online-course/) · [**Highlighted and Tabbed Books** Idaho HVAC Contractor Highlighted & Tabbed Book Package $195](https://passyourhvacexam.com/idaho-hvac-contractor/highlighted-tabbed/) · [**Books and Courses Rental** Idaho HVAC Contractor - Books & Courses Rental Package $490](https://passyourhvacexam.com/idaho-hvac-contractor/rental-package/) · [**Ultimate Exam Prep Package** Idaho HVAC Contractor Ultimate Exam Prep Rental $915](https://passyourhvacexam.com/idaho-hvac-contractor/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Idaho HVAC Contractor Exam, Lic… $1,915](https://passyourhvacexam.com/idaho-hvac-contractor/the-1-package/) [Compare every HVAC Contractor package →](https://passyourhvacexam.com/idaho-hvac-contractor/) [Choose a different license →](https://passyourhvacexam.com/)
 
 ### More Idaho licenses
 [All Idaho licenses](https://passyourhvacexam.com/idaho/) · [HVAC Specialty Journeyman](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/) · [HVAC Journeyman](https://passyourhvacexam.com/idaho-hvac-journeyman/) · [HVAC exam FAQ](https://passyourhvacexam.com/faq/) · [Study tips](https://passyourhvacexam.com/blog/)
@@ -188,7 +191,7 @@ No. This package includes the Contractor’s Business and Law Reference Manual o
 
 ### How much is the Idaho HVAC Contractor Exam Book Package?
 
-$95. The price at checkout is the one that applies, and it is shown before you pay.
+$95 to $260 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 
@@ -215,7 +218,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [Idaho DOPL HVAC Board (official site)](https://dopl.idaho.gov/hvac/)
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

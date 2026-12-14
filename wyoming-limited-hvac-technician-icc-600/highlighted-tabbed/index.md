@@ -1,7 +1,7 @@
 ---
 title: Wyoming Limited HVAC Technician Highlighted and Tabbed Books
 url: https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/highlighted-tabbed/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your HVAC Exam
 description: Highlighted and Tabbed Books for the Wyoming Limited HVAC Technician (ICC 600) exam: the reference books already highlighted and tabbed. $425. One-click.
 ---
@@ -27,15 +27,18 @@ $425 (was $625) Save 32% [Buy now, go to checkout](https://1examprep.com/cart/45
 - Wyoming has no statewide HVAC license; cities that license HVAC technicians use ICC exams such as the 600 Limited HVAC Technician.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Highlighted and Tabbed Books include?
 
 - Highlighted and Tabbed Books: the reference books already highlighted and tabbed
 - Written for the Limited HVAC Technician (ICC 600) exam
 - Books ship from our fulfillment center, 1 Exam Prep
+- Options from $425 to $805, chosen above before checkout
 
-The Highlighted and Tabbed Books costs $425 and is written for the Limited HVAC Technician (ICC 600) exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Highlighted and Tabbed Books costs $425 to $805 with the options above and is written for the Limited HVAC Technician (ICC 600) exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+
+**Options at checkout:** Highlighted & Tabbed Book Package; Highlighted & Tabbed Book Package + Online Courses [+$295]; Highlighted & Tabbed Book Package + Online Courses + Flash Cards / Cram Sheet Combo [+$380]. Pick one above and the price updates.
 
 ## About this Limited HVAC Technician (ICC 600) package
 
@@ -184,7 +187,7 @@ Open-book exams are still timed. When your references are easier to navigate, yo
 
 ## Other Limited HVAC Technician (ICC 600) options
 
-[**Online Practice Questions** Wyoming ICC Limited HVAC Technician - 600-WY - Online Practi… $79.99](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/online-practice-exams/) · [**Online Exam Prep Course** Wyoming Limited HVAC Technician (ICC - 600_WY) - Online Exam… $295](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/online-course/) · [**Live Virtual Training** Wyoming Limited HVAC Technician (ICC - 600_WY) Exam Prep - L… $495](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/live-training/) · [**Complete Book Package** Wyoming Limited HVAC Technician (ICC - 600_WY) Exam Book Pac… $225](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/book-package/) · [**Books and Courses Rental** Wyoming Limited HVAC Technician (ICC - 600_WY) - Books & Cou… $720](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/rental-package/) · [**Ultimate Exam Prep Package** Wyoming Limited HVAC Technician (ICC - 600_WY) Ultimate Exam… $1,145](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/ultimate-rental/) [Compare every Limited HVAC Technician (ICC 600) package →](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/) [Choose a different license →](https://passyourhvacexam.com/)
+[**Flash Cards** Wyoming Limited HVAC Technician (ICC - 600_WY) Exam Study Fl… $85](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/flash-cards/) · [**Online Practice Questions** Wyoming ICC Limited HVAC Technician - 600-WY - Online Practi… $79.99](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/online-practice-exams/) · [**Online Exam Prep Course** Wyoming Limited HVAC Technician (ICC - 600_WY) - Online Exam… $295](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/online-course/) · [**Live Virtual Training** Wyoming Limited HVAC Technician (ICC - 600_WY) Exam Prep - L… $495](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/live-training/) · [**Complete Book Package** Wyoming Limited HVAC Technician (ICC - 600_WY) Exam Book Pac… $225](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/book-package/) · [**Books and Courses Rental** Wyoming Limited HVAC Technician (ICC - 600_WY) - Books & Cou… $720](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/rental-package/) · [**Ultimate Exam Prep Package** Wyoming Limited HVAC Technician (ICC - 600_WY) Ultimate Exam… $1,145](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/ultimate-rental/) [Compare every Limited HVAC Technician (ICC 600) package →](https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/) [Choose a different license →](https://passyourhvacexam.com/)
 
 ### More Wyoming licenses
 [All Wyoming licenses](https://passyourhvacexam.com/wyoming/) · [HVAC exam FAQ](https://passyourhvacexam.com/faq/) · [Study tips](https://passyourhvacexam.com/blog/)
@@ -193,7 +196,7 @@ Open-book exams are still timed. When your references are easier to navigate, yo
 
 ### How much is the Wyoming Limited HVAC Technician (ICC - 600_WY) Highlighted & Tabbed Book Package?
 
-$425. The price at checkout is the one that applies, and it is shown before you pay.
+$425 to $805 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 
@@ -219,7 +222,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

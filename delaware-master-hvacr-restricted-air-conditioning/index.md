@@ -1,16 +1,16 @@
 ---
 title: Delaware Master HVACR Restricted: Air Conditioning Exam Prep
 url: https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your HVAC Exam
-description: Master HVACR Restricted: Air Conditioning exam prep for Delaware: 8 options from $79.99 to $3,265, including books and courses rental, complete book package.
+description: Master HVACR Restricted: Air Conditioning exam prep for Delaware: 9 options from $75 to $3,265, including books and courses rental, complete book package.
 ---
 
 [All states](https://passyourhvacexam.com/) /[Delaware](https://passyourhvacexam.com/delaware/) /Master HVACR Restricted: Air Conditioning
 
 # Delaware Master HVACR Restricted: Air Conditioning exam prep
 
-The Delaware Master HVACR Restricted: Air Conditioning license comes from the Delaware Board of Plumbing, Heating, Ventilation, Air Conditioning and Refrigeration Examiners. Here are 8 packages, from $79.99 to $3,265, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
+The Delaware Master HVACR Restricted: Air Conditioning license comes from the Delaware Board of Plumbing, Heating, Ventilation, Air Conditioning and Refrigeration Examiners. Here are 9 packages, from $75 to $3,265, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
 See the packages
 PackagesCompareHow the exam worksFAQSources
 
@@ -18,11 +18,11 @@ Quick facts
 
 Price range
 
-$79.99 to $3,265
+$75 to $3,265
 
 Options
 
-8
+9
 
 Licensed by
 
@@ -36,16 +36,24 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
-- 8 options for the Master HVACR Restricted: Air Conditioning exam, from $79.99 to $3,265.
+- 9 options for the Master HVACR Restricted: Air Conditioning exam, from $75 to $3,265.
 - Delaware issues a Master HVACR license plus restricted master licenses for air conditioning, refrigeration, forced air, hydronic heating and gas piping.
 - A restricted license covers a narrower scope of work than the full Master HVACR license, with its own exam.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
-## 8 Master HVACR Restricted: Air Conditioning packages
+## 9 Master HVACR Restricted: Air Conditioning packages
 
 Buy now adds the item to your cart and opens secure checkout at 1 Exam Prep. Details shows the full description first.
+
+Flash Cards
+[Delaware Master HVACR Restricted Air Conditioning Contractor Exam Study Flash Cards + Cram Sheet Combo](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/flash-cards/)
+
+Study flash cards for quick review.
+
+$75 (was $125) Save 40%
+[Buy now](https://1examprep.com/cart/51442121375801:1?attributes%5BSite%5D=passyourhvacexam.com&ref=passyourhvacexam.com) · [Details](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/flash-cards/)
 
 Online Practice Questions
 [Delaware Master HVACR Restricted Air Conditioning Contractor Exam - Online Practice Questions](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/online-practice-exams/)
@@ -76,7 +84,7 @@ Complete Book Package
 
 Every reference book the exam is written to, new and unmarked.
 
-$995 (was $1,095) Save 9%  to $1,545
+$995 (was $1,095) Save 9%  to $1,620
 [Buy now](https://1examprep.com/cart/46240860274745:1?attributes%5BSite%5D=passyourhvacexam.com&ref=passyourhvacexam.com) · [Details](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/book-package/)
 
 Highlighted and Tabbed Books
@@ -84,7 +92,7 @@ Highlighted and Tabbed Books
 
 The reference books already highlighted and tabbed.
 
-$1,545 (was $1,745) Save 11%  to $1,840
+$1,545 (was $1,745) Save 11%  to $1,915
 [Buy now](https://1examprep.com/cart/46240868204601:1?attributes%5BSite%5D=passyourhvacexam.com&ref=passyourhvacexam.com) · [Details](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/highlighted-tabbed/)
 
 Books and Courses Rental
@@ -116,6 +124,7 @@ $3,265 (was $3,765) Save 13%
 Prices are the starting price for each option; some offer add-ons at checkout.
 
 Option | What you get | Price
+[Flash Cards](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/flash-cards/) | study flash cards for quick review | $75
 [Online Practice Questions](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/online-practice-exams/) | online practice questions with explanations | $79.99
 [Online Exam Prep Course](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/online-course/) | a self-study online course built around the exam | $295
 [Live Virtual Training](https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/live-training/) | live virtual classes with an instructor plus the self-study course | $595
@@ -134,13 +143,13 @@ The Master HVACR Restricted: Air Conditioning license comes from the Delaware Bo
 
 ### Which Master HVACR Restricted: Air Conditioning option should I choose?
 
-The Online Practice Questions at $79.99 is the lightest way into the Master HVACR Restricted: Air Conditioning exam: online practice questions with explanations. Highlighted and Tabbed Books at $1,545 are the biggest time saver on an open-book test, because the references arrive ready for the exam room. The Online Exam Prep Course at $295 adds timed practice you can run on a phone between jobs. Live Virtual Training at $595 suits people who learn better with an instructor and a fixed schedule. The The 1 Package (all-inclusive) at $3,265 is the most complete option: everything in the Ultimate package plus LLC or corporation setup, EIN filing and compliance guidance.
+The Flash Cards at $75 is the lightest way into the Master HVACR Restricted: Air Conditioning exam: study flash cards for quick review. Highlighted and Tabbed Books at $1,545 are the biggest time saver on an open-book test, because the references arrive ready for the exam room. The Online Exam Prep Course at $295 adds timed practice you can run on a phone between jobs. Live Virtual Training at $595 suits people who learn better with an instructor and a fixed schedule. The The 1 Package (all-inclusive) at $3,265 is the most complete option: everything in the Ultimate package plus LLC or corporation setup, EIN filing and compliance guidance.
 
 ## Master HVACR Restricted: Air Conditioning exam questions
 
 ### How much does Master HVACR Restricted: Air Conditioning exam prep cost?
 
-Master HVACR Restricted: Air Conditioning exam prep runs from $79.99 to $3,265 across 8 options: Online Practice Questions $79.99; Online Exam Prep Course $295; Live Virtual Training $595; Complete Book Package $995; Highlighted and Tabbed Books $1,545; Books and Courses Rental $1,840; and 2 more.
+Master HVACR Restricted: Air Conditioning exam prep runs from $75 to $3,265 across 9 options: Flash Cards $75; Online Practice Questions $79.99; Online Exam Prep Course $295; Live Virtual Training $595; Complete Book Package $995; Highlighted and Tabbed Books $1,545; and 3 more.
 
 ### Is the Master HVACR Restricted: Air Conditioning exam open book?
 
@@ -200,7 +209,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [DE PHVACR Board (official site)](https://dpr.delaware.gov/boards/plumbers/)
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

@@ -1,16 +1,16 @@
 ---
 title: Idaho HVAC Specialty Journeyman Exam Prep
 url: https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your HVAC Exam
-description: HVAC Specialty Journeyman exam prep for Idaho: 7 options from $79.99 to $965, including books and courses rental, complete book package, highlighted and.
+description: HVAC Specialty Journeyman exam prep for Idaho: 8 options from $65 to $965, including books and courses rental, complete book package, flash cards. One-click.
 ---
 
 [All states](https://passyourhvacexam.com/) /[Idaho](https://passyourhvacexam.com/idaho/) /HVAC Specialty Journeyman
 
 # Idaho HVAC Specialty Journeyman exam prep
 
-The Idaho HVAC Specialty Journeyman license comes from the Idaho HVAC Board in the Division of Occupational and Professional Licenses (DOPL). Here are 7 packages, from $79.99 to $965, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
+The Idaho HVAC Specialty Journeyman license comes from the Idaho HVAC Board in the Division of Occupational and Professional Licenses (DOPL). Here are 8 packages, from $65 to $965, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
 See the packages
 PackagesCompareHow the exam worksFAQSources
 
@@ -18,11 +18,11 @@ Quick facts
 
 Price range
 
-$79.99 to $965
+$65 to $965
 
 Options
 
-7
+8
 
 Licensed by
 
@@ -36,16 +36,24 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
-- 7 options for the HVAC Specialty Journeyman exam, from $79.99 to $965.
+- 8 options for the HVAC Specialty Journeyman exam, from $65 to $965.
 - The Idaho HVAC Board licenses apprentices, journeymen, specialty journeymen and contractors.
 - A contractor applicant first holds an Idaho journeyman or specialty journeyman license.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
-## 7 HVAC Specialty Journeyman packages
+## 8 HVAC Specialty Journeyman packages
 
 Buy now adds the item to your cart and opens secure checkout at 1 Exam Prep. Details shows the full description first.
+
+Flash Cards
+[Idaho HVAC Specialty Journeyman Exam Study Flash Cards + Cram Sheet Combo](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/flash-cards/)
+
+Study flash cards for quick review.
+
+$65 (was $115) Save 43%
+[Buy now](https://1examprep.com/cart/51442123636793:1?attributes%5BSite%5D=passyourhvacexam.com&ref=passyourhvacexam.com) · [Details](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/flash-cards/)
 
 Online Practice Questions
 [Idaho HVAC Specialty Journeyman - Online Practice Questions](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/online-practice-exams/)
@@ -76,7 +84,7 @@ Complete Book Package
 
 Every reference book the exam is written to, new and unmarked.
 
-$145 (was $245) Save 41%
+$145 (was $245) Save 41%  to $310
 [Buy now](https://1examprep.com/cart/45878115500089:1?attributes%5BSite%5D=passyourhvacexam.com&ref=passyourhvacexam.com) · [Details](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/book-package/)
 
 Highlighted and Tabbed Books
@@ -84,7 +92,7 @@ Highlighted and Tabbed Books
 
 The reference books already highlighted and tabbed.
 
-$245 (was $445) Save 45%
+$245 (was $445) Save 45%  to $605
 [Buy now](https://1examprep.com/cart/45885277831225:1?attributes%5BSite%5D=passyourhvacexam.com&ref=passyourhvacexam.com) · [Details](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/highlighted-tabbed/)
 
 Books and Courses Rental
@@ -108,6 +116,7 @@ $965 (was $1,365) Save 29%
 Prices are the starting price for each option; some offer add-ons at checkout.
 
 Option | What you get | Price
+[Flash Cards](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/flash-cards/) | study flash cards for quick review | $65
 [Online Practice Questions](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/online-practice-exams/) | online practice questions with explanations | $79.99
 [Online Exam Prep Course](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/online-course/) | a self-study online course built around the exam | $295
 [Live Virtual Training](https://passyourhvacexam.com/idaho-hvac-specialty-journeyman/live-training/) | live virtual classes with an instructor plus the self-study course | $395
@@ -125,13 +134,13 @@ The HVAC Specialty Journeyman license comes from the Idaho HVAC Board in the Div
 
 ### Which HVAC Specialty Journeyman option should I choose?
 
-The Online Practice Questions at $79.99 is the lightest way into the HVAC Specialty Journeyman exam: online practice questions with explanations. Highlighted and Tabbed Books at $245 are the biggest time saver on an open-book test, because the references arrive ready for the exam room. The Online Exam Prep Course at $295 adds timed practice you can run on a phone between jobs. Live Virtual Training at $395 suits people who learn better with an instructor and a fixed schedule. The Ultimate Exam Prep Package at $965 is the most complete option: highlighted and tabbed rental books, a year of course access and help with the application.
+The Flash Cards at $65 is the lightest way into the HVAC Specialty Journeyman exam: study flash cards for quick review. Highlighted and Tabbed Books at $245 are the biggest time saver on an open-book test, because the references arrive ready for the exam room. The Online Exam Prep Course at $295 adds timed practice you can run on a phone between jobs. Live Virtual Training at $395 suits people who learn better with an instructor and a fixed schedule. The Ultimate Exam Prep Package at $965 is the most complete option: highlighted and tabbed rental books, a year of course access and help with the application.
 
 ## HVAC Specialty Journeyman exam questions
 
 ### How much does HVAC Specialty Journeyman exam prep cost?
 
-HVAC Specialty Journeyman exam prep runs from $79.99 to $965 across 7 options: Online Practice Questions $79.99; Online Exam Prep Course $295; Live Virtual Training $395; Complete Book Package $145; Highlighted and Tabbed Books $245; Books and Courses Rental $540; and 1 more.
+HVAC Specialty Journeyman exam prep runs from $65 to $965 across 8 options: Flash Cards $65; Online Practice Questions $79.99; Online Exam Prep Course $295; Live Virtual Training $395; Complete Book Package $145; Highlighted and Tabbed Books $245; and 2 more.
 
 ### Is the HVAC Specialty Journeyman exam open book?
 
@@ -188,7 +197,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [Idaho DOPL HVAC Board (official site)](https://dopl.idaho.gov/hvac/)
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 
