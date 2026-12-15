@@ -75,7 +75,7 @@ The packages include full-length practice exams at the length and time limit of 
 
 - [the EPA Section 608 refrigerant rules](https://www.epa.gov/section608)
 
-Last updated December 14, 2026
+Last updated December 15, 2026
 
 ---
 
