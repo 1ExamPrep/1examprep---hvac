@@ -1,7 +1,7 @@
 ---
 title: Free HVAC Practice Test (15 Questions with Answers)
 url: https://passyourhvacexam.com/free-practice-test/
-updated: 2026-12-14
+updated: 2026-12-15
 site: Pass Your HVAC Exam
 description: Free 15-question HVAC practice test with answers: tons and Btu, sensible and latent heat, superheat, subcooling, EPA 608, airflow and furnace efficiency.
 ---

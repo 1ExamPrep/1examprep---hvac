@@ -1,7 +1,7 @@
 ---
 title: HVAC License Exam: 15 Common Questions Answered
 url: https://passyourhvacexam.com/blog/hvac-license-exam-questions-answered/
-updated: 2026-12-14
+updated: 2026-12-15
 site: Pass Your HVAC Exam
 description: HVAC license answers: how long it takes, hours needed, license types, master HVAC, EPA 608 vs state licenses, open-book rules and how to study and pass.
 ---
@@ -22,7 +22,7 @@ How long does it take to get an HVAC license, is the test hard, is it open book 
 - Most states want two to five years of supervised work before a contractor or master exam.
 - Oklahoma's HVACR Unlimited exam is 90 questions in 240 minutes with a 70 percent pass mark, a good picture of what to expect.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 An HVAC license comes from your state or local board and usually takes two to five years of supervised work plus a trade exam. EPA 608 is a separate federal certification for handling refrigerant. Many HVAC trade exams are open book, with a pass mark around 70 percent. Here are the 15 questions HVAC techs search most.
 
@@ -147,6 +147,14 @@ Exam prep for 49 HVAC, refrigeration and heating licenses in 35 states and DC.
 ## Keep reading
 
 [
+Refrigeration Exam Topics You Need to Know for H
+
+December 15, 2026 9 min read
+
+## Refrigeration Exam Topics You Need to Know for HVAC Licensing
+
+Getting ready for a refrigeration license exam means diving into some important HVAC knowledge. At the heart of these exams are topics like how refrigeration cycles work, what different refrigerants do, and what environmental laws you have to follow, especially rules about handling those refrigerant
+](https://passyourhvacexam.com/blog/refrigeration-exam-topics/) · [
 New York HVAC Licensing Requirements Cost Guide:
 
 December 10, 2026 8 min read
@@ -162,15 +170,7 @@ December 9, 2026 8 min read
 ## HVAC Live Class + Materials Packages: Costs and Inclusions Explained
 
 Preparing for your HVAC license exam with a live class plus study materials package means investing wisely to maximize your chances of passing. Prices vary widely, typically from about $350 at the low end up to $1,200 or more for premium offerings. What you pay depends mostly on your state’s exam ru
-](https://passyourhvacexam.com/blog/hvac-live-class-materials-packages-costs/) · [
-HVAC Books + Online Course Packages: What You Ge
-
-December 7, 2026 7 min read
-
-## HVAC Books + Online Course Packages: What You Get and What They Cost
-
-Studying for your HVAC license exam can be a complex task, but using combined books and online course packages makes it simpler and more effective. These packages bundle physical study guides and interactive digital lessons, giving you both the hands-on reference and flexible learning tools needed f
-](https://passyourhvacexam.com/blog/hvac-books-online-course-packages-cost/)
+](https://passyourhvacexam.com/blog/hvac-live-class-materials-packages-costs/)
 
 ---
 
