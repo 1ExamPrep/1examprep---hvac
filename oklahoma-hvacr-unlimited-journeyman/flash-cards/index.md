@@ -1,7 +1,7 @@
 ---
 title: Oklahoma HVACR Unlimited Journeyman Flash Cards
 url: https://passyourhvacexam.com/oklahoma-hvacr-unlimited-journeyman/flash-cards/
-updated: 2026-12-15
+updated: 2026-12-23
 site: Pass Your HVAC Exam
 description: Flash Cards for the Oklahoma HVACR Unlimited Journeyman exam: study flash cards for quick review. $115. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $115 (was $160) Save 28% [Buy now, go to checkout](https://1examprep.com/cart/51
 - The HVACR Unlimited Contractor trade exam is open book: 90 questions in 240 minutes, with a 70 percent passing score (63 correct).
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 23, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Flash Cards include?
 
@@ -246,7 +246,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [Oklahoma CIB (official site)](https://oklahoma.gov/cib.html)
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 23, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

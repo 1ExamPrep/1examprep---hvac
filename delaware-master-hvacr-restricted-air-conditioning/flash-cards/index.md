@@ -1,7 +1,7 @@
 ---
 title: DE Master HVACR Restricted: Air Conditioning Flash Cards
 url: https://passyourhvacexam.com/delaware-master-hvacr-restricted-air-conditioning/flash-cards/
-updated: 2026-12-15
+updated: 2026-12-23
 site: Pass Your HVAC Exam
 description: Flash Cards for the Delaware Master HVACR Restricted: Air Conditioning exam: study flash cards for quick review. $75. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $75 (was $125) Save 40% [Buy now, go to checkout](https://1examprep.com/cart/514
 - Delaware issues a Master HVACR license plus restricted master licenses for air conditioning, refrigeration, forced air, hydronic heating and gas piping.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 23, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Flash Cards include?
 
@@ -242,7 +242,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [DE PHVACR Board (official site)](https://dpr.delaware.gov/boards/plumbers/)
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 23, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

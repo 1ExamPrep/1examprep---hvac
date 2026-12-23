@@ -1,7 +1,7 @@
 ---
 title: HVAC License Exam: 15 Common Questions Answered
 url: https://passyourhvacexam.com/blog/hvac-license-exam-questions-answered/
-updated: 2026-12-15
+updated: 2026-12-23
 site: Pass Your HVAC Exam
 description: HVAC license answers: how long it takes, hours needed, license types, master HVAC, EPA 608 vs state licenses, open-book rules and how to study and pass.
 ---
@@ -22,7 +22,7 @@ How long does it take to get an HVAC license, is the test hard, is it open book 
 - Most states want two to five years of supervised work before a contractor or master exam.
 - Oklahoma's HVACR Unlimited exam is 90 questions in 240 minutes with a 70 percent pass mark, a good picture of what to expect.
 
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 23, 2026 · prices checked against the 1 Exam Prep store
 
 An HVAC license comes from your state or local board and usually takes two to five years of supervised work plus a trade exam. EPA 608 is a separate federal certification for handling refrigerant. Many HVAC trade exams are open book, with a pass mark around 70 percent. Here are the 15 questions HVAC techs search most.
 
@@ -147,6 +147,14 @@ Exam prep for 49 HVAC, refrigeration and heating licenses in 35 states and DC.
 ## Keep reading
 
 [
+Texas HVAC Licensing Requirements: Cost and Proc
+
+December 23, 2026 11 min read
+
+## Texas HVAC Licensing Requirements: Cost and Process Explained for 2026
+
+If you’re aiming to get your HVAC license in Texas, here is what you need to know. The cost to get licensed varies depending on whether you choose a Class A license, which covers all system sizes, or the more limited Class B license. License fees typically range from $300 up to $800 or more after yo
+](https://passyourhvacexam.com/blog/texas-hvac-licensing-requirements-2026/) · [
 Refrigeration Exam Topics You Need to Know for H
 
 December 15, 2026 9 min read
@@ -162,15 +170,7 @@ December 10, 2026 8 min read
 ## New York HVAC Licensing Requirements Cost Guide: Fees & Exam Pricing Explained
 
 Getting licensed as an HVAC professional in New York requires navigating a complex patchwork of local requirements, as the state itself does not have a unified licensing system. City and county authorities such as New York City, Nassau County, and Westchester each set their own fees for licenses, ex
-](https://passyourhvacexam.com/blog/new-york-hvac-licensing-requirements-costs-exams/) · [
-HVAC Live Class + Materials Packages: Costs and
-
-December 9, 2026 8 min read
-
-## HVAC Live Class + Materials Packages: Costs and Inclusions Explained
-
-Preparing for your HVAC license exam with a live class plus study materials package means investing wisely to maximize your chances of passing. Prices vary widely, typically from about $350 at the low end up to $1,200 or more for premium offerings. What you pay depends mostly on your state’s exam ru
-](https://passyourhvacexam.com/blog/hvac-live-class-materials-packages-costs/)
+](https://passyourhvacexam.com/blog/new-york-hvac-licensing-requirements-costs-exams/)
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: HVAC License Exam Blog: Study Tips and State Rules
 url: https://passyourhvacexam.com/blog/
-updated: 2026-12-15
+updated: 2026-12-23
 site: Pass Your HVAC Exam
 description: Study plans, state HVAC licensing rules and exam strategy for HVAC, refrigeration and heating license exams, from Pass Your HVAC Exam.
 ---
@@ -15,24 +15,32 @@ This blog has study plans, state licensing rules and exam strategy for HVAC, ref
 
 ## Key takeaways
 
-- 9 posts so far, written for HVAC, refrigeration and heating license candidates.
+- 10 posts so far, written for HVAC, refrigeration and heating license candidates.
 - Topics: epa 608, hvac exam, hvac license, mechanical contractor.
 - Exam prep for 49 HVAC licenses in 35 states and DC, with every rule linked to the board that sets it.
 - New posts appear in the RSS feed at /blog/feed.xml the moment they are published.
 
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 23, 2026 · prices checked against the 1 Exam Prep store
 
 Most people who fail a licensing exam do not fail on knowledge. They run out of time in the references, misread an exception, or bring the wrong edition. New posts land here first and in the [RSS feed](https://passyourhvacexam.com/blog/feed.xml). When a post is about one license, it links straight to that license page so you can act on it.
 [
 Latest
 
+## Texas HVAC Licensing Requirements: Cost and Process Explained for 2026
+
+If you’re aiming to get your HVAC license in Texas, here is what you need to know. The cost to get licensed varies depending on whether you choose a Class A license, which covers all system sizes, or the more limited Class B license. License fees typically range from $300 up to $800 or more after yo
+
+December 23, 2026 11 min read
+](https://passyourhvacexam.com/blog/texas-hvac-licensing-requirements-2026/)
+[
+Refrigeration Exam Topics You Need to Know for H
+
+December 15, 2026 9 min read
+
 ## Refrigeration Exam Topics You Need to Know for HVAC Licensing
 
 Getting ready for a refrigeration license exam means diving into some important HVAC knowledge. At the heart of these exams are topics like how refrigeration cycles work, what different refrigerants do, and what environmental laws you have to follow, especially rules about handling those refrigerant
-
-December 15, 2026 9 min read
-](https://passyourhvacexam.com/blog/refrigeration-exam-topics/)
-[
+](https://passyourhvacexam.com/blog/refrigeration-exam-topics/) · [
 New York HVAC Licensing Requirements Cost Guide:
 
 December 10, 2026 8 min read
@@ -165,7 +173,7 @@ Exam prep for HVAC, refrigeration and heating licenses in 35 states and DC. Buy 
 - [Oklahoma Construction Industries Board](https://oklahoma.gov/cib.html)
 - [Arizona Registrar of Contractors](https://roc.az.gov/)
 
-Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 23, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

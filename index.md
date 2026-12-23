@@ -1,7 +1,7 @@
 ---
 title: HVAC License Exam Prep by State | Pass Your HVAC Exam
 url: https://passyourhvacexam.com/
-updated: 2026-12-15
+updated: 2026-12-23
 site: Pass Your HVAC Exam
 description: Exam prep for 49 HVAC, refrigeration and heating licenses in 35 states and DC: books, highlighted and tabbed sets, online courses and live classes.
 ---
@@ -27,7 +27,7 @@ Tap your state. Each state page names the board that issues HVAC licenses, expla
 - Highlighted and tabbed books save the most time on open-book exams such as Arizona C-39 and Oklahoma HVACR.
 - Every Buy now button goes straight to secure checkout at our fulfillment center, 1 Exam Prep.
 
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 23, 2026 · prices checked against the 1 Exam Prep store
 
 ## What do HVAC candidates buy most?
 
@@ -159,7 +159,7 @@ Buy now opens secure checkout at 1 Exam Prep. Books ship free and online courses
 
 Study plans and HVAC licensing news, each post checked against the board that sets the rule.
 
-[December 15, 2026**Refrigeration Exam Topics You Need to Know for HVAC Licensing** Getting ready for a refrigeration license exam means diving into some important HVAC knowledge. At the heart of these exams are topics like how.](https://passyourhvacexam.com/blog/refrigeration-exam-topics/) · [December 10, 2026**New York HVAC Licensing Requirements Cost Guide: Fees & Exam Pricing Explained** Getting licensed as an HVAC professional in New York requires navigating a complex patchwork of local requirements, as the state itself does not have.](https://passyourhvacexam.com/blog/new-york-hvac-licensing-requirements-costs-exams/) · [December 9, 2026**HVAC Live Class + Materials Packages: Costs and Inclusions Explained** Preparing for your HVAC license exam with a live class plus study materials package means investing wisely to maximize your chances of passing.](https://passyourhvacexam.com/blog/hvac-live-class-materials-packages-costs/)
+[December 23, 2026**Texas HVAC Licensing Requirements: Cost and Process Explained for 2026** If you’re aiming to get your HVAC license in Texas, here is what you need to know. The cost to get licensed varies depending on whether you choose a.](https://passyourhvacexam.com/blog/texas-hvac-licensing-requirements-2026/) · [December 15, 2026**Refrigeration Exam Topics You Need to Know for HVAC Licensing** Getting ready for a refrigeration license exam means diving into some important HVAC knowledge. At the heart of these exams are topics like how.](https://passyourhvacexam.com/blog/refrigeration-exam-topics/) · [December 10, 2026**New York HVAC Licensing Requirements Cost Guide: Fees & Exam Pricing Explained** Getting licensed as an HVAC professional in New York requires navigating a complex patchwork of local requirements, as the state itself does not have.](https://passyourhvacexam.com/blog/new-york-hvac-licensing-requirements-costs-exams/)
 [See every post](https://passyourhvacexam.com/blog/)
 
 ## What do people ask before buying?
@@ -202,7 +202,7 @@ Books ship free from our fulfillment center, 1 Exam Prep, by USPS Media Mail. On
 - [Oklahoma Construction Industries Board](https://oklahoma.gov/cib.html)
 - [Arizona Registrar of Contractors](https://roc.az.gov/)
 
-Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 23, 2026. Rules change, so confirm with the board before you apply.
 
 ## Your exam date is not moving. *Start today.*
 

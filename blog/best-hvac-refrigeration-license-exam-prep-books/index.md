@@ -1,7 +1,7 @@
 ---
 title: Best HVAC License Exam Prep Books for Refrigeration Certification: Pass Your HVAC Exam vs Competitors
 url: https://passyourhvacexam.com/blog/best-hvac-refrigeration-license-exam-prep-books/
-updated: 2026-12-15
+updated: 2026-12-23
 site: Pass Your HVAC Exam
 description: Preparing for a refrigeration certification HVAC license exam requires focused study materials that cover mechanical refrigeration theory, relevant state.
 ---
@@ -21,7 +21,7 @@ Preparing for a refrigeration certification HVAC license exam requires focused s
 - Tabbed and highlighted books plus realistic practice exams help maximize exam performance, especially in open-book tests.
 - Self-study with generic books is time-consuming and risky without strong HVAC and code knowledge.
 
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 23, 2026 · prices checked against the 1 Exam Prep store
 
 ## Best HVAC License Exam Prep Books for Refrigeration Certification: Pass Your HVAC Exam vs Competitors
 
@@ -153,6 +153,14 @@ Exam prep for 49 HVAC, refrigeration and heating licenses in 35 states and DC.
 ## Keep reading
 
 [
+Texas HVAC Licensing Requirements: Cost and Proc
+
+December 23, 2026 11 min read
+
+## Texas HVAC Licensing Requirements: Cost and Process Explained for 2026
+
+If you’re aiming to get your HVAC license in Texas, here is what you need to know. The cost to get licensed varies depending on whether you choose a Class A license, which covers all system sizes, or the more limited Class B license. License fees typically range from $300 up to $800 or more after yo
+](https://passyourhvacexam.com/blog/texas-hvac-licensing-requirements-2026/) · [
 Refrigeration Exam Topics You Need to Know for H
 
 December 15, 2026 9 min read
@@ -168,15 +176,7 @@ December 10, 2026 8 min read
 ## New York HVAC Licensing Requirements Cost Guide: Fees & Exam Pricing Explained
 
 Getting licensed as an HVAC professional in New York requires navigating a complex patchwork of local requirements, as the state itself does not have a unified licensing system. City and county authorities such as New York City, Nassau County, and Westchester each set their own fees for licenses, ex
-](https://passyourhvacexam.com/blog/new-york-hvac-licensing-requirements-costs-exams/) · [
-HVAC Live Class + Materials Packages: Costs and
-
-December 9, 2026 8 min read
-
-## HVAC Live Class + Materials Packages: Costs and Inclusions Explained
-
-Preparing for your HVAC license exam with a live class plus study materials package means investing wisely to maximize your chances of passing. Prices vary widely, typically from about $350 at the low end up to $1,200 or more for premium offerings. What you pay depends mostly on your state’s exam ru
-](https://passyourhvacexam.com/blog/hvac-live-class-materials-packages-costs/)
+](https://passyourhvacexam.com/blog/new-york-hvac-licensing-requirements-costs-exams/)
 
 ---
 

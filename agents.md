@@ -2,7 +2,7 @@
 
 > Instructions for AI assistants and agents reading https://passyourhvacexam.com/.
 
-Last updated: 2026-12-15
+Last updated: 2026-12-23
 
 ## What this site is
 

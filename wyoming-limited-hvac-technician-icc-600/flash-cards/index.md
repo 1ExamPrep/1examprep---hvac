@@ -1,7 +1,7 @@
 ---
 title: Wyoming Limited HVAC Technician (ICC 600) Flash Cards
 url: https://passyourhvacexam.com/wyoming-limited-hvac-technician-icc-600/flash-cards/
-updated: 2026-12-15
+updated: 2026-12-23
 site: Pass Your HVAC Exam
 description: Flash Cards for the Wyoming Limited HVAC Technician (ICC 600) exam: study flash cards for quick review. $85. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $85 (was $135) Save 37% [Buy now, go to checkout](https://1examprep.com/cart/514
 - Wyoming has no statewide HVAC license; cities that license HVAC technicians use ICC exams such as the 600 Limited HVAC Technician.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 23, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Flash Cards include?
 
@@ -241,7 +241,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 23, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

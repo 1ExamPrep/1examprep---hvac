@@ -1,7 +1,7 @@
 ---
 title: Idaho HVAC Contractor Exam Prep
 url: https://passyourhvacexam.com/idaho-hvac-contractor/
-updated: 2026-12-15
+updated: 2026-12-23
 site: Pass Your HVAC Exam
 description: HVAC Contractor exam prep for Idaho: 7 options from $65 to $1,915, including books and courses rental, complete book package, flash cards. One-click checkout.
 ---
@@ -41,7 +41,7 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 - A contractor applicant first holds an Idaho journeyman or specialty journeyman license.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 23, 2026 · prices checked against the 1 Exam Prep store
 
 ## 7 HVAC Contractor packages
 
@@ -188,7 +188,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [Idaho DOPL HVAC Board (official site)](https://dopl.idaho.gov/hvac/)
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 23, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 
