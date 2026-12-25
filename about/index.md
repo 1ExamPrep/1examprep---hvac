@@ -1,7 +1,7 @@
 ---
 title: About Pass Your HVAC Exam | 1 Exam Prep
 url: https://passyourhvacexam.com/about/
-updated: 2026-12-23
+updated: 2026-12-25
 site: Pass Your HVAC Exam
 description: Who runs Pass Your HVAC Exam, how the license facts are checked, who ships the orders and how to reach the team. A 1 Exam Prep website.
 ---

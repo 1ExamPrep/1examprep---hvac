@@ -1,7 +1,7 @@
 ---
 title: Best HVAC License Exam Prep Books for Refrigeration Certification: Pass Your HVAC Exam vs Competitors
 url: https://passyourhvacexam.com/blog/best-hvac-refrigeration-license-exam-prep-books/
-updated: 2026-12-23
+updated: 2026-12-25
 site: Pass Your HVAC Exam
 description: Preparing for a refrigeration certification HVAC license exam requires focused study materials that cover mechanical refrigeration theory, relevant state.
 ---
@@ -21,7 +21,7 @@ Preparing for a refrigeration certification HVAC license exam requires focused s
 - Tabbed and highlighted books plus realistic practice exams help maximize exam performance, especially in open-book tests.
 - Self-study with generic books is time-consuming and risky without strong HVAC and code knowledge.
 
-Updated December 23, 2026 · prices checked against the 1 Exam Prep store
+Updated December 25, 2026 · prices checked against the 1 Exam Prep store
 
 ## Best HVAC License Exam Prep Books for Refrigeration Certification: Pass Your HVAC Exam vs Competitors
 
@@ -153,6 +153,14 @@ Exam prep for 49 HVAC, refrigeration and heating licenses in 35 states and DC.
 ## Keep reading
 
 [
+Texas HVAC Exam Registration Costs & Step-by-Ste
+
+December 25, 2026 9 min read
+
+## Texas HVAC Exam Registration Costs & Step-by-Step Guide for 2024
+
+Getting ready to take the Texas HVAC exam starts with understanding the registration process, associated costs, and exam format. In 2024, registering involves first applying to the Texas Department of Licensing and Regulation (TDLR) and paying their $115 exam application fee. Once your eligibility i
+](https://passyourhvacexam.com/blog/texas-hvac-exam-registration/) · [
 Texas HVAC Licensing Requirements: Cost and Proc
 
 December 23, 2026 11 min read
@@ -168,15 +176,7 @@ December 15, 2026 9 min read
 ## Refrigeration Exam Topics You Need to Know for HVAC Licensing
 
 Getting ready for a refrigeration license exam means diving into some important HVAC knowledge. At the heart of these exams are topics like how refrigeration cycles work, what different refrigerants do, and what environmental laws you have to follow, especially rules about handling those refrigerant
-](https://passyourhvacexam.com/blog/refrigeration-exam-topics/) · [
-New York HVAC Licensing Requirements Cost Guide:
-
-December 10, 2026 8 min read
-
-## New York HVAC Licensing Requirements Cost Guide: Fees & Exam Pricing Explained
-
-Getting licensed as an HVAC professional in New York requires navigating a complex patchwork of local requirements, as the state itself does not have a unified licensing system. City and county authorities such as New York City, Nassau County, and Westchester each set their own fees for licenses, ex
-](https://passyourhvacexam.com/blog/new-york-hvac-licensing-requirements-costs-exams/)
+](https://passyourhvacexam.com/blog/refrigeration-exam-topics/)
 
 ---
 

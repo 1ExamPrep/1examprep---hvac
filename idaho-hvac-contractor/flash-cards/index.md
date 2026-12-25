@@ -1,7 +1,7 @@
 ---
 title: Idaho HVAC Contractor Flash Cards
 url: https://passyourhvacexam.com/idaho-hvac-contractor/flash-cards/
-updated: 2026-12-23
+updated: 2026-12-25
 site: Pass Your HVAC Exam
 description: Flash Cards for the Idaho HVAC Contractor exam: study flash cards for quick review. $65. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $65 (was $115) Save 43% [Buy now, go to checkout](https://1examprep.com/cart/514
 - The Idaho HVAC Board licenses apprentices, journeymen, specialty journeymen and contractors.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 23, 2026 · prices checked against the 1 Exam Prep store
+Updated December 25, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Flash Cards include?
 
@@ -240,7 +240,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [Idaho DOPL HVAC Board (official site)](https://dopl.idaho.gov/hvac/)
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 23, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 25, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

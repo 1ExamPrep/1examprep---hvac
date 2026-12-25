@@ -1,7 +1,7 @@
 ---
 title: HVAC License Exam: 15 Common Questions Answered
 url: https://passyourhvacexam.com/blog/hvac-license-exam-questions-answered/
-updated: 2026-12-23
+updated: 2026-12-25
 site: Pass Your HVAC Exam
 description: HVAC license answers: how long it takes, hours needed, license types, master HVAC, EPA 608 vs state licenses, open-book rules and how to study and pass.
 ---
@@ -22,7 +22,7 @@ How long does it take to get an HVAC license, is the test hard, is it open book 
 - Most states want two to five years of supervised work before a contractor or master exam.
 - Oklahoma's HVACR Unlimited exam is 90 questions in 240 minutes with a 70 percent pass mark, a good picture of what to expect.
 
-Updated December 23, 2026 · prices checked against the 1 Exam Prep store
+Updated December 25, 2026 · prices checked against the 1 Exam Prep store
 
 An HVAC license comes from your state or local board and usually takes two to five years of supervised work plus a trade exam. EPA 608 is a separate federal certification for handling refrigerant. Many HVAC trade exams are open book, with a pass mark around 70 percent. Here are the 15 questions HVAC techs search most.
 
@@ -147,6 +147,14 @@ Exam prep for 49 HVAC, refrigeration and heating licenses in 35 states and DC.
 ## Keep reading
 
 [
+Texas HVAC Exam Registration Costs & Step-by-Ste
+
+December 25, 2026 9 min read
+
+## Texas HVAC Exam Registration Costs & Step-by-Step Guide for 2024
+
+Getting ready to take the Texas HVAC exam starts with understanding the registration process, associated costs, and exam format. In 2024, registering involves first applying to the Texas Department of Licensing and Regulation (TDLR) and paying their $115 exam application fee. Once your eligibility i
+](https://passyourhvacexam.com/blog/texas-hvac-exam-registration/) · [
 Texas HVAC Licensing Requirements: Cost and Proc
 
 December 23, 2026 11 min read
@@ -162,15 +170,7 @@ December 15, 2026 9 min read
 ## Refrigeration Exam Topics You Need to Know for HVAC Licensing
 
 Getting ready for a refrigeration license exam means diving into some important HVAC knowledge. At the heart of these exams are topics like how refrigeration cycles work, what different refrigerants do, and what environmental laws you have to follow, especially rules about handling those refrigerant
-](https://passyourhvacexam.com/blog/refrigeration-exam-topics/) · [
-New York HVAC Licensing Requirements Cost Guide:
-
-December 10, 2026 8 min read
-
-## New York HVAC Licensing Requirements Cost Guide: Fees & Exam Pricing Explained
-
-Getting licensed as an HVAC professional in New York requires navigating a complex patchwork of local requirements, as the state itself does not have a unified licensing system. City and county authorities such as New York City, Nassau County, and Westchester each set their own fees for licenses, ex
-](https://passyourhvacexam.com/blog/new-york-hvac-licensing-requirements-costs-exams/)
+](https://passyourhvacexam.com/blog/refrigeration-exam-topics/)
 
 ---
 

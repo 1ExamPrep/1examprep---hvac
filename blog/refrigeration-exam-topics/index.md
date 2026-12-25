@@ -1,7 +1,7 @@
 ---
 title: Essential Refrigeration Exam Topics for HVAC Licensing Prep
 url: https://passyourhvacexam.com/blog/refrigeration-exam-topics/
-updated: 2026-12-23
+updated: 2026-12-25
 site: Pass Your HVAC Exam
 description: Discover the key refrigeration exam topics, including core principles, refrigerants, safety, and exam formats to pass your HVAC refrigeration license exam.
 ---
@@ -21,7 +21,7 @@ Getting ready for a refrigeration license exam means diving into some important 
 - Costs for exam prep range widely; rental books offer budget options, while bundle packages and live classes provide more support.
 - State exam topics and formats vary, so always check your state's official candidate bulletin and use specialized prep resources.
 
-Updated December 23, 2026 · prices checked against the 1 Exam Prep store
+Updated December 25, 2026 · prices checked against the 1 Exam Prep store
 
 <style>.bh{max-width:1400px;margin:0 auto;padding:0 16px;color:#0f1c46;line-height:1.7;font-size:17px}.bh *{box-sizing:border-box}.bh-card{background:#fff;border:1px solid #e3e6ec;border-radius:12px;padding:24px;margin:0 0 18px}.bh-card--accent{border-left:5px solid #f5b800;background:#fffdf5}.bh-card--navy{background:#0f1c46;color:#fff;border-color:#0f1c46}.bh-card--navy a{color:#f5b800}.bh h1{font-size:clamp(26px,4vw,38px);line-height:1.2;margin:0 0 14px}.bh h2{font-size:clamp(21px,3vw,27px);line-height:1.25;margin:0 0 12px}.bh h3{font-size:19px;margin:18px 0 8px}.bh p{margin:0 0 14px}.bh ul,.bh ol{padding-left:22px;margin:0 0 14px}.bh li{margin-bottom:7px}.bh a{color:#1f7a99;font-weight:600}.bh table{width:100%;border-collapse:collapse;margin:0 0 16px;font-size:16px}.bh th{background:#0f1c46;color:#fff;text-align:left;padding:11px;border:1px solid #e3e6ec}.bh td{padding:11px;border:1px solid #e3e6ec}.bh tbody tr:nth-child(even){background:#f6f7f9} @media(max-width:600px){.bh-card{padding:18px}.bh{font-size:16px}}.bh-faq{margin:0 0 22px}.bh-faq h1,.bh-faq h2{color:#0f1c46;margin:0 0 16px}.bh-faq__item{background:#fff;border:1px solid #e3e6ec;border-radius:12px;margin:0 0 10px;overflow:hidden}.bh-faq__q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:12px;background:none;border:0;padding:16px 18px;text-align:left;font:inherit;font-weight:700;color:#0f1c46;cursor:pointer}.bh-faq__q::after{content:"+";font-size:24px;line-height:1;color:#f5b800;transition:transform.25s;flex:0 0 auto}.bh-faq__item.is-open.bh-faq__q::after{transform:rotate(45deg)}.bh-faq__a{display:grid;grid-template-rows:0fr;transition:grid-template-rows.3s ease}.bh-faq__a>div{overflow:hidden;padding:0 18px;color:#0f1c46}.bh-faq__a p{margin:0 0 12px}.bh-faq__item.is-open.bh-faq__a{grid-template-rows:1fr}.bh-faq__item.is-open.bh-faq__a>div{padding:0 18px 16px}.bh-faq--static.bh-faq__q{cursor:default}.bh-faq--static.bh-faq__q::after{display:none}.bh-takeaways li{margin-bottom:10px}.bh-takeaways li::marker{color:#f5b800;font-weight:700}.bh-video__frame{position:relative;width:100%;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#000;margin:0 0 18px}.bh-video__frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 
@@ -164,6 +164,14 @@ Exam prep for 49 HVAC, refrigeration and heating licenses in 35 states and DC.
 ## Keep reading
 
 [
+Texas HVAC Exam Registration Costs & Step-by-Ste
+
+December 25, 2026 9 min read
+
+## Texas HVAC Exam Registration Costs & Step-by-Step Guide for 2024
+
+Getting ready to take the Texas HVAC exam starts with understanding the registration process, associated costs, and exam format. In 2024, registering involves first applying to the Texas Department of Licensing and Regulation (TDLR) and paying their $115 exam application fee. Once your eligibility i
+](https://passyourhvacexam.com/blog/texas-hvac-exam-registration/) · [
 Texas HVAC Licensing Requirements: Cost and Proc
 
 December 23, 2026 11 min read
@@ -179,15 +187,7 @@ December 10, 2026 8 min read
 ## New York HVAC Licensing Requirements Cost Guide: Fees & Exam Pricing Explained
 
 Getting licensed as an HVAC professional in New York requires navigating a complex patchwork of local requirements, as the state itself does not have a unified licensing system. City and county authorities such as New York City, Nassau County, and Westchester each set their own fees for licenses, ex
-](https://passyourhvacexam.com/blog/new-york-hvac-licensing-requirements-costs-exams/) · [
-HVAC Live Class + Materials Packages: Costs and
-
-December 9, 2026 8 min read
-
-## HVAC Live Class + Materials Packages: Costs and Inclusions Explained
-
-Preparing for your HVAC license exam with a live class plus study materials package means investing wisely to maximize your chances of passing. Prices vary widely, typically from about $350 at the low end up to $1,200 or more for premium offerings. What you pay depends mostly on your state’s exam ru
-](https://passyourhvacexam.com/blog/hvac-live-class-materials-packages-costs/)
+](https://passyourhvacexam.com/blog/new-york-hvac-licensing-requirements-costs-exams/)
 
 ---
 

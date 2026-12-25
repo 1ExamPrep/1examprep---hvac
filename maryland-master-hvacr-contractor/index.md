@@ -1,7 +1,7 @@
 ---
 title: Maryland Master HVACR Contractor Exam Prep
 url: https://passyourhvacexam.com/maryland-master-hvacr-contractor/
-updated: 2026-12-23
+updated: 2026-12-25
 site: Pass Your HVAC Exam
 description: Master HVACR Contractor exam prep for Maryland: 9 options from $75 to $2,515, including books and courses rental, complete book package, flash cards.
 ---
@@ -41,7 +41,7 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 - PSI gives the Maryland HVACR exams.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 23, 2026 · prices checked against the 1 Exam Prep store
+Updated December 25, 2026 · prices checked against the 1 Exam Prep store
 
 ## 9 Master HVACR Contractor packages
 
@@ -206,7 +206,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [MD HVACR Board (official site)](https://www.labor.maryland.gov/license/hvacr/)
 - [EPA Section 608 technician certification](https://www.epa.gov/section608)
 
-Licensing facts checked against these pages; last updated December 23, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 25, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 
